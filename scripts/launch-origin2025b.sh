@@ -248,11 +248,38 @@ log_file="$log_dir/origin-$(date +%Y%m%d-%H%M%S).log"
 
 cd "$exe_dir"
 
+# ------------------------------------------------------------------
+# ★ 虚拟桌面模式 (2026-12-07, 照搬 AutoCAD 同款解法) ★
+# ------------------------------------------------------------------
+# Origin 和 AutoCAD 一样, 直接 wine 启动时满屏/还原切换会触发
+# winewayland calc_winpos 算错 client 矩形 -> 两张矛盾 surface ->
+# 主线程自旋卡死。用 wine 虚拟桌面 (explorer /desktop=...) 启动,
+# 让 wine 自己画真窗框和三按钮, 绕开 DWM 依赖。
+#
+# 默认启用。对比/回退: ORIGIN_NO_VDESK=1 origin2025b  (旧直接启动方式)
+# 改桌面尺寸: ORIGIN_DESKTOP=1600x1000 origin2025b
+#
+# ★ 不要铺满整个显示器 ★
+# 1920x1200 的虚拟桌面在 2560x1600 屏幕上贴近右边缘, 右上角还原按钮
+# 的点会被 Wine 当成 HTCAPTION 拖动 (WM_SYSCOMMAND f012), 要点多次才
+# 有一次命中 SC_RESTORE (f120)。用 1792x1120 (16:10, 比屏幕小一圈),
+# 三按钮落在屏幕内部, 一次点击即可还原。
+# 想恢复旧的满屏虚拟桌面: ORIGIN_DESKTOP=1920x1200 origin2025b
+vd_size="${ORIGIN_DESKTOP:-1792x1120}"
+if [[ "${ORIGIN_NO_VDESK:-0}" == "1" ]]; then
+    vd_mode="off(直接启动)"
+    vd_prefix=()
+else
+    vd_mode="on(${vd_size})"
+    vd_prefix=(explorer "/desktop=Origin2025b,${vd_size}")
+fi
+echo "  虚拟桌面        : $vd_mode" >> "$log_file" 2>/dev/null
+
 # 选执行体: 优先带 wine-nobus 的版本
 if [[ -x "$HOME/.local/bin/wine-nobus" ]]; then
-    runner=("$HOME/.local/bin/wine-nobus" "$winebin/wine" Origin64.exe)
+    runner=("$HOME/.local/bin/wine-nobus" "$winebin/wine" "${vd_prefix[@]}" Origin64.exe)
 else
-    runner=("$winebin/wine" Origin64.exe)
+    runner=("$winebin/wine" "${vd_prefix[@]}" Origin64.exe)
 fi
 
 used_limit="无"
