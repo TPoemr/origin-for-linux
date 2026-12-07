@@ -1,1 +1,45 @@
-IyDmlofmoaPntKLlvJUKCiMjIOebruW9lee7k+aehAoKfCDot6/lvoQgfCDlhoXlrrkgfAp8LS0tfC0tLXwKfCBbYC4uL1JFQURNRS5tZGBdKC4uL1JFQURNRS5tZCkgfCDkuLvmlofmoaPvvJrlv6vpgJ/lvIDlp4vjgIHpl67popjor6bop6PjgIHouKnlnZHmuIXljZXjgIHmjpLpmpzmlrnms5XorrogfAp8IFtgMDAtZW52aXJvbm1lbnQubWRgXSgwMC1lbnZpcm9ubWVudC5tZCkgfCDnjq/looPopoHmsYLjgIFOZXV0cm9uIOmDqOe9suOAgXByZWZpeCDnu5PmnoTjgIHnoazku7bkuI7muLLmn5MgfAp8IFtgdHJvdWJsZXNob290aW5nLm1kYF0odHJvdWJsZXNob290aW5nLm1kKSB8IOaMieeXh+eKtue0ouW8leeahOaOkumanOaJi+WGjCB8CgojIyDlu7rorq7pmIXor7vpobrluo8KCjEuICoq5Y+q5piv5oOz6KOF6LW35p2l55SoKiog4oaSIOebtOaOpeeciyBbUkVBRE1FIOeahOW/q+mAn+W8gOWni10oLi4vUkVBRE1FLm1kI+W/q+mAn+W8gOWniynvvIznrKwgM+OAgTQg5q2l5LiN6IO955yBCjIuICoq6KOF5LiN6LW35p2lIC8g5YaF5a2Y5pq05raoKiog4oaSIFtSRUFETUUg55qE6Zeu6aKY6K+m6KejXSguLi9SRUFETUUubWQj6Zeu6aKY6K+m6KejODUwLW1pYuenki3nmoTlhoXlrZjmmrTmtqgpICsgW3Ryb3VibGVzaG9vdGluZy5tZF0odHJvdWJsZXNob290aW5nLm1kKQozLiAqKuaDs+eQhuinoyBOZXV0cm9uIOWumuWItiB3aW5lIOeahOeJueauiuaApyoqIOKGkiBbMDAtZW52aXJvbm1lbnQubWRdKDAwLWVudmlyb25tZW50Lm1kKQo0LiAqKuaDs+WkjeeOsOi/measoeaOkuafpSoqIOKGkiBgLi4vc2NyaXB0cy9leHBlcmltZW50cy9gIOS4i+eahOefqemYteiEmuacrCArIOacrOaWh+acq+WwvueahOOAjOS4gOasoeWujOaVtOaOkuafpeeahOiusOW9leOAjQoKIyMg5pys5qyh5o6S5p+l55qE5pe26Ze057q/77yIMjAyNi0xMi0wN++8iQoKfCDpmLbmrrUgfCDlgZrkuobku4DkuYggfCDlvpfliLDku4DkuYggfAp8LS0tfC0tLXwtLS18CnwgMSB8IOaAgOeWkSBFR0wgLyBXYXlsYW5kIC8g5pi+5a2YIHwg5YWo6YOo5o6S6ZmkIOKAlOKAlCDpgqPkupvmlLnliqjpg73kuI3mmK/kuLvlm6AgfAp8IDIgfCBgV0lORURFQlVHPStsb2FkZGxsYCDmipMgMi4yIE1CIOaXpeW/lyB8IOeci+WIsCA0MTIzIOasoemHjeWkjeeahCBgaW1wb3J0X2RsbGAg6ZSZ6K+vIHwKfCAzIHwg55S757qn6IGU5aSx6LSl6ZO+IHwg5a6a5L2N5YiwIFZDKysg6L+Z5LiA546vIHwKfCA0IHwg5p+lIERMTCDkvp3otZbvvIhvYmpkdW1w77yJIHwg55yL5YiwIGBhcGktbXMtd2luLWNydC0qYCDkvp3otZYgfAp8IDUgfCDmn6Ugd2luZSDnmoQgQVBJIHNldCDooaggfCBudGRsbCDph4wgMCDmrKHlh7rnjrAg4oaSIOaAgOeWkSB3aW5lIOS4jeaUr+aMgSB8CnwgNiB8IOafpSBBdXRvQ0FEL1BTIOeahCBwcmVmaXgg5YGa5a+554WnIHwg5paH5Lu25LiA5qih5LiA5qC3IOKGkiDmjpLpmaQi5paH5Lu257y65aSxIiB8CnwgNyB8IOijhSBVQ1JUIOi9rOWPkeWZqO+8iFdpbmUgQnVnIDM5NDM3IOeahOaWueahiO+8iSB8IOmUmeivr+aVsOayoemZjSDihpIg5o6S6ZmkIui9rOWPkeWZqOe8uuWksSIgfAp8IDggfCDmn6UgdXNlci5yZWcg55qEIERsbE92ZXJyaWRlcyB8ICoq5Y+R546wIGAidmNydW50aW1lMTQwIj0iImAqKiB8CnwgOSB8IOaUueaIkCBgbmF0aXZlLGJ1aWx0aW5gIHwgKippbXBvcnRfZGxsIOmUmeivr+W9kumbtioqIHwKCioq5pWZ6K6tKirvvJrnrKwgOCDmraXkuYvliY3nmoTmiYDmnInlrp7pqozpg73lu7rnq4vlnKgi5aSn5bCP5YaZIC8g6L2s5Y+R5ZmoIC8g5p625p6EIui/meS6m+WBh+iuvuS4iu+8jOiAjOecn+ato+eahOagueWboOWPquaYr+S4gOS4quazqOWGjOihqOmHjOeahOepuuWtl+espuS4suOAgioq5Zyo5Yqo546v5aKD5LmL5YmN77yM5YWI5oqK6ZSZ6K+v5pel5b+X6K+76YCP44CCKioKCiMjIOS4gOasoeWujOaVtOaOkuafpeeahOiusOW9lQoKYHNjcmlwdHMvZXhwZXJpbWVudHMvYCDkuIvmmK/pgqPlh6Dova7nn6npmLXlvI/lr7nmr5TohJrmnKzjgILlroPku6znmoTku7flgLzkuI3lnKjkuo4i6IO955SoIu+8jOiAjOWcqOS6jioq6K6w5b2V5LqG5b2T5pe26K+V6L+H5ZOq5Lqb57uE5ZCI44CB5ZCE6Ieq55qE57uT5p6c5aaC5L2VKirvvJoKCnwg6ISa5pysIHwg6K+V5LqG5LuA5LmIIHwg57uT6K66IHwKfC0tLXwtLS18LS0tfAp8IGBvcmlnaW4tZml4LW1hdHJpeC5zaGAgfCDmmL7lvI8gb3ZlcnJpZGUgLyDnp7votbAgYXBpc2V0c2NoZW1hIC8gYnVpbHRpbiDmqKHlvI8gfCDmmL7lvI8gb3ZlcnJpZGUg5pyJ5pWI77yI6ZSZ6K+v6ZmNIDg5Je+8ie+8jOS9hioqT3JpZ2luIOagueacrOayoeWQr+WKqCoqIHwKfCBgb3JpZ2luLWZpeC1tYXRyaXgyLnNoYCB8IOeUqCB3aW5lIGJ1aWx0aW4g55qEIFBFIOimhuebliBWQysrIHwg5p625p6E5pCe6ZSZ77yINjQg5L2NIFBFIOWhnui/myBzeXN3b3c2NO+8ieKGkiDlhajpg6jlpLHotKUgfAp8IGBvcmlnaW4tZml4LW1hdHJpeDMuc2hgIHwg5L+u5q2j5p625p6EICsg5Y+q57uf6K6hIE9yaWdpbiDoh6rouqvnmoTplJnor68gfCDku43nhLblpLHotKUgfAp8IGBvcmlnaW4tZml4LW1hdHJpeDQuc2hgIHwgVkMrKyDotbAgYnVpbHRpbiB2cyBuYXRpdmUgfCDku43nhLblpLHotKUgfAoKKirov5nlh6Dova7pg73kuI3mmK8i5L+u5aW95LqGIu+8jOiAjOaYryLmiorplJnor6/ol4/otbfmnaXkuoYiKiog4oCU4oCUIOmUmeivr+aVsOS4i+mZjeaYr+WboOS4uiB3aW5lIOacjeWKoei/m+eoi+WFiOW0qeS6hu+8jE9yaWdpbiDljovmoLnmsqHot5HjgILliKTmlq3miJDotKXopoHnnIsqKuaooeWdl+aVsCoq5ZKMKirov5vnqIvmmK/lkKbnnJ/nmoTlkK/liqgqKu+8jOS4jeiDveWPqueci+mUmeivr+aVsOOAggo=
+# 文档索引
+
+## 目录结构
+
+| 路径 | 内容 |
+|---|---|
+| [`../README.md`](../README.md) | 主文档：快速开始、问题详解、踩坑清单、排障方法论 |
+| [`00-environment.md`](00-environment.md) | 环境要求、Neutron 部署、prefix 结构、硬件与渲染 |
+| [`troubleshooting.md`](troubleshooting.md) | 按症状索引的排障手册 |
+
+## 建议阅读顺序
+
+1. **只是想装起来用** → 直接看 [README 的快速开始](../README.md#快速开始)，第 3、4 步不能省
+2. **装不起来 / 内存暴涨** → [README 的问题详解](../README.md#问题详解850-mib秒-的内存暴涨) + [troubleshooting.md](troubleshooting.md)
+3. **想理解 Neutron 定制 wine 的特殊性** → [00-environment.md](00-environment.md)
+4. **想复现这次排查** → `../scripts/experiments/` 下的矩阵脚本 + 本文末尾的「一次完整排查的记录」
+
+## 本次排查的时间线（2026-12-07）
+
+| 阶段 | 做了什么 | 得到什么 |
+|---|---|---|
+| 1 | 怀疑 EGL / Wayland / 显存 | 全部排除 —— 那些改动都不是主因 |
+| 2 | `WINEDEBUG=+loaddll` 抓 2.2 MB 日志 | 看到 4123 次重复的 `import_dll` 错误 |
+| 3 | 画级联失败链 | 定位到 VC++ 这一环 |
+| 4 | 查 DLL 依赖（objdump） | 看到 `api-ms-win-crt-*` 依赖 |
+| 5 | 查 wine 的 API set 表 | ntdll 里 0 次出现 → 怀疑 wine 不支持 |
+| 6 | 查 AutoCAD/PS 的 prefix 做对照 | 文件一模一样 → 排除"文件缺失" |
+| 7 | 装 UCRT 转发器（Wine Bug 39437 的方案） | 错误数没降 → 排除"转发器缺失" |
+| 8 | 查 user.reg 的 DllOverrides | **发现 `"vcruntime140"=""`** |
+| 9 | 改成 `native,builtin` | **import_dll 错误归零** |
+
+**教训**：第 8 步之前的所有实验都建立在"大小写 / 转发器 / 架构"这些假设上，而真正的根因只是一个注册表里的空字符串。**在动环境之前，先把错误日志读透。**
+
+## 一次完整排查的记录
+
+`scripts/experiments/` 下是那几轮矩阵式对比脚本。它们的价值不在于"能用"，而在于**记录了当时试过哪些组合、各自的结果如何**：
+
+| 脚本 | 试了什么 | 结论 |
+|---|---|---|
+| `origin-fix-matrix.sh` | 显式 override / 移走 apisetschema / builtin 模式 | 显式 override 有效（错误降 89%），但**Origin 根本没启动** |
+| `origin-fix-matrix2.sh` | 用 wine builtin 的 PE 覆盖 VC++ | 架构搞错（64 位 PE 塞进 syswow64）→ 全部失败 |
+| `origin-fix-matrix3.sh` | 修正架构 + 只统计 Origin 自身的错误 | 仍然失败 |
+| `origin-fix-matrix4.sh` | VC++ 走 builtin vs native | 仍然失败 |
+
+**这几轮都不是"修好了"，而是"把错误藏起来了"** —— 错误数下降是因为 wine 服务进程先崩了，Origin 压根没跑。判断成败要看**模块数**和**进程是否真的启动**，不能只看错误数。

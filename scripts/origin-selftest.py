@@ -1,1 +1,190 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiCk9yaWdpbiAyMDI1YiDlip/og73oh6rmtYsg4oCU4oCUIOWcqCBPcmlnaW4g5YaF5bWMIFB5dGhvbiDph4zov5DooYwKPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KCueUqOazlSAoT3JpZ2luIOeql+WPoyDihpIg6ISa5pys56qX5Y+jIOKGkiDmlrDlu7og4oaSIOeymOi0tOS4i+mdoui/meihjCDihpIg6L+Q6KGMKToKICAgIGV4ZWMob3BlbihyJ1o6XGhvbWVcWllcLmxvY2FsXGJpblxvcmlnaW4tc2VsZnRlc3QucHknLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkpCgrmiJbogIXmiormnKzmlofku7bmi5bov5sgT3JpZ2luIOeql+WPo+OAggoK5rWL5LuA5LmIOgogICAgMS4gb3JpZ2lucHJvIC8gbnVtcHkgLyBwYW5kYXMg5a+85YWlCiAgICAyLiDmlrDlu7rlt6XkvZzooaggKyDlhpnlhaXmlbDmja4KICAgIDMuIOe6v+aAp+aLn+WQiCAo5YiG5p6Q5byV5pOOKQogICAgNC4gKiozRCDmm7LpnaLlm74qKiAo5riy5p+T6Lev5b6EIOKAlOKAlCDmnIDog73ogIPpqowgR1BVL0FOR0xFIOmCo+S4gOeOrykKICAgIDUuIOS/neWtmOW3peeoiyAoLm9wanUpICsg5a+85Ye6IFBORwogICAgNi4g5rGH5oC75oql5ZGK5YaZ5YiwIFo6XFxob21lXFxaWVxcLmxvY2FsXFxzdGF0ZVxcbmV1dHJvbi1vcmlnaW5cXHNlbGZ0ZXN0LXJlcG9ydC50eHQKIiIiCmltcG9ydCBvcwppbXBvcnQgc3lzCmltcG9ydCB0aW1lCmltcG9ydCB0cmFjZWJhY2sKClJFUE9SVCA9IHIiWjpcaG9tZVxaWVwubG9jYWxcc3RhdGVcbmV1dHJvbi1vcmlnaW5cc2VsZnRlc3QtcmVwb3J0LnR4dCIKTUFSS0VSID0gciJaOlxob21lXFpZXC5sb2NhbFxzdGF0ZVxuZXV0cm9uLW9yaWdpblxzZWxmdGVzdC1tYXJrZXIudHh0IgpfcmVzdWx0cyA9IFtdCgojIOKYhSDmnIDlhYjlhpkgbWFya2VyIOKAlOKAlCDnlKjmnaXljLrliIbjgIzohJrmnKzmoLnmnKzmsqHooqvosIPnlKjjgI3lkozjgIzooqvosIPnlKjkuobkvYblhoXpg6jlpLHotKXjgI3jgIIKIyAgIOi/meS4gOatpeWcqOS7u+S9lSBpbXBvcnQg5LmL5YmNLCDov54gaW1wb3J0IG9yaWdpbnBybyDlpLHotKXkuZ/og73nlZnkuIvnl5Xov7njgIIKdHJ5OgogICAgd2l0aCBvcGVuKE1BUktFUiwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmOgogICAgICAgIGYud3JpdGUoInNlbGZ0ZXN0IHNjcmlwdCBlbnRlcmVkIGF0ICVzXG4iICUgdGltZS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU06JVMiKSkKICAgICAgICBmLndyaXRlKCJhcmd2PSVyXG4iICUgKHN5cy5hcmd2LCkpCiAgICAgICAgZi53cml0ZSgiZXhlPSVyXG4iICUgKHN5cy5leGVjdXRhYmxlLCkpCmV4Y2VwdCBFeGNlcHRpb246CiAgICBwYXNzCgoKZGVmIHN0ZXAobmFtZSk6CiAgICAiIiLoo4XppbDlmag6IOi3keS4gOatpSwg6K6w5b2V5oiQ5YqfL+Wksei0peS4juiAl+aXtuOAguavj+atpee7k+adn+eri+WNs+iQveebmCwg5bSp5rqD5Lmf5LiN5Lii57uT5p6c44CCIiIiCiAgICBkZWYgZGVjbyhmbik6CiAgICAgICAgZGVmIHdyYXBwZXIoKmEsICoqa3cpOgogICAgICAgICAgICB0MCA9IHRpbWUudGltZSgpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHIgPSBmbigqYSwgKiprdykKICAgICAgICAgICAgICAgIGR0ID0gdGltZS50aW1lKCkgLSB0MAogICAgICAgICAgICAgICAgX3Jlc3VsdHMuYXBwZW5kKChuYW1lLCAiUEFTUyIsICIlNi4yZnMgICVzIiAlIChkdCwgciBpZiByIGVsc2UgIiIpKSkKICAgICAgICAgICAgICAgIHByaW50KCJbUEFTU10gJS0yMnMgJTYuMmZzICAlcyIgJSAobmFtZSwgZHQsIHIgaWYgciBlbHNlICIiKSkKICAgICAgICAgICAgICAgIHNhdmVfcmVwb3J0KCkKICAgICAgICAgICAgICAgIHJldHVybiByCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgIGR0ID0gdGltZS50aW1lKCkgLSB0MAogICAgICAgICAgICAgICAgdGIgPSB0cmFjZWJhY2suZm9ybWF0X2V4YyhsaW1pdD0zKQogICAgICAgICAgICAgICAgX3Jlc3VsdHMuYXBwZW5kKChuYW1lLCAiRkFJTCIsICIlNi4yZnMgICVzIiAlIChkdCwgZSkpKQogICAgICAgICAgICAgICAgcHJpbnQoIltGQUlMXSAlLTIycyAlNi4yZnMgICVzIiAlIChuYW1lLCBkdCwgZSkpCiAgICAgICAgICAgICAgICBwcmludCh0YikKICAgICAgICAgICAgICAgIHNhdmVfcmVwb3J0KCkKICAgICAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgcmV0dXJuIHdyYXBwZXIKICAgIHJldHVybiBkZWNvCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIDEKQHN0ZXAoImltcG9ydCBvcmlnaW5wcm8iKQpkZWYgdDEoKToKICAgIGltcG9ydCBvcmlnaW5wcm8gYXMgb3AKICAgIGltcG9ydCBudW1weSBhcyBucAogICAgaW1wb3J0IHBhbmRhcyBhcyBwZAogICAgcmV0dXJuICJvcmlnaW5wcm8gJXMgLyBudW1weSAlcyAvIHBhbmRhcyAlcyAvIHB5JXMiICUgKAogICAgICAgIG9wLl9fdmVyc2lvbl9fIGlmIGhhc2F0dHIob3AsICJfX3ZlcnNpb25fXyIpIGVsc2UgIj8iLAogICAgICAgIG5wLl9fdmVyc2lvbl9fLCBwZC5fX3ZlcnNpb25fXywgc3lzLnZlcnNpb24uc3BsaXQoKVswXSkKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gMgpAc3RlcCgi5paw5bu65bel5L2c6KGoK+WGmeaVsOaNriIpCmRlZiB0MigpOgogICAgaW1wb3J0IG51bXB5IGFzIG5wCiAgICBpbXBvcnQgb3JpZ2lucHJvIGFzIG9wCiAgICBvcC5zZXRfc2hvdygpCiAgICB3a3MgPSBvcC5uZXdfc2hlZXQoIlNlbGZUZXN0IiwgbG5hbWU9IlNlbGZUZXN0IikKICAgIHggPSBucC5saW5zcGFjZSgwLCAxMCwgMTAxKQogICAgeSA9IDMuMCAqIHggKyA3LjAKICAgIHdrcy5mcm9tX25wKHgsIHksIG5hbWVzPSgiWCIsICJZIikpCiAgICByZXR1cm4gIjEwMSDooYzlhpnlhaUgJXMiICUgd2tzLmNvbF9sYWJlbHNbMF0KCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gMwpAc3RlcCgi57q/5oCn5ouf5ZCIIikKZGVmIHQzKCk6CiAgICBpbXBvcnQgb3JpZ2lucHJvIGFzIG9wCiAgICBvcC5zZXRfc2hvdygpCiAgICB3a3MgPSBvcC5maW5kX3NoZWV0KCJTZWxmVGVzdCIpWzBdCiAgICBnbCA9IG9wLm5ld19ncmFwaCh0ZW1wbGF0ZT0ib3JpZ2luIikgICAgICAgICAgIyBvcmlnaW4g5qih5p2/ID0g5pWj54K5K+aLn+WQiAogICAgZ2wuYWRkX3Bsb3Qod2tzLCBjb2w9MSwgeD0wKQogICAgIyDnlKggTGFiVGFsayDlgZrnur/mgKfmi5/lkIggKOavlCBweXRob24gQVBJIOmAmueUqCkKICAgIGlwID0gb3AuZmluZF9ncmFwaChnbCkKICAgIHJlcyA9IGlwLmx0X2V4ZWMoImxheWVyLngubGluZWFyRml0KDEpIikgICAgICAjIDEgPSDliJcgWQogICAgZml0ID0gaXAubHRfZXhlYygibGF5ZXIueC5maXRZKCkiKQogICAgbnB0cyA9IGlwLmx0X2V4ZWMoImxheWVyLngubiIpCiAgICBzbG9wZSA9IGlwLmx0X2V4ZWMoImxheWVyLnguc2xvcGUiKQogICAgaWNwdCA9IGlwLmx0X2V4ZWMoImxheWVyLnguaW50ZXJjZXB0IikKICAgIHIyID0gaXAubHRfZXhlYygibGF5ZXIueC5yc3F1YXJlIikKICAgIHJldHVybiAic2xvcGU9JS40ZiBpbnRlcmNlcHQ9JS40ZiBSMj0lLjZmIG49JXMiICUgKAogICAgICAgIGZsb2F0KHNsb3BlKSwgZmxvYXQoaWNwdCksIGZsb2F0KHIyKSwgbnB0cykKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gNCAg5riy5p+T6Lev5b6ECkBzdGVwKCIzRCDmm7LpnaLlm74gKOa4suafk+i3r+W+hCkiKQpkZWYgdDQoKToKICAgIGltcG9ydCBudW1weSBhcyBucAogICAgaW1wb3J0IG9yaWdpbnBybyBhcyBvcAogICAgb3Auc2V0X3Nob3coKQogICAgd2tzID0gb3AubmV3X3NoZWV0KCJTdXJmYWNlIiwgbG5hbWU9IlN1cmZhY2UiKQogICAgeHggPSBucC5saW5zcGFjZSgtNSwgNSwgNDEpCiAgICB5eSA9IG5wLmxpbnNwYWNlKC01LCA1LCA0MSkKICAgIFgsIFkgPSBucC5tZXNoZ3JpZCh4eCwgeXkpCiAgICBaID0gbnAuc2luKG5wLnNxcnQoWCAqKiAyICsgWSAqKiAyKSkKICAgIHdrcy5mcm9tX25wKFgucmF2ZWwoKSwgWS5yYXZlbCgpLCBaLnJhdmVsKCksIG5hbWVzPSgiWCIsICJZIiwgIloiKSkKICAgIGdsID0gb3AubmV3X2dyYXBoKHRlbXBsYXRlPSJzdXJmYWNlM2QiKQogICAgaXAgPSBvcC5maW5kX2dyYXBoKGdsKQogICAgaXAubHRfZXhlYygid29ya3NoZWV0IC1wIFN1cmZhY2U7IHBsb3QzZCAxOyBwbG90PTMwMjsiKSAgICMgMzAyID0g5LiJ57u05puy6Z2iCiAgICAjIOW8uuWItumHjee7mCwg6K6p5riy5p+T6Lev5b6E55yf5q2j6LeR6LW35p2lCiAgICBpcC5sdF9leGVjKCJsYXllciAtaSAxOyByZWZyZXNoOyIpCiAgICB0aW1lLnNsZWVwKDIpCiAgICBsYXllciA9IGlwLmx0X2V4ZWMoImxheWVyLmNvdW50IikKICAgIHJldHVybiAi5Zu+5bGC5pWwPSVzICgzRCDmm7LpnaLlt7Llu7rnq4vlubbph43nu5gpIiAlIGxheWVyCgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIDUKQHN0ZXAoIuS/neWtmOW3peeoiyvlr7zlh7pQTkciKQpkZWYgdDUoKToKICAgIGltcG9ydCBvcmlnaW5wcm8gYXMgb3AKICAgIG9wLnNldF9zaG93KCkKICAgIG91dCA9IHIiWjpcaG9tZVxaWVwubG9jYWxcc3RhdGVcbmV1dHJvbi1vcmlnaW5cc2VsZnRlc3Qub3BqdSIKICAgIG9wLnNhdmVfcHJvamVjdChvdXQpCiAgICBwbmcgPSByIlo6XGhvbWVcWllcLmxvY2FsXHN0YXRlXG5ldXRyb24tb3JpZ2luXHNlbGZ0ZXN0LnBuZyIKICAgIGlwID0gb3AuZmluZF9ncmFwaCgpCiAgICBvayA9IEZhbHNlCiAgICBpZiBpcDoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGlwLmx0X2V4ZWMoJ2V4cEdyYXBoIHR5cGU6PXBuZyBmaWxlbmFtZTo9IiVzIjsnICUgcG5nKQogICAgICAgICAgICBvayA9IFRydWUKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCiAgICBzaXplID0gb3MucGF0aC5nZXRzaXplKG91dCkgaWYgb3MucGF0aC5leGlzdHMob3V0KSBlbHNlIDAKICAgIHJldHVybiAi5bel56iLICVkIGJ5dGVzLCBQTkcg5a+85Ye6PSVzIiAlIChzaXplLCBvaykKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5rGH5oC7CmRlZiBzYXZlX3JlcG9ydCgpOgogICAgIiIi5oqK5b2T5YmN57uT5p6c6JC955uYIOKAlOKAlCDmr4/mraXpg73osIMsIOS4remAlOW0qea6g+S5n+S4jeS4oiIiIgogICAgbnBhc3MgPSBzdW0oMSBmb3IgXywgcywgXyBpbiBfcmVzdWx0cyBpZiBzID09ICJQQVNTIikKICAgIGxpbmVzID0gWyJPcmlnaW4gMjAyNWIg6Ieq5rWL5oql5ZGKICAiICsgdGltZS5zdHJmdGltZSgiJVktJW0tJWQgJUg6JU06JVMiKSwKICAgICAgICAgICAgICI9IiAqIDYyXQogICAgZm9yIG5hbWUsIHN0LCBkZXQgaW4gX3Jlc3VsdHM6CiAgICAgICAgbGluZXMuYXBwZW5kKCIlLTVzICUtMjRzICVzIiAlIChzdCwgbmFtZSwgZGV0KSkKICAgIGxpbmVzLmFwcGVuZCgiLSIgKiA2MikKICAgIGxpbmVzLmFwcGVuZCgi6YCa6L+HICVkIC8gJWQiICUgKG5wYXNzLCBsZW4oX3Jlc3VsdHMpKSkKICAgIGxpbmVzLmFwcGVuZCgiKOacrOaWh+S7tuavj+atpeWIt+aWsCkiKQogICAgdHJ5OgogICAgICAgIGQgPSBvcy5wYXRoLmRpcm5hbWUoUkVQT1JUKQogICAgICAgIGlmIGQgYW5kIG5vdCBvcy5wYXRoLmlzZGlyKGQpOgogICAgICAgICAgICBvcy5tYWtlZGlycyhkKQogICAgICAgIHdpdGggb3BlbihSRVBPUlQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSgiXG4iLmpvaW4obGluZXMpKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCgoKZGVmIHN1bW1hcnkoKToKICAgIHByaW50KCJcbiIgKyAiPSIgKiA2MCkKICAgIHByaW50KCIgT3JpZ2luIDIwMjViIOiHqua1i+axh+aAuyIpCiAgICBwcmludCgiPSIgKiA2MCkKICAgIG5wYXNzID0gc3VtKDEgZm9yIF8sIHMsIF8gaW4gX3Jlc3VsdHMgaWYgcyA9PSAiUEFTUyIpCiAgICBmb3IgbmFtZSwgc3QsIGRldCBpbiBfcmVzdWx0czoKICAgICAgICBtYXJrID0gIuKchSIgaWYgc3QgPT0gIlBBU1MiIGVsc2UgIuKdjCIKICAgICAgICBwcmludCgiICVzICUtMjRzICVzIiAlIChtYXJrLCBuYW1lLCBkZXQpKQogICAgcHJpbnQoIi0iICogNjApCiAgICBwcmludCgiIOmAmui/hyAlZCAvICVkIiAlIChucGFzcywgbGVuKF9yZXN1bHRzKSkpCiAgICBzYXZlX3JlcG9ydCgpCiAgICBwcmludCgiXG4g5oql5ZGK5bey5YaZ5YWlOiAiICsgUkVQT1JUKQogICAgcHJpbnQoIj0iICogNjApCiAgICByZXR1cm4gbnBhc3MgPT0gbGVuKF9yZXN1bHRzKQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDot5EKcHJpbnQoIk9yaWdpbiAyMDI1YiDlip/og73oh6rmtYvlvIDlp4tcbiIpCnQxKCk7IHQyKCk7IHQzKCk7IHQ0KCk7IHQ1KCkKYWxsb2sgPSBzdW1tYXJ5KCkKcHJpbnQoIlxu57uT6K66OiAiICsgKCLlhajpg6jpgJrov4cg4pyFIiBpZiBhbGxvayBlbHNlICLmnInlpLHotKXpobksIOingeS4iumdoiDinYwiKSkK
+# -*- coding: utf-8 -*-
+"""
+Origin 2025b 功能自测 —— 在 Origin 内嵌 Python 里运行
+=====================================================
+
+用法 (Origin 窗口 → 脚本窗口 → 新建 → 粘贴下面这行 → 运行):
+    exec(open(r'Z:\home\ZY\.local\bin\origin-selftest.py', encoding='utf-8').read())
+
+或者把本文件拖进 Origin 窗口。
+
+测什么:
+    1. originpro / numpy / pandas 导入
+    2. 新建工作表 + 写入数据
+    3. 线性拟合 (分析引擎)
+    4. **3D 曲面图** (渲染路径 —— 最能考验 GPU/ANGLE 那一环)
+    5. 保存工程 (.opju) + 导出 PNG
+    6. 汇总报告写到 Z:\\home\\ZY\\.local\\state\\neutron-origin\\selftest-report.txt
+"""
+import os
+import sys
+import time
+import traceback
+
+REPORT = r"Z:\home\ZY\.local\state\neutron-origin\selftest-report.txt"
+MARKER = r"Z:\home\ZY\.local\state\neutron-origin\selftest-marker.txt"
+_results = []
+
+# ★ 最先写 marker —— 用来区分「脚本根本没被调用」和「被调用了但内部失败」。
+#   这一步在任何 import 之前, 连 import originpro 失败也能留下痕迹。
+try:
+    with open(MARKER, "w", encoding="utf-8") as f:
+        f.write("selftest script entered at %s\n" % time.strftime("%Y-%m-%d %H:%M:%S"))
+        f.write("argv=%r\n" % (sys.argv,))
+        f.write("exe=%r\n" % (sys.executable,))
+except Exception:
+    pass
+
+
+def step(name):
+    """装饰器: 跑一步, 记录成功/失败与耗时。每步结束立即落盘, 崩溃也不丢结果。"""
+    def deco(fn):
+        def wrapper(*a, **kw):
+            t0 = time.time()
+            try:
+                r = fn(*a, **kw)
+                dt = time.time() - t0
+                _results.append((name, "PASS", "%6.2fs  %s" % (dt, r if r else "")))
+                print("[PASS] %-22s %6.2fs  %s" % (name, dt, r if r else ""))
+                save_report()
+                return r
+            except Exception as e:
+                dt = time.time() - t0
+                tb = traceback.format_exc(limit=3)
+                _results.append((name, "FAIL", "%6.2fs  %s" % (dt, e)))
+                print("[FAIL] %-22s %6.2fs  %s" % (name, dt, e))
+                print(tb)
+                save_report()
+                return None
+        return wrapper
+    return deco
+
+
+# ---------------------------------------------------------------- 1
+@step("import originpro")
+def t1():
+    import originpro as op
+    import numpy as np
+    import pandas as pd
+    return "originpro %s / numpy %s / pandas %s / py%s" % (
+        op.__version__ if hasattr(op, "__version__") else "?",
+        np.__version__, pd.__version__, sys.version.split()[0])
+
+
+# ---------------------------------------------------------------- 2
+@step("新建工作表+写数据")
+def t2():
+    import numpy as np
+    import originpro as op
+    op.set_show()
+    wks = op.new_sheet("SelfTest", lname="SelfTest")
+    x = np.linspace(0, 10, 101)
+    y = 3.0 * x + 7.0
+    wks.from_np(x, y, names=("X", "Y"))
+    return "101 行写入 %s" % wks.col_labels[0]
+
+
+# ---------------------------------------------------------------- 3
+@step("线性拟合")
+def t3():
+    import originpro as op
+    op.set_show()
+    wks = op.find_sheet("SelfTest")[0]
+    gl = op.new_graph(template="origin")          # origin 模板 = 散点+拟合
+    gl.add_plot(wks, col=1, x=0)
+    # 用 LabTalk 做线性拟合 (比 python API 通用)
+    ip = op.find_graph(gl)
+    res = ip.lt_exec("layer.x.linearFit(1)")      # 1 = 列 Y
+    fit = ip.lt_exec("layer.x.fitY()")
+    npts = ip.lt_exec("layer.x.n")
+    slope = ip.lt_exec("layer.x.slope")
+    icpt = ip.lt_exec("layer.x.intercept")
+    r2 = ip.lt_exec("layer.x.rsquare")
+    return "slope=%.4f intercept=%.4f R2=%.6f n=%s" % (
+        float(slope), float(icpt), float(r2), npts)
+
+
+# ---------------------------------------------------------------- 4  渲染路径
+@step("3D 曲面图 (渲染路径)")
+def t4():
+    import numpy as np
+    import originpro as op
+    op.set_show()
+    wks = op.new_sheet("Surface", lname="Surface")
+    xx = np.linspace(-5, 5, 41)
+    yy = np.linspace(-5, 5, 41)
+    X, Y = np.meshgrid(xx, yy)
+    Z = np.sin(np.sqrt(X ** 2 + Y ** 2))
+    wks.from_np(X.ravel(), Y.ravel(), Z.ravel(), names=("X", "Y", "Z"))
+    gl = op.new_graph(template="surface3d")
+    ip = op.find_graph(gl)
+    ip.lt_exec("worksheet -p Surface; plot3d 1; plot=302;")   # 302 = 三维曲面
+    # 强制重绘, 让渲染路径真正跑起来
+    ip.lt_exec("layer -i 1; refresh;")
+    time.sleep(2)
+    layer = ip.lt_exec("layer.count")
+    return "图层数=%s (3D 曲面已建立并重绘)" % layer
+
+
+# ---------------------------------------------------------------- 5
+@step("保存工程+导出PNG")
+def t5():
+    import originpro as op
+    op.set_show()
+    out = r"Z:\home\ZY\.local\state\neutron-origin\selftest.opju"
+    op.save_project(out)
+    png = r"Z:\home\ZY\.local\state\neutron-origin\selftest.png"
+    ip = op.find_graph()
+    ok = False
+    if ip:
+        try:
+            ip.lt_exec('expGraph type:=png filename:="%s";' % png)
+            ok = True
+        except Exception:
+            pass
+    size = os.path.getsize(out) if os.path.exists(out) else 0
+    return "工程 %d bytes, PNG 导出=%s" % (size, ok)
+
+
+# ---------------------------------------------------------------- 汇总
+def save_report():
+    """把当前结果落盘 —— 每步都调, 中途崩溃也不丢"""
+    npass = sum(1 for _, s, _ in _results if s == "PASS")
+    lines = ["Origin 2025b 自测报告  " + time.strftime("%Y-%m-%d %H:%M:%S"),
+             "=" * 62]
+    for name, st, det in _results:
+        lines.append("%-5s %-24s %s" % (st, name, det))
+    lines.append("-" * 62)
+    lines.append("通过 %d / %d" % (npass, len(_results)))
+    lines.append("(本文件每步刷新)")
+    try:
+        d = os.path.dirname(REPORT)
+        if d and not os.path.isdir(d):
+            os.makedirs(d)
+        with open(REPORT, "w", encoding="utf-8") as f:
+            f.write("\n".join(lines))
+    except Exception:
+        pass
+
+
+def summary():
+    print("\n" + "=" * 60)
+    print(" Origin 2025b 自测汇总")
+    print("=" * 60)
+    npass = sum(1 for _, s, _ in _results if s == "PASS")
+    for name, st, det in _results:
+        mark = "✅" if st == "PASS" else "❌"
+        print(" %s %-24s %s" % (mark, name, det))
+    print("-" * 60)
+    print(" 通过 %d / %d" % (npass, len(_results)))
+    save_report()
+    print("\n 报告已写入: " + REPORT)
+    print("=" * 60)
+    return npass == len(_results)
+
+
+# ---------------------------------------------------------------- 跑
+print("Origin 2025b 功能自测开始\n")
+t1(); t2(); t3(); t4(); t5()
+allok = summary()
+print("\n结论: " + ("全部通过 ✅" if allok else "有失败项, 见上面 ❌"))

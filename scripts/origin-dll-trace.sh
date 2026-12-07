@@ -1,1 +1,108 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1kbGwtdHJhY2Uuc2gg4oCU4oCUIOiusOW9lSBPcmlnaW4g5ZCv5Yqo5pe25q+P5LiqIERMTCDooqvliqDovb3kuoblh6DmrKEKIwojIOeUqOazlToKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1kbGwtdHJhY2Uuc2gKIwojIOS4uuS7gOS5iDog5YaF5a2Y5o6i6ZKI5pi+56S6CiMgICAgIMK3IOWNleS4gCBbYW5vbl0g5pig5bCE5LuOIDk5IE1pQiDnur/mgKfplb/liLAgNTcyMCBNaUIgKOe6piA4NTAgTWlCL+enkikKIyAgICAgwrcgRExMOnZjcnVudGltZTE0MF8xLmRsbCDnmoQgUnNzIOS7jiAxLjIg5rao5YiwIDQ3LjYgTWlCCiMgICAgICAgKOaOoumSiOaMieaWh+S7tuWQjeiBmuWQiCwg5omA5Lul6L+Z6K+05piO5a6D6KKrKirlj43lpI3liqDovb0qKiwg5q+P5qyh5LiA5Liq5pawIFZNQSkKIyAgICAgwrcg5q+P6L2u6YO95Ye6546w5paw55qE5LiA5om5IERMTDogT3V0bC5kbGwgLyBPU3RyaW5ncy5kbGwgLyBtZmMxNDB1LmRsbCAvCiMgICAgICAgb3BlbmN2X3ZpZGVvaW8uZGxsIC8gb3BlbmN2X2NvcmUuZGxsIC8gY3J5cHQzMi5kbGwKIyA9PiDlvLrng4jmjIflkJHjgIzmn5DkuKrlrZDns7vnu5/ooqvlj43lpI3liJ3lp4vljJbjgI3jgIIKIyAgICBXSU5FREVCVUc9K2xvYWRkbGwg5Lya5omT5Y2w5q+P5qyh5Yqg6L29LCDmlbDkuIDkuIvmrKHmlbDljbPlj6/noa7orqTjgIIKc2V0IC11byBwaXBlZmFpbAoKIyDlhazlhbHnjq/looPmjqLmtYsgKOingSBfbmV1dHJvbl9lbnYuc2gpCnNvdXJjZSAiJChkaXJuYW1lICIkKHJlYWRsaW5rIC1mICIkMCIpIikvX25ldXRyb25fZW52LnNoIgpwcmVmaXg9IiRQUkVGSVhfRElSIgp3aW5lYmluPSIkV0lOX0JJTiIKbGliMzI9IiRMSUIzMiIKZXhlX2Rpcj0iJHByZWZpeC9kcml2ZV9jL1Byb2dyYW0gRmlsZXMvT3JpZ2luTGFiL09yaWdpbjIwMjViIgoKb3V0X2Rpcj0iJEhPTUUvLmxvY2FsL3N0YXRlL25ldXRyb24tb3JpZ2luIgpta2RpciAtcCAiJG91dF9kaXIiCnRyYWNlPSIkb3V0X2Rpci9sb2FkZGxsLSQoZGF0ZSArJVklbSVkLSVIJU0lUykubG9nIgoKW1sgLXggIiR3aW5lYmluL3dpbmUiIF1dIHx8IHsgZWNobyAi5om+5LiN5YiwIHdpbmU6ICR3aW5lYmluL3dpbmUiID4mMjsgZXhpdCAxOyB9CltbIC1mICIkZXhlX2Rpci9PcmlnaW42NC5leGUiIF1dIHx8IHsgZWNobyAi5om+5LiN5YiwIE9yaWdpbjY0LmV4ZSIgPiYyOyBleGl0IDE7IH0KCmV4cG9ydCBXSU5FUFJFRklYPSIkcHJlZml4IiBXSU5FQVJDSD13aW42NCBESVNQTEFZPSIke0RJU1BMQVk6LTowfSIKZXhwb3J0IFdJTkVTRVJWRVI9IiR3aW5lYmluL3dpbmVzZXJ2ZXIiIFBBVEg9IiR3aW5lYmluOiRQQVRIIgojIOS4jiBvcmlnaW4yMDI1YiDkv53mjIHkuIDoh7Qg4oCU4oCUIOS5i+WJjei/memHjOWGmeatuyAibXNjb3JlZSxtc2h0bWw9IiDkvJropobnm5blkK/liqjlmajnmoTorr7nva4sCiMg5a+86Ie06L+96Liq5Yiw55qE546w6LGh5LiO5a6e6ZmF5ZCv5Yqo5LiN56ymKOi4qei/h+S4gOasoSnjgIIKZXhwb3J0IFdJTkVETExPVkVSUklERVM9IiR7V0lORURMTE9WRVJSSURFUzotbXNjb3JlZT1uLG1zaHRtbD1iLHZjcnVudGltZTE0MD1uLHZjcnVudGltZTE0MF8xPW4sdmNydW50aW1lMTQwX3RocmVhZHM9bixtc3ZjcDE0MD1uLG1zdmNwMTQwXzE9bixtc3ZjcDE0MF8yPW4sbXN2Y3AxNDBfYXRvbWljX3dhaXQ9bixtc3ZjcDE0MF9jb2RlY3Z0X2lkcz1uLGNvbmNydDE0MD1ufSIKZXhwb3J0IExEX0xJQlJBUllfUEFUSD0iJGxpYjMyJHtMRF9MSUJSQVJZX1BBVEg6KzokTERfTElCUkFSWV9QQVRIfSIKZXhwb3J0IFdJTkVERUJVRz0iK2xvYWRkbGwiCiMg5LiOIG9yaWdpbjIwMjViIOS/neaMgeS4gOiHtDogV2F5bGFuZCDkvJror53kuIvkuI3orr4gRElTUExBWQppZiBbWyAiJHtYREdfU0VTU0lPTl9UWVBFOi19IiA9PSAid2F5bGFuZCIgfHwgLW4gIiR7V0FZTEFORF9ESVNQTEFZOi19IiBdXTsgdGhlbgogICAgdW5zZXQgRElTUExBWQogICAgZXhwb3J0IFdBWUxBTkRfRElTUExBWT0iJHtXQVlMQU5EX0RJU1BMQVk6LXdheWxhbmQtMH0iCmVsc2UKICAgIGV4cG9ydCBESVNQTEFZPSIke0RJU1BMQVk6LTowfSIKZmkKCmVjaG8gIj09PSDlkK/liqggT3JpZ2luIOW5tuiusOW9lSBETEwg5Yqg6L29ID09PSIKZWNobyAiICDml6Xlv5c6ICR0cmFjZSIKZWNobyAiICAoT3JpZ2luIOS8muWcqOWNgeWHoOenkuWGheiiqyBPT00g5p2A5o6JLCDlsZ7mraPluLgpIgplY2hvCgpjZCAiJGV4ZV9kaXIiIHx8IGV4aXQgMQppZiBbWyAteCAiJEhPTUUvLmxvY2FsL2Jpbi93aW5lLW5vYnVzIiBdXTsgdGhlbgogICAgcnVubmVyPSgiJEhPTUUvLmxvY2FsL2Jpbi93aW5lLW5vYnVzIiAiJHdpbmViaW4vd2luZSIpCmVsc2UKICAgIHJ1bm5lcj0oIiR3aW5lYmluL3dpbmUiKQpmaQoKIyDlkI7lj7Dot5EsIOiuqeWug+iHquW3seaSnuS4iuWGheWtmOS4iumZkAooICIke3J1bm5lcltAXX0iIE9yaWdpbjY0LmV4ZSA+ICIkdHJhY2UiIDI+JjEgJiApCgojIOetieWug+iiq+adgOaOieaIlui2heaXtgpmb3IgaSBpbiAkKHNlcSAxIDQwKTsgZG8KICAgIHBncmVwIC1mICJPcmlnaW42NFwuZXhlIiA+L2Rldi9udWxsIDI+JjEgfHwgYnJlYWsKICAgIHNsZWVwIDEKZG9uZQpzbGVlcCAyCgpzaXplPSQoZHUgLWggIiR0cmFjZSIgMj4vZGV2L251bGwgfCBjdXQgLWYxKQplY2hvICIgIOaXpeW/l+Wkp+WwjzogJHNpemUiCmVjaG8KCmlmIFtbICEgLXMgIiR0cmFjZSIgXV07IHRoZW4KICAgIGVjaG8gIuKdjCDml6Xlv5fkuLrnqbog4oCU4oCUIFdJTkVERUJVRyDlj6/og73msqHnlJ/mlYgiCiAgICBleGl0IDEKZmkKCmVjaG8gIj09PSDmr4/kuKogRExMIOiiq+WKoOi9veeahOasoeaVsCAo5YmNIDMwKSA9PT0iCmVjaG8gIiAg5qC85byPOiBMb2FkZWQgPOi3r+W+hD4gYXQgPOWcsOWdgD46IDznsbvlnos+IgplY2hvCiMgd2luZSDnmoQgbG9hZGRsbCDovpPlh7rmoLzlvI86ICdMb2FkZWQgTCI86Lev5b6EPiIgYXQgPOWcsOWdgD46IGJ1aWx0aW4nClJFPSdMb2FkZWQgTCJbXiJdK1wuZGxsIiBhdCBbMC05YS1mXSsnCmVjaG8gIj09PSDmr4/kuKogRExMIOiiq+WKoOi9veeahOasoeaVsCAo5YmNIDMwKSA9PT0iCmdyZXAgLWEgLW8gLUUgIiRSRSIgIiR0cmFjZSIgMj4vZGV2L251bGwgXAogICAgfCBhd2sgJ3twcmludCAkMn0nIHwgc29ydCB8IHVuaXEgLWMgfCBzb3J0IC1ybiB8IGhlYWQgLTMwIHwgd2hpbGUgcmVhZCAtciBuIGY7IGRvCiAgICBwcmludGYgIiAgJTVkIOasoSAgJXNcbiIgIiRuIiAiJChiYXNlbmFtZSAiJGYiKSIKZG9uZQoKZWNobwplY2hvICI9PT0g5Yqg6L295qyh5pWw5pyA5aSa55qEIERMTCAo5Y+q566XID4xIOasoeeahCkgPT09IgpncmVwIC1hIC1vIC1FICIkUkUiICIkdHJhY2UiIDI+L2Rldi9udWxsIFwKICAgIHwgYXdrICd7cHJpbnQgJDJ9JyB8IHNvcnQgfCB1bmlxIC1jIHwgc29ydCAtcm4gfCBhd2sgJyQxPjEnIHwgaGVhZCAtMjAgfCB3aGlsZSByZWFkIC1yIG4gZjsgZG8KICAgIHByaW50ZiAiICDimqDvuI8gICU1ZCDmrKEgICVzXG4iICIkbiIgIiQoYmFzZW5hbWUgIiRmIikiCmRvbmUKCmVjaG8KZWNobyAiPT09IGltcG9ydF9kbGwg5aSx6LSl57uf6K6hICjmnIDph43opoEpID09PSIKZ3JlcCAtYSAtYyAiaW1wb3J0X2RsbCIgIiR0cmFjZSIgMj4vZGV2L251bGwgfCBzZWQgJ3MvXi8gIOaAu+aVsDogLycKZ3JlcCAtYSAtbyAtRSAnTGlicmFyeSBbXiBdKyBcKHdoaWNoIGlzIG5lZWRlZCBieScgIiR0cmFjZSIgMj4vZGV2L251bGwgXAogICAgfCBzZWQgJ3MvTGlicmFyeSAvLzsgcy8gKHdoaWNoIGlzIG5lZWRlZCBieS8vJyB8IHNvcnQgfCB1bmlxIC1jIHwgc29ydCAtcm4gfCBoZWFkIC0xMCB8IHNlZCAncy9eLyAgICAvJwoKZWNobwplY2hvICI9PT0g5pe26Ze057q/OiDliY0gNDAg5qyh5Yqg6L29ID09PSIKZ3JlcCAtYSAtbyAtRSAiJFJFIiAiJHRyYWNlIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTQwIHwgYXdrICd7cHJpbnQgIiAgIiAkMn0nIHwgc2VkICdzIy4qW1xcL10jIycKCmVjaG8KZWNobyAiPT09IOiLpeWQjOS4gCBETEwg5Ye6546w5aSa5qyhID0g5Y+N5aSN5Yid5aeL5YyWID09PSIKZWNobyAiICDmiorkuIrpnaLov5nmrrXlj5HmiJEsIOaIkeiDveWIpOaWreaYr+WTquS4quWtkOezu+e7n+WcqOW+queOr+OAgiIKZWNobyAiICDlrozmlbTml6Xlv5c6ICR0cmFjZSIK
+#!/usr/bin/env bash
+# origin-dll-trace.sh —— 记录 Origin 启动时每个 DLL 被加载了几次
+#
+# 用法:
+#   bash ~/.local/bin/origin-dll-trace.sh
+#
+# 为什么: 内存探针显示
+#     · 单一 [anon] 映射从 99 MiB 线性长到 5720 MiB (约 850 MiB/秒)
+#     · DLL:vcruntime140_1.dll 的 Rss 从 1.2 涨到 47.6 MiB
+#       (探针按文件名聚合, 所以这说明它被**反复加载**, 每次一个新 VMA)
+#     · 每轮都出现新的一批 DLL: Outl.dll / OStrings.dll / mfc140u.dll /
+#       opencv_videoio.dll / opencv_core.dll / crypt32.dll
+# => 强烈指向「某个子系统被反复初始化」。
+#    WINEDEBUG=+loaddll 会打印每次加载, 数一下次数即可确认。
+set -uo pipefail
+
+# 公共环境探测 (见 _neutron_env.sh)
+source "$(dirname "$(readlink -f "$0")")/_neutron_env.sh"
+prefix="$PREFIX_DIR"
+winebin="$WIN_BIN"
+lib32="$LIB32"
+exe_dir="$prefix/drive_c/Program Files/OriginLab/Origin2025b"
+
+out_dir="$HOME/.local/state/neutron-origin"
+mkdir -p "$out_dir"
+trace="$out_dir/loaddll-$(date +%Y%m%d-%H%M%S).log"
+
+[[ -x "$winebin/wine" ]] || { echo "找不到 wine: $winebin/wine" >&2; exit 1; }
+[[ -f "$exe_dir/Origin64.exe" ]] || { echo "找不到 Origin64.exe" >&2; exit 1; }
+
+export WINEPREFIX="$prefix" WINEARCH=win64 DISPLAY="${DISPLAY:-:0}"
+export WINESERVER="$winebin/wineserver" PATH="$winebin:$PATH"
+# 与 origin2025b 保持一致 —— 之前这里写死 "mscoree,mshtml=" 会覆盖启动器的设置,
+# 导致追踪到的现象与实际启动不符(踩过一次)。
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree=n,mshtml=b,vcruntime140=n,vcruntime140_1=n,vcruntime140_threads=n,msvcp140=n,msvcp140_1=n,msvcp140_2=n,msvcp140_atomic_wait=n,msvcp140_codecvt_ids=n,concrt140=n}"
+export LD_LIBRARY_PATH="$lib32${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export WINEDEBUG="+loaddll"
+# 与 origin2025b 保持一致: Wayland 会话下不设 DISPLAY
+if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+    unset DISPLAY
+    export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+else
+    export DISPLAY="${DISPLAY:-:0}"
+fi
+
+echo "=== 启动 Origin 并记录 DLL 加载 ==="
+echo "  日志: $trace"
+echo "  (Origin 会在十几秒内被 OOM 杀掉, 属正常)"
+echo
+
+cd "$exe_dir" || exit 1
+if [[ -x "$HOME/.local/bin/wine-nobus" ]]; then
+    runner=("$HOME/.local/bin/wine-nobus" "$winebin/wine")
+else
+    runner=("$winebin/wine")
+fi
+
+# 后台跑, 让它自己撞上内存上限
+( "${runner[@]}" Origin64.exe > "$trace" 2>&1 & )
+
+# 等它被杀掉或超时
+for i in $(seq 1 40); do
+    pgrep -f "Origin64\.exe" >/dev/null 2>&1 || break
+    sleep 1
+done
+sleep 2
+
+size=$(du -h "$trace" 2>/dev/null | cut -f1)
+echo "  日志大小: $size"
+echo
+
+if [[ ! -s "$trace" ]]; then
+    echo "❌ 日志为空 —— WINEDEBUG 可能没生效"
+    exit 1
+fi
+
+echo "=== 每个 DLL 被加载的次数 (前 30) ==="
+echo "  格式: Loaded <路径> at <地址>: <类型>"
+echo
+# wine 的 loaddll 输出格式: 'Loaded L"<路径>" at <地址>: builtin'
+RE='Loaded L"[^"]+\.dll" at [0-9a-f]+'
+echo "=== 每个 DLL 被加载的次数 (前 30) ==="
+grep -a -o -E "$RE" "$trace" 2>/dev/null \
+    | awk '{print $2}' | sort | uniq -c | sort -rn | head -30 | while read -r n f; do
+    printf "  %5d 次  %s\n" "$n" "$(basename "$f")"
+done
+
+echo
+echo "=== 加载次数最多的 DLL (只算 >1 次的) ==="
+grep -a -o -E "$RE" "$trace" 2>/dev/null \
+    | awk '{print $2}' | sort | uniq -c | sort -rn | awk '$1>1' | head -20 | while read -r n f; do
+    printf "  ⚠️  %5d 次  %s\n" "$n" "$(basename "$f")"
+done
+
+echo
+echo "=== import_dll 失败统计 (最重要) ==="
+grep -a -c "import_dll" "$trace" 2>/dev/null | sed 's/^/  总数: /'
+grep -a -o -E 'Library [^ ]+ \(which is needed by' "$trace" 2>/dev/null \
+    | sed 's/Library //; s/ (which is needed by//' | sort | uniq -c | sort -rn | head -10 | sed 's/^/    /'
+
+echo
+echo "=== 时间线: 前 40 次加载 ==="
+grep -a -o -E "$RE" "$trace" 2>/dev/null | head -40 | awk '{print "  " $2}' | sed 's#.*[\\/]##'
+
+echo
+echo "=== 若同一 DLL 出现多次 = 反复初始化 ==="
+echo "  把上面这段发我, 我能判断是哪个子系统在循环。"
+echo "  完整日志: $trace"

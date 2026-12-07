@@ -1,1 +1,131 @@
-JyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09Cicgb3JpZ2luLXNlbGZ0ZXN0LnZicyAtIGRyaXZlIE9yaWdpbiBzZWxmLXRlc3QgdGhyb3VnaCB0aGUgQ09NIGludGVyZmFjZQonCicgV0hZIFRISVMgRklMRSBJUyBQVVJFIEFTQ0lJOgonICAgVkJTY3JpcHQgcmVhZHMgLnZicyBmaWxlcyBhcyBBTlNJIChzeXN0ZW0gY29kZSBwYWdlKSwgTk9UIFVURi04LgonICAgQ2hpbmVzZSBjaGFyYWN0ZXJzIGluIHN0cmluZyBsaXRlcmFscyBjYW4gYnJlYWsgdGhlIHBhcnNlci4KJyAgIFNvOiBubyBub24tQVNDSUkgYnl0ZXMgYW55d2hlcmUgaW4gdGhpcyBmaWxlLgonCicgSE9XIElUIFdPUktTOgonICAgT3JpZ2luIHJlZ2lzdGVycyBpdHNlbGYgYXMgYW4gb3V0LW9mLXByb2Nlc3MgQ09NIHNlcnZlcjoKJyAgICAgICBIS0NSXE9yaWdpbi5BcHBsaWNhdGlvbiAgIC0+IENMU0lEIHtCMEYyMTk3Ny04QUFCLTQ2MzItQTczRC01MjhCOTA5QzU2NjN9CicgICAgICAgSEtDUlxPcmlnaW4uQXBwbGljYXRpb25TSSAtPiBDTFNJRCB7MkYyMzRBMDEtQTRFQi00RUFCLUExMzAtQTEzQzk3OTUzRjBCfQonICAgICAgIExvY2FsU2VydmVyMzIgPSBDOlxQUk9HfkZCVVxPUklHflVRNFxPUklHfklJUlxPcmlnaW42NC5leGUKJwonICAgT3JpZ2luLkFwcGxpY2F0aW9uICAgc3RhcnRzIGEgTkVXIGF1dG9tYXRpb24gaW5zdGFuY2UuCicgICBPcmlnaW4uQXBwbGljYXRpb25TSSBhdHRhY2hlcyB0byB0aGUgQUxSRUFEWSBSVU5OSU5HIGluc3RhbmNlLgonICAgT3JpZ2luTGFiJ3Mgb3duIFJ1bk9yaWdpbkZpbGUuZXhlIHVzZXMgQk9USCAod2Ugc2F3IGJvdGggc3RyaW5ncyBpbiBpdCk7CicgICB0aGUgU0kgb25lIGlzIHdoYXQgcmVhY2hlcyB0aGUgaW5zdGFuY2UgdGhlIHVzZXIgYWN0dWFsbHkgc2Vlcy4KJyAgIFNvIHdlIHRyeSBTSSBmaXJzdCwgdGhlbiBwbGFpbi4KJwonIFBBVEhTOgonICAgRmlsZXMgaW5zaWRlIHRoZSBwcmVmaXggIC0+IEM6XC4uLiAgIChDOiBpcyB0aGUgcHJlZml4IGRyaXZlX2MpCicgICBGaWxlcyBvbiB0aGUgaG9zdCAgICAgICAgLT4gWjpcLi4uICAgKFo6IG1hcHMgdG8gdGhlIHVuaXggcm9vdCAvKQonID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KT3B0aW9uIEV4cGxpY2l0CgpEaW0gb0FwcCwgZnNvLCBzUHksIHNSZXBvcnQsIHNDbWQsIG5UcnksIG5Sb3VuZCwgYUNtZHMsIGJEb25lLCB0MApEaW0gYVByb2dJZCwgblBpZAoKc1B5ICAgICA9ICJDOlxQcm9ncmFtIEZpbGVzXE9yaWdpbkxhYlxPcmlnaW4yMDI1YlxvcmlnaW5fc2VsZnRlc3QuY3BwIgpzUmVwb3J0ID0gIlo6XGhvbWVcWllcLmxvY2FsXHN0YXRlXG5ldXRyb24tb3JpZ2luXHNlbGZ0ZXN0LXJlcG9ydC50eHQiCgpTZXQgZnNvID0gQ3JlYXRlT2JqZWN0KCJTY3JpcHRpbmcuRmlsZVN5c3RlbU9iamVjdCIpCgphUHJvZ0lkID0gQXJyYXkoIk9yaWdpbi5BcHBsaWNhdGlvblNJIiwgIk9yaWdpbi5BcHBsaWNhdGlvbiIpClNldCBvQXBwID0gTm90aGluZwpGb3IgblBpZCA9IDAgVG8gVUJvdW5kKGFQcm9nSWQpCiAgICBXU2NyaXB0LkVjaG8gIlt2YnNdIHRyeWluZyBDcmVhdGVPYmplY3QoIiIiICYgYVByb2dJZChuUGlkKSAmICIiIikgLi4uIgogICAgT24gRXJyb3IgUmVzdW1lIE5leHQKICAgIEVyci5DbGVhcgogICAgU2V0IG9BcHAgPSBDcmVhdGVPYmplY3QoYVByb2dJZChuUGlkKSkKICAgIElmIEVyci5OdW1iZXIgPD4gMCBUaGVuCiAgICAgICAgV1NjcmlwdC5FY2hvICJbdmJzXSAgIGZhaWxlZDogIiAmIEVyci5EZXNjcmlwdGlvbiAmICIgKGVyciAiICYgRXJyLk51bWJlciAmICIpIgogICAgICAgIEVyci5DbGVhcgogICAgRWxzZQogICAgICAgIFdTY3JpcHQuRWNobyAiW3Zic10gICBjb25uZWN0ZWQgdmlhICIgJiBhUHJvZ0lkKG5QaWQpCiAgICAgICAgRXhpdCBGb3IKICAgIEVuZCBJZgogICAgT24gRXJyb3IgR290byAwCk5leHQKCklmIG9BcHAgSXMgTm90aGluZyBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIlt2YnNdIGNvdWxkIG5vdCBjb25uZWN0IHRvIE9yaWdpbiBhdCBhbGwiCiAgICBXU2NyaXB0LlF1aXQgMgpFbmQgSWYKCk9uIEVycm9yIFJlc3VtZSBOZXh0Cm9BcHAuVmlzaWJsZSA9IFRydWUKRXJyLkNsZWFyCk9uIEVycm9yIEdvdG8gMAoKV1NjcmlwdC5FY2hvICJbdmJzXSB3YWl0aW5nIDEwcyBmb3IgT3JpZ2luIHRvIHNldHRsZSAuLi4iCldTY3JpcHQuU2xlZXAgMTAwMDAKCkRpbSBzUHJvYmUsIHNQcm9iZUZpbGUKc1Byb2JlICAgICA9ICJaOlxob21lXFpZXC5sb2NhbFxzdGF0ZVxuZXV0cm9uLW9yaWdpblxjb20tcHJvYmUudHh0IgpzUHJvYmVGaWxlID0gInR5cGUgIiJDT01fUFJPQkVfT0siIiA+ICIiIiAmIHNQcm9iZSAmICIiIjsiCldTY3JpcHQuRWNobyAiW3Zic10gcHJvYmU6ICIgJiBzUHJvYmVGaWxlCk9uIEVycm9yIFJlc3VtZSBOZXh0CkVyci5DbGVhcgpvQXBwLkV4ZWN1dGUgc1Byb2JlRmlsZQpJZiBFcnIuTnVtYmVyIDw+IDAgVGhlbgogICAgV1NjcmlwdC5FY2hvICJbdmJzXSBwcm9iZSBlcnJvciAiICYgRXJyLk51bWJlciAmICI6ICIgJiBFcnIuRGVzY3JpcHRpb24KICAgIEVyci5DbGVhcgpFbmQgSWYKT24gRXJyb3IgR290byAwCnQwID0gMApEbyBXaGlsZSB0MCA8IDQwCiAgICBXU2NyaXB0LlNsZWVwIDEwMAogICAgdDAgPSB0MCArIDEKICAgIElmIGZzby5GaWxlRXhpc3RzKHNQcm9iZSkgVGhlbiBFeGl0IERvCkxvb3AKSWYgZnNvLkZpbGVFeGlzdHMoc1Byb2JlKSBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIlt2YnNdIFBST0JFIE9LIC0gRXhlY3V0ZSByZWFjaGVzIExhYlRhbGsgYW5kIE9yaWdpbiBjYW4gd3JpdGUgZmlsZXMiCkVsc2UKICAgIFdTY3JpcHQuRWNobyAiW3Zic10gUFJPQkUgRkFJTEVEIC0gRXhlY3V0ZSBkaWQgbm90IHJlYWNoIGEgd29ya2luZyBMYWJUYWxrIgpFbmQgSWYKCmFDbWRzID0gQXJyYXkoInJ1biAtcCAiIiIgJiBzUHkgJiAiIiI7IiwgInB5dGhvbiAiIiIgJiBzUHkgJiAiIiI7IiwgImVkLm9wZW4gIiIiICYgc1B5ICYgIiIiOyIpCgpiRG9uZSA9IEZhbHNlCkZvciBuUm91bmQgPSAxIFRvIDgKICAgIElmIGZzby5GaWxlRXhpc3RzKHNSZXBvcnQpIFRoZW4KICAgICAgICBiRG9uZSA9IFRydWUKICAgICAgICBFeGl0IEZvcgogICAgRW5kIElmCiAgICBGb3IgblRyeSA9IDAgVG8gVUJvdW5kKGFDbWRzKQogICAgICAgIHNDbWQgPSBhQ21kcyhuVHJ5KQogICAgICAgIE9uIEVycm9yIFJlc3VtZSBOZXh0CiAgICAgICAgRXJyLkNsZWFyCiAgICAgICAgb0FwcC5FeGVjdXRlIHNDbWQKICAgICAgICBJZiBFcnIuTnVtYmVyIDw+IDAgVGhlbgogICAgICAgICAgICBXU2NyaXB0LkVjaG8gIlt2YnNdIHIiICYgblJvdW5kICYgIiBFUlIgIiAmIEVyci5OdW1iZXIgJiAiOiAiICYgRXJyLkRlc2NyaXB0aW9uCiAgICAgICAgICAgIEVyci5DbGVhcgogICAgICAgIEVsc2UKICAgICAgICAgICAgV1NjcmlwdC5FY2hvICJbdmJzXSByIiAmIG5Sb3VuZCAmICIgc2VudDogIiAmIHNDbWQKICAgICAgICBFbmQgSWYKICAgICAgICBPbiBFcnJvciBHb3RvIDAKICAgICAgICB0MCA9IDAKICAgICAgICBEbyBXaGlsZSB0MCA8IDUwCiAgICAgICAgICAgIFdTY3JpcHQuU2xlZXAgMTAwCiAgICAgICAgICAgIHQwID0gdDAgKyAxCiAgICAgICAgICAgIElmIGZzby5GaWxlRXhpc3RzKHNSZXBvcnQpIFRoZW4KICAgICAgICAgICAgICAgIGJEb25lID0gVHJ1ZQogICAgICAgICAgICAgICAgRXhpdCBEbwogICAgICAgICAgICBFbmQgSWYKICAgICAgICBMb29wCiAgICAgICAgSWYgYkRvbmUgVGhlbiBFeGl0IEZvcgogICAgTmV4dAogICAgSWYgYkRvbmUgVGhlbiBFeGl0IEZvcgogICAgV1NjcmlwdC5FY2hvICJbdmJzXSByb3VuZCAiICYgblJvdW5kICYgIiBkb25lIgpOZXh0CgpJZiBiRG9uZSBUaGVuCiAgICBXU2NyaXB0LkVjaG8gIlt2YnNdIHJlcG9ydCBhcHBlYXJlZCAtIHNlbGYtdGVzdCBleGVjdXRlZCIKICAgIFdTY3JpcHQuUXVpdCAwCkVuZCBJZgoKV1NjcmlwdC5FY2hvICJbdmJzXSBubyByZXBvcnQgeWV0IgpXU2NyaXB0LkVjaG8gIlt2YnNdIG1hbnVhbDogZXhlYyhvcGVuKHInQzpcUHJvZ3JhbSBGaWxlc1xPcmlnaW5MYWJcT3JpZ2luMjAyNWJcb3JpZ2luX3NlbGZ0ZXN0LmNwcCcsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKSkiCldTY3JpcHQuUXVpdCAzCg==
+' ============================================================================
+' origin-selftest.vbs - drive Origin self-test through the COM interface
+'
+' WHY THIS FILE IS PURE ASCII:
+'   VBScript reads .vbs files as ANSI (system code page), NOT UTF-8.
+'   Chinese characters in string literals can break the parser.
+'   So: no non-ASCII bytes anywhere in this file.
+'
+' HOW IT WORKS:
+'   Origin registers itself as an out-of-process COM server:
+'       HKCR\Origin.Application   -> CLSID {B0F21977-8AAB-4632-A73D-528B909C5663}
+'       HKCR\Origin.ApplicationSI -> CLSID {2F234A01-A4EB-4EAB-A130-A13C97953F0B}
+'       LocalServer32 = C:\PROG~FBU\ORIG~UQ4\ORIG~IIR\Origin64.exe
+'
+'   Origin.Application   starts a NEW automation instance.
+'   Origin.ApplicationSI attaches to the ALREADY RUNNING instance.
+'   OriginLab's own RunOriginFile.exe uses BOTH (we saw both strings in it);
+'   the SI one is what reaches the instance the user actually sees.
+'   So we try SI first, then plain.
+'
+' PATHS:
+'   Files inside the prefix  -> C:\...   (C: is the prefix drive_c)
+'   Files on the host        -> Z:\...   (Z: maps to the unix root /)
+' ============================================================================
+Option Explicit
+
+Dim oApp, fso, sPy, sReport, sCmd, nTry, nRound, aCmds, bDone, t0
+Dim aProgId, nPid
+
+sPy     = "C:\Program Files\OriginLab\Origin2025b\origin_selftest.cpp"
+sReport = "Z:\home\ZY\.local\state\neutron-origin\selftest-report.txt"
+
+Set fso = CreateObject("Scripting.FileSystemObject")
+
+aProgId = Array("Origin.ApplicationSI", "Origin.Application")
+Set oApp = Nothing
+For nPid = 0 To UBound(aProgId)
+    WScript.Echo "[vbs] trying CreateObject(""" & aProgId(nPid) & """) ..."
+    On Error Resume Next
+    Err.Clear
+    Set oApp = CreateObject(aProgId(nPid))
+    If Err.Number <> 0 Then
+        WScript.Echo "[vbs]   failed: " & Err.Description & " (err " & Err.Number & ")"
+        Err.Clear
+    Else
+        WScript.Echo "[vbs]   connected via " & aProgId(nPid)
+        Exit For
+    End If
+    On Error Goto 0
+Next
+
+If oApp Is Nothing Then
+    WScript.Echo "[vbs] could not connect to Origin at all"
+    WScript.Quit 2
+End If
+
+On Error Resume Next
+oApp.Visible = True
+Err.Clear
+On Error Goto 0
+
+WScript.Echo "[vbs] waiting 10s for Origin to settle ..."
+WScript.Sleep 10000
+
+Dim sProbe, sProbeFile
+sProbe     = "Z:\home\ZY\.local\state\neutron-origin\com-probe.txt"
+sProbeFile = "type ""COM_PROBE_OK"" > """ & sProbe & """;"
+WScript.Echo "[vbs] probe: " & sProbeFile
+On Error Resume Next
+Err.Clear
+oApp.Execute sProbeFile
+If Err.Number <> 0 Then
+    WScript.Echo "[vbs] probe error " & Err.Number & ": " & Err.Description
+    Err.Clear
+End If
+On Error Goto 0
+t0 = 0
+Do While t0 < 40
+    WScript.Sleep 100
+    t0 = t0 + 1
+    If fso.FileExists(sProbe) Then Exit Do
+Loop
+If fso.FileExists(sProbe) Then
+    WScript.Echo "[vbs] PROBE OK - Execute reaches LabTalk and Origin can write files"
+Else
+    WScript.Echo "[vbs] PROBE FAILED - Execute did not reach a working LabTalk"
+End If
+
+aCmds = Array("run -p """ & sPy & """;", "python """ & sPy & """;", "ed.open """ & sPy & """;")
+
+bDone = False
+For nRound = 1 To 8
+    If fso.FileExists(sReport) Then
+        bDone = True
+        Exit For
+    End If
+    For nTry = 0 To UBound(aCmds)
+        sCmd = aCmds(nTry)
+        On Error Resume Next
+        Err.Clear
+        oApp.Execute sCmd
+        If Err.Number <> 0 Then
+            WScript.Echo "[vbs] r" & nRound & " ERR " & Err.Number & ": " & Err.Description
+            Err.Clear
+        Else
+            WScript.Echo "[vbs] r" & nRound & " sent: " & sCmd
+        End If
+        On Error Goto 0
+        t0 = 0
+        Do While t0 < 50
+            WScript.Sleep 100
+            t0 = t0 + 1
+            If fso.FileExists(sReport) Then
+                bDone = True
+                Exit Do
+            End If
+        Loop
+        If bDone Then Exit For
+    Next
+    If bDone Then Exit For
+    WScript.Echo "[vbs] round " & nRound & " done"
+Next
+
+If bDone Then
+    WScript.Echo "[vbs] report appeared - self-test executed"
+    WScript.Quit 0
+End If
+
+WScript.Echo "[vbs] no report yet"
+WScript.Echo "[vbs] manual: exec(open(r'C:\Program Files\OriginLab\Origin2025b\origin_selftest.cpp', encoding='utf-8').read())"
+WScript.Quit 3

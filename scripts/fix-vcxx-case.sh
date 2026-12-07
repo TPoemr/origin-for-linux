@@ -1,1 +1,103 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIGZpeC12Y3h4LWNhc2Uuc2gg4oCU4oCUIOS/ruWkjSBPcmlnaW4gcHJlZml4IOmHjCBWQysrIOi/kOihjOW6k+eahOWkp+Wwj+WGmee8uuWksQojCiMg55So5rOVOgojICAgYmFzaCB+Ly5sb2NhbC9iaW4vZml4LXZjeHgtY2FzZS5zaCAgICAgICAgICAgICMg5Y+q5oql5ZGKCiMgICBiYXNoIH4vLmxvY2FsL2Jpbi9maXgtdmN4eC1jYXNlLnNoIC0tYXBwbHkgICAgIyDlu7rnoazpk77mjqUKIwojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIOS4uuS7gOS5iOmcgOimgQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIE9yaWdpbiDnmoQgRExMIOWvvOWFpeihqOeUqOeahOaYryoq5aSn5YaZKirnmoQgVkMrKyDov5DooYzlupPlkI06CiMgICAgIG1zdmNwMTQwLmRsbCAgLT4gIGltcG9ydCAiVkNSVU5USU1FMTQwLmRsbCIsICJWQ1JVTlRJTUUxNDBfMS5kbGwiCiMg6ICMIHByZWZpeCDlnKggZXh0NCDkuIooKirlpKflsI/lhpnmlY/mhJ8qKiksIE5ldXRyb24gcHJvdmlzaW9uIC8gdmNyZWRpc3Qg5pS+6L+b5Y6755qECiMg5paH5Lu25YWo5piv5bCP5YaZOgojICAgICBzeXN0ZW0zMi9tc3ZjcDE0MC5kbGwsIHN5c3RlbTMyL3ZjcnVudGltZTE0MC5kbGwsIC4uLgojID0+IHdpbmUg5oyJ57K+56Gu5aSn5bCP5YaZ5om+5LiN5YiwLCDml6Xlv5fph4zliLflsY86CiMgICAgIGVycjptb2R1bGU6aW1wb3J0X2RsbCBMaWJyYXJ5IFZDUlVOVElNRTE0MC5kbGwKIyAgICAgICAgICAgICAgICAgICAgICAgICAgKHdoaWNoIGlzIG5lZWRlZCBieSBMIkM6XFx3aW5kb3dzXFxzeXN0ZW0zMlxcTVNWQ1AxNDAuZGxsIikgbm90IGZvdW5kCiMgICAgICjlrp7mtYvkuIDmrKHlkK/liqjlh7rnjrAgNDEyMyDmrKEpCiMgPT4gTVNWQ1AxNDAuZGxsIOWKoOi9veWksei0pSwg5LqO5pivIE9TdHJpbmdzLmRsbCAvIG9jVXRpbHMuZGxsIC8gT3V0bC5kbGwgLwojICAgIG9wZW5jdl8qLmRsbCAvIG1mYzE0MHUuZGxsIOWFqOmDqOe6p+iBlOWksei0peOAggojICAgIE9yaWdpbiDlj43lpI3ph43or5XliqDovb0sIOavj+asoeWcqCB3aW5lIOeahCBsb2FkZXIg6YeM5YiG6YWN5aSn6YeP5YaF5a2YLAojICAgIOWghuS7pee6piA4NTAgTWlCL+enkiDnur/mgKflop7plb8sIOWNgeWHoOenkuWQjuiiqyBPT00ga2lsbGVyIOadgOaOieOAggojCiMg5Li65LuA5LmIIEF1dG9DQUQgLyBQaG90b3Nob3Ag5rKh6L+Z6Zeu6aKYOgojIOWug+S7rOeahOS+nei1lumTvumHjOayoeacieWvueWkp+WGmSBWQysrIOWQjeeahOW8leeUqCjmiJboh6rluKbkuobkuIDlpZflpKflsI/lhpnljLnphY3nmoQgRExMKeOAggojCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg5YGa5rOVCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg5ZyoIHN5c3RlbTMyIC8gc3lzd293NjQg6YeM5Li65q+P5Liq5bCP5YaZ5paH5Lu25bu65LiA5LiqKirlpKflhpnlkI3nmoTnoazpk77mjqUqKjoKIyDnoazpk77mjqXkuI3ljaDpop3lpJbnqbrpl7QsIOS4lOS4pOS4quWQjeWtl+aMh+WQkeWQjOS4gOS4qiBpbm9kZSwg5YaF5a655rC46L+c5LiA6Ie044CCCnNldCAtdW8gcGlwZWZhaWwKCnByZWZpeD0iJHtPUklHSU5fUFJFRklYOi0kSE9NRS8ubG9jYWwvc2hhcmUvbmV1dHJvbi9wcmVmaXhlcy9vcmlnaW4yMDI1Yn0iCmFwcGx5PTAKW1sgIiR7MTotfSIgPT0gIi0tYXBwbHkiIF1dICYmIGFwcGx5PTEKCiMg5bCP5YaZ5ZCNIDog5aSn5YaZ5ZCNClBBSVJTPSgKICAgICJ2Y3J1bnRpbWUxNDAuZGxsOlZDUlVOVElNRTE0MC5kbGwiCiAgICAidmNydW50aW1lMTQwXzEuZGxsOlZDUlVOVElNRTE0MF8xLmRsbCIKICAgICJ2Y3J1bnRpbWUxNDBfdGhyZWFkcy5kbGw6VkNSVU5USU1FMTQwX1RIUkVBRFMuZGxsIgogICAgInZjcnVudGltZTE0MF9jbHIwNDAwLmRsbDpWQ1JVTlRJTUUxNDBfQ0xSMDQwMC5kbGwiCiAgICAibXN2Y3AxNDAuZGxsOk1TVkNQMTQwLmRsbCIKICAgICJtc3ZjcDE0MF8xLmRsbDpNU1ZDUDE0MF8xLmRsbCIKICAgICJtc3ZjcDE0MF8yLmRsbDpNU1ZDUDE0MF8yLmRsbCIKICAgICJtc3ZjcDE0MF9hdG9taWNfd2FpdC5kbGw6TVNWQ1AxNDBfQVRPTUlDX1dBSVQuZGxsIgogICAgIm1zdmNwMTQwX2NvZGVjdnRfaWRzLmRsbDpNU1ZDUDE0MF9DT0RFQ1ZUX0lEUy5kbGwiCiAgICAibXN2Y3AxNDBfY2xyMDQwMC5kbGw6TVNWQ1AxNDBfQ0xSMDQwMC5kbGwiCiAgICAiY29uY3J0MTQwLmRsbDpDT05DUlQxNDAuZGxsIgogICAgInZjb21wMTQwLmRsbDpWQ09NUDE0MC5kbGwiCiAgICAidmNjb3JsaWIxNDAuZGxsOlZDQ09STElCMTQwLmRsbCIKICAgICJ2Y2FtcDE0MC5kbGw6VkNBTVAxNDAuZGxsIgopCgplY2hvICI9PT0gT3JpZ2luIHByZWZpeCDnmoQgVkMrKyDlpKflsI/lhpnmo4Dmn6UgPT09IgplY2hvICIgIHByZWZpeDogJHByZWZpeCIKZWNobwoKdG90YWxfZml4PTAKdG90YWxfc2tpcD0wCmZvciBzY29wZSBpbiBzeXN0ZW0zMiBzeXN3b3c2NDsgZG8KICAgIGQ9IiRwcmVmaXgvZHJpdmVfYy93aW5kb3dzLyRzY29wZSIKICAgIGVjaG8gIi0tLSAkc2NvcGUiCiAgICBbWyAtZCAiJGQiIF1dIHx8IHsgZWNobyAiICAo55uu5b2V5LiN5a2Y5ZyoKSI7IGNvbnRpbnVlOyB9CiAgICBmb3IgcGFpciBpbiAiJHtQQUlSU1tAXX0iOyBkbwogICAgICAgIHNyYz0iJHtwYWlyJSU6Kn0iCiAgICAgICAgZHN0PSIke3BhaXIjIyo6fSIKICAgICAgICBpZiBbWyAhIC1mICIkZC8kc3JjIiBdXTsgdGhlbgogICAgICAgICAgICBjb250aW51ZSAgICAgICAgICAgICAgICAgICAgICAgIyDmupDmlofku7bmnKzmnaXlsLHmsqHmnIksIOi3s+i/hwogICAgICAgIGZpCiAgICAgICAgaWYgW1sgLWUgIiRkLyRkc3QiIF1dOyB0aGVuCiAgICAgICAgICAgIHRvdGFsX3NraXA9JCgodG90YWxfc2tpcCsxKSkKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmaQogICAgICAgIGlmIFtbICRhcHBseSAtZXEgMSBdXTsgdGhlbgogICAgICAgICAgICBpZiBsbiAiJGQvJHNyYyIgIiRkLyRkc3QiIDI+L2Rldi9udWxsOyB0aGVuCiAgICAgICAgICAgICAgICBlY2hvICIgIOKchSAkZHN0ICAtPiAgJHNyYyIKICAgICAgICAgICAgICAgIHRvdGFsX2ZpeD0kKCh0b3RhbF9maXgrMSkpCiAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgIGVjaG8gIiAg4p2MICRkc3QgKOehrOmTvuaOpeWksei0pSkiCiAgICAgICAgICAgIGZpCiAgICAgICAgZWxzZQogICAgICAgICAgICBlY2hvICIgIMK3IOmcgOimgSAkZHN0ICAtPiAgJHNyYyIKICAgICAgICAgICAgdG90YWxfZml4PSQoKHRvdGFsX2ZpeCsxKSkKICAgICAgICBmaQogICAgZG9uZQpkb25lCgplY2hvCmlmIFtbICRhcHBseSAtZXEgMSBdXTsgdGhlbgogICAgZWNobyAi5bey5bu6ICR0b3RhbF9maXgg5Liq56Gs6ZO+5o6lLCAkdG90YWxfc2tpcCDkuKrlt7LlrZjlnKjjgIIiCiAgICBlY2hvCiAgICBlY2hvICLkuIvkuIDmraU6IOi/mOmcgOimgeiuqSB3aW5lIOWvuei/meS6myBETEwg6LWwIG5hdGl2ZeOAgiIKICAgIGVjaG8gIiAg5ZCv5Yqo5ZmoIH4vLmxvY2FsL2Jpbi9vcmlnaW4yMDI1YiDph4zlt7Lorr7nva4gV0lORURMTE9WRVJSSURFUyDopobnm5YgVkMrKyDns7vliJfjgIIiCiAgICBlY2hvICIgIOebtOaOpeWQr+WKqOmqjOivgToiCiAgICBlY2hvICIgICAgfi8ubG9jYWwvYmluL29yaWdpbjIwMjViIgplbHNlCiAgICBlY2hvICLpnIDopoEgJHRvdGFsX2ZpeCDkuKrlpKflhpnlkI3noazpk77mjqUgKCR0b3RhbF9za2lwIOS4quW3suWtmOWcqCnjgIIiCiAgICBlY2hvICLmiafooYzkuIvpnaLov5nmnaHmnaXliJvlu7o6IgogICAgZWNobyAiICBiYXNoIH4vLmxvY2FsL2Jpbi9maXgtdmN4eC1jYXNlLnNoIC0tYXBwbHkiCmZpCg==
+#!/usr/bin/env bash
+# fix-vcxx-case.sh —— 修复 Origin prefix 里 VC++ 运行库的大小写缺失
+#
+# 用法:
+#   bash ~/.local/bin/fix-vcxx-case.sh            # 只报告
+#   bash ~/.local/bin/fix-vcxx-case.sh --apply    # 建硬链接
+#
+# ------------------------------------------------------------------
+# 为什么需要
+# ------------------------------------------------------------------
+# Origin 的 DLL 导入表用的是**大写**的 VC++ 运行库名:
+#     msvcp140.dll  ->  import "VCRUNTIME140.dll", "VCRUNTIME140_1.dll"
+# 而 prefix 在 ext4 上(**大小写敏感**), Neutron provision / vcredist 放进去的
+# 文件全是小写:
+#     system32/msvcp140.dll, system32/vcruntime140.dll, ...
+# => wine 按精确大小写找不到, 日志里刷屏:
+#     err:module:import_dll Library VCRUNTIME140.dll
+#                          (which is needed by L"C:\\windows\\system32\\MSVCP140.dll") not found
+#     (实测一次启动出现 4123 次)
+# => MSVCP140.dll 加载失败, 于是 OStrings.dll / ocUtils.dll / Outl.dll /
+#    opencv_*.dll / mfc140u.dll 全部级联失败。
+#    Origin 反复重试加载, 每次在 wine 的 loader 里分配大量内存,
+#    堆以约 850 MiB/秒 线性增长, 十几秒后被 OOM killer 杀掉。
+#
+# 为什么 AutoCAD / Photoshop 没这问题:
+# 它们的依赖链里没有对大写 VC++ 名的引用(或自带了一套大小写匹配的 DLL)。
+#
+# ------------------------------------------------------------------
+# 做法
+# ------------------------------------------------------------------
+# 在 system32 / syswow64 里为每个小写文件建一个**大写名的硬链接**:
+# 硬链接不占额外空间, 且两个名字指向同一个 inode, 内容永远一致。
+set -uo pipefail
+
+prefix="${ORIGIN_PREFIX:-$HOME/.local/share/neutron/prefixes/origin2025b}"
+apply=0
+[[ "${1:-}" == "--apply" ]] && apply=1
+
+# 小写名 : 大写名
+PAIRS=(
+    "vcruntime140.dll:VCRUNTIME140.dll"
+    "vcruntime140_1.dll:VCRUNTIME140_1.dll"
+    "vcruntime140_threads.dll:VCRUNTIME140_THREADS.dll"
+    "vcruntime140_clr0400.dll:VCRUNTIME140_CLR0400.dll"
+    "msvcp140.dll:MSVCP140.dll"
+    "msvcp140_1.dll:MSVCP140_1.dll"
+    "msvcp140_2.dll:MSVCP140_2.dll"
+    "msvcp140_atomic_wait.dll:MSVCP140_ATOMIC_WAIT.dll"
+    "msvcp140_codecvt_ids.dll:MSVCP140_CODECVT_IDS.dll"
+    "msvcp140_clr0400.dll:MSVCP140_CLR0400.dll"
+    "concrt140.dll:CONCRT140.dll"
+    "vcomp140.dll:VCOMP140.dll"
+    "vccorlib140.dll:VCCORLIB140.dll"
+    "vcamp140.dll:VCAMP140.dll"
+)
+
+echo "=== Origin prefix 的 VC++ 大小写检查 ==="
+echo "  prefix: $prefix"
+echo
+
+total_fix=0
+total_skip=0
+for scope in system32 syswow64; do
+    d="$prefix/drive_c/windows/$scope"
+    echo "--- $scope"
+    [[ -d "$d" ]] || { echo "  (目录不存在)"; continue; }
+    for pair in "${PAIRS[@]}"; do
+        src="${pair%%:*}"
+        dst="${pair##*:}"
+        if [[ ! -f "$d/$src" ]]; then
+            continue                       # 源文件本来就没有, 跳过
+        fi
+        if [[ -e "$d/$dst" ]]; then
+            total_skip=$((total_skip+1))
+            continue
+        fi
+        if [[ $apply -eq 1 ]]; then
+            if ln "$d/$src" "$d/$dst" 2>/dev/null; then
+                echo "  ✅ $dst  ->  $src"
+                total_fix=$((total_fix+1))
+            else
+                echo "  ❌ $dst (硬链接失败)"
+            fi
+        else
+            echo "  · 需要 $dst  ->  $src"
+            total_fix=$((total_fix+1))
+        fi
+    done
+done
+
+echo
+if [[ $apply -eq 1 ]]; then
+    echo "已建 $total_fix 个硬链接, $total_skip 个已存在。"
+    echo
+    echo "下一步: 还需要让 wine 对这些 DLL 走 native。"
+    echo "  启动器 ~/.local/bin/origin2025b 里已设置 WINEDLLOVERRIDES 覆盖 VC++ 系列。"
+    echo "  直接启动验证:"
+    echo "    ~/.local/bin/origin2025b"
+else
+    echo "需要 $total_fix 个大写名硬链接 ($total_skip 个已存在)。"
+    echo "执行下面这条来创建:"
+    echo "  bash ~/.local/bin/fix-vcxx-case.sh --apply"
+fi

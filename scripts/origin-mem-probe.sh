@@ -1,1 +1,143 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1tZW0tcHJvYmUuc2gg4oCU4oCUIOWumuS9jSBPcmlnaW4g5ZCv5Yqo5pe25piv5LuA5LmI5Zyo5ZCD5YaF5a2YCiMKIyDnlKjms5U6CiMgICBiYXNoIH4vLmxvY2FsL2Jpbi9vcmlnaW4tbWVtLXByb2JlLnNoICAgICAgICAgICAgICAjIOmHh+agt+W5tuWQr+WKqCBPcmlnaW4KIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1tZW0tcHJvYmUuc2ggLS1uby1sYXVuY2ggICMg5Y+q5YiG5p6Q546w5pyJ6L+b56iLCiMgICBiYXNoIH4vLmxvY2FsL2Jpbi9vcmlnaW4tbWVtLXByb2JlLnNoIC0tcGlkIDxQSUQ+ICAjIOmHh+agt+aMh+Wumui/m+eoiwojCiMgMjAyNi0xMi0wNyDlrp7mtYs6IE9yaWdpbiDnmoQgUlNTIOS7pee6piA4MDAgTWlCL+enkiDnur/mgKflop7plb8sIDgg56eS5YiwIDUuNSBHaUIg6KKr5p2A44CCCiMgICDnrKzkuIDniYjmjqLpkojmjIkgIuWinumVvyA+IDIgTUIiIOi/h+a7pCwg57uT5p6c5LiA6KGM6YO95rKh6L6T5Ye6IOKAlOKAlAojICAg6K+05piO5aKe6ZW/KirliIbmlaPlnKjlvojlpJrkuKrmmKDlsITph4wsIOavj+S4qumDveS4jeWIsCAyIE1CKirjgIIKIyAgID0+IOi/meeJiDog5LiN6K6+6ZiI5YC8LCDnm7TmjqXliJflop7plb8gdG9wIDg7IOW5tuWBmuaAu+mHj+agoemqjAojICAgICAgKOmHh+agt+aAu+WSjCB2cyBWbVJTUyksIOmBv+WFjeino+aekOWHuumUmeaXtue7meWHuuWBh+e7k+iuuuOAggpzZXQgLXVvIHBpcGVmYWlsCgpwcmVmaXg9IiR7T1JJR0lOX1BSRUZJWDotJEhPTUUvLmxvY2FsL3NoYXJlL25ldXRyb24vcHJlZml4ZXMvb3JpZ2luMjAyNWJ9IgpvdXRfZGlyPSIkSE9NRS8ubG9jYWwvc3RhdGUvbmV1dHJvbi1vcmlnaW4iCm1rZGlyIC1wICIkb3V0X2RpciIKCmxhdW5jaD0xCnBpZF9hcmc9IiIKY2FzZSAiJHsxOi19IiBpbgogICAgLS1uby1sYXVuY2gpIGxhdW5jaD0wIDs7CiAgICAtLXBpZCkgcGlkX2FyZz0iJHsyOi19IjsgbGF1bmNoPTAgOzsKZXNhYwoKIyAtLS0tLS0tLS0tIOmHh+agtzog6L6T5Ye6ICJLQjxUQUI+a2V5IiDliJfooaggLS0tLS0tLS0tLQpzYW1wbGUoKSB7CiAgICBweXRob24zIC0gIiQxIiA8PCdQWUVPRicKaW1wb3J0IHN5cywgcmUsIGNvbGxlY3Rpb25zCmFnZyA9IGNvbGxlY3Rpb25zLkNvdW50ZXIoKQpjdXIgPSBOb25lCnRyeToKICAgIHdpdGggb3BlbihmIi9wcm9jL3tzeXMuYXJndlsxXX0vc21hcHMiLCBlbmNvZGluZz0ndXRmLTgnLCBlcnJvcnM9J3JlcGxhY2UnKSBhcyBmOgogICAgICAgIGZvciBsaW5lIGluIGY6CiAgICAgICAgICAgIG0gPSByZS5tYXRjaChyJ14oWzAtOWEtZl0rKS0oWzAtOWEtZl0rKSAoXFMrKSAoXFMrKSAoXFMrKSAoXFMrKVxzKiguKikkJywgbGluZSkKICAgICAgICAgICAgaWYgbToKICAgICAgICAgICAgICAgIHBhdGggPSBtLmdyb3VwKDcpLnN0cmlwKCkKICAgICAgICAgICAgICAgIGlmIG5vdCBwYXRoOgogICAgICAgICAgICAgICAgICAgIGtleSA9ICdbYW5vbl0nCiAgICAgICAgICAgICAgICBlbGlmIHBhdGguc3RhcnRzd2l0aCgnWycpOgogICAgICAgICAgICAgICAgICAgIGtleSA9IHBhdGgKICAgICAgICAgICAgICAgIGVsaWYgJy9kZXYvZHJpJyBpbiBwYXRoOgogICAgICAgICAgICAgICAgICAgIGtleSA9ICcvZGV2L2RyaS8qJwogICAgICAgICAgICAgICAgZWxpZiAnLmRsbCcgaW4gcGF0aC5sb3dlcigpIG9yICcuc28nIGluIHBhdGgubG93ZXIoKToKICAgICAgICAgICAgICAgICAgICBrZXkgPSAnRExMOicgKyBwYXRoLnJzcGxpdCgnLycsIDEpWy0xXQogICAgICAgICAgICAgICAgZWxpZiBwYXRoLnN0YXJ0c3dpdGgoJy8nKToKICAgICAgICAgICAgICAgICAgICBrZXkgPSAnRklMRTonICsgcGF0aC5yc3BsaXQoJy8nLCAxKVstMV0KICAgICAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICAgICAga2V5ID0gcGF0aAogICAgICAgICAgICAgICAgY3VyID0ga2V5CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBsaW5lLnN0YXJ0c3dpdGgoJ1JzczonKSBhbmQgY3VyOgogICAgICAgICAgICAgICAgYWdnW2N1cl0gKz0gaW50KGxpbmUuc3BsaXQoKVsxXSkKZXhjZXB0IE9TRXJyb3IgYXMgZToKICAgIHByaW50KGYiRVJSOntlfSIsIGZpbGU9c3lzLnN0ZGVycikKZm9yIGssIHYgaW4gYWdnLml0ZW1zKCk6CiAgICBwcmludChmInt2fVx0e2t9IikKUFlFT0YKfQoKdG90YWxfb2YoKSB7IGF3ayAne3MrPSQxfSBFTkR7cHJpbnQgcyswfScgMj4vZGV2L251bGw7IH0KCmlmIFtbIC1uICIkcGlkX2FyZyIgXV07IHRoZW4KICAgIHBpZD0iJHBpZF9hcmciCmVsc2UKICAgIGlmIFtbICRsYXVuY2ggLWVxIDEgXV07IHRoZW4KICAgICAgICBlY2hvICI9PT0g5ZCv5YqoIE9yaWdpbiAo5YaF5a2Y5LiK6ZmQICR7T1JJR0lOX01FTV9NQVg6LTZHfSkgPT09IgogICAgICAgICggT1JJR0lOX01FTV9NQVg9IiR7T1JJR0lOX01FTV9NQVg6LTZHfSIgIiRIT01FLy5sb2NhbC9iaW4vb3JpZ2luMjAyNWIiID4vZGV2L251bGwgMj4mMSAmICkKICAgICAgICBzbGVlcCAxCiAgICBmaQogICAgZWNobyAi562J5b6FIE9yaWdpbjY0LmV4ZSDlh7rnjrAuLi4iCiAgICBwaWQ9IiIKICAgIGZvciBpIGluICQoc2VxIDEgNDApOyBkbwogICAgICAgIHBpZD0kKHBncmVwIC1mICJPcmlnaW42NFwuZXhlIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEpCiAgICAgICAgW1sgLW4gIiRwaWQiIF1dICYmIGJyZWFrCiAgICAgICAgc2xlZXAgMC4zCiAgICBkb25lCiAgICBpZiBbWyAteiAiJHBpZCIgXV07IHRoZW4KICAgICAgICBlY2hvICLinYwg5rKh5om+5YiwIE9yaWdpbjY0LmV4ZSDov5vnqIsiID4mMgogICAgICAgIGV4aXQgMQogICAgZmkKZmkKZWNobyAiUElEOiAkcGlkIgplY2hvCgplY2hvICI9PT0g6YeH5qC35LitICjmr4/np5LkuIDmrKEpID09PSIKcHJldj0iIgpwcmV2X3Jzcz0wCmZvciBpIGluICQoc2VxIDEgMzApOyBkbwogICAgW1sgLXIgL3Byb2MvJHBpZC9zdGF0dXMgXV0gfHwgeyBlY2hvICIgIFskaV0g6L+b56iL5bey6YCA5Ye6IjsgYnJlYWs7IH0KICAgIHJzcz0kKGF3ayAnL15WbVJTUy97cHJpbnQgJDJ9JyAvcHJvYy8kcGlkL3N0YXR1cyAyPi9kZXYvbnVsbCkKICAgIGN1cj0kKHNhbXBsZSAiJHBpZCIgMj4vZGV2L251bGwpCiAgICB0b3Q9JChwcmludGYgJyVzXG4nICIkY3VyIiB8IHRvdGFsX29mKQogICAgaWYgW1sgLW4gIiRjdXIiIF1dOyB0aGVuCiAgICAgICAgZWNobyAiICBbJGldIFZtUlNTPSQoKHJzcy8xMDI0KSkgTWlCICAg6YeH5qC35oC75ZKMPSQoKHRvdC8xMDI0KSkgTWlCICAg5pig5bCE5pWwPSQocHJpbnRmICclc1xuJyAiJGN1ciIgfCB3YyAtbCkiCiAgICAgICAgb3V0PSQocHl0aG9uMyAtICIkcHJldiIgIiRjdXIiIDw8J1BZRU9GJwppbXBvcnQgc3lzCmRlZiBwYXJzZShzKToKICAgIGQgPSB7fQogICAgZm9yIGxpbmUgaW4gKHMgb3IgJycpLnNwbGl0KCdcbicpOgogICAgICAgIGlmICdcdCcgaW4gbGluZToKICAgICAgICAgICAgdiwgayA9IGxpbmUuc3BsaXQoJ1x0JywgMSkgICAgICAjIHNhbXBsZSDovpPlh7rnmoTmmK8gIuWAvFx06ZSuIgogICAgICAgICAgICB0cnk6IGRba10gPSBpbnQodikKICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6IHBhc3MKICAgIHJldHVybiBkCmEsIGIgPSBwYXJzZShzeXMuYXJndlsxXSksIHBhcnNlKHN5cy5hcmd2WzJdKQppdGVtcyA9IFsoYi5nZXQoaywwKS1hLmdldChrLDApLCBrKSBmb3IgayBpbiBzZXQoYSl8c2V0KGIpXQppdGVtcyA9IFsoZCxrKSBmb3IgZCxrIGluIGl0ZW1zIGlmIGQgPiAwXQppdGVtcy5zb3J0KHJldmVyc2U9VHJ1ZSkKaWYgbm90IGl0ZW1zOgogICAgcHJpbnQoIiAgICAgICjml6Dlop7plb8pIikKZm9yIGQsIGsgaW4gaXRlbXNbOjhdOgogICAgcHJpbnQoZiIgICAgICAre2QvLzEwMjQ6PjZ9IE1pQiAge2tbOjY0XX0iKQpQWUVPRgopCiAgICAgICAgZWNobyAiJG91dCIKICAgICAgICAjIOWQjOaXtuaJk+WNsOW9k+WJjeacgOWkp+eahOWHoOS4quaYoOWwhCDigJTigJQg6L+b56iL6ZqP5pe25Y+v6IO96KKr5p2ALCDmrbvkuobkuZ/opoHnlZnkuIvlv6vnhacKICAgICAgICBwcmludGYgJyVzXG4nICIkY3VyIiB8IHNvcnQgLXJuIHwgaGVhZCAtNCB8IHdoaWxlIElGUz0kJ1x0JyByZWFkIC1yIGtiIGs7IGRvCiAgICAgICAgICAgIHByaW50ZiAiICAgICAgICDlvZPliY3mnIDlpKc6ICU4LjFmIE1pQiAgJXNcbiIgIiQoYXdrICJCRUdJTntwcmludCAka2IvMTAyNH0iKSIgIiR7azowOjUyfSIKICAgICAgICBkb25lCiAgICBlbHNlCiAgICAgICAgZWNobyAiICBbJGldIFZtUlNTPSQoKHJzcy8xMDI0KSkgTWlCICAgKHNtYXBzIOivu+WPluWksei0pSkiCiAgICBmaQogICAgcHJldj0iJGN1ciI7IHByZXZfcnNzPSIkcnNzIgogICAgc2xlZXAgMQpkb25lCgplY2hvCmVjaG8gIj09PSDmnIDnu4jmnIDlpKfnmoTmmKDlsIQgKOWJjSAxMCkgPT09IgppZiBbWyAtciAvcHJvYy8kcGlkL3NtYXBzIF1dOyB0aGVuCiAgICBzYW1wbGUgIiRwaWQiIDI+L2Rldi9udWxsIHwgc29ydCAtcm4gfCBoZWFkIC0xMCB8IHdoaWxlIElGUz0kJ1x0JyByZWFkIC1yIGtiIGs7IGRvCiAgICAgICAgcHJpbnRmICIgICAgJTcuMWYgTWlCICAlc1xuIiAiJChhd2sgIkJFR0lOe3ByaW50ICRrYi8xMDI0fSIpIiAiJHtrOjA6NjB9IgogICAgZG9uZQplbHNlCiAgICBlY2hvICIgIOi/m+eoi+W3sumAgOWHuiIKZmkKZWNobwplY2hvICI9PT0g5oCO5LmI6K+7ID09PSIKZWNobyAiICDCtyDlop7plb/pobnlhajmmK8gW2Fub25dICAtPiDov5vnqIvoh6rlt7HlnKjloIbkuIrliIbphY0o5b6q546vIG1hbGxvYyDmiJbluKfnvJPlhrLms4TmvI8pIgplY2hvICIgIMK3IOWinumVv+mhueaYr+afkOS4qiBETEwgICAgLT4g6K+l5qih5Z2X55qE5pWw5o2u5q615Zyo5raoIgplY2hvICIgIMK3IOWinumVv+mhueaYryAvZGV2L2RyaS8qIC0+IEdQVSDnvJPlhrLmmKDlsITlnKjmtqgo5riy5p+T6Lev5b6EKSIKZWNobyAiICDCtyDph4fmoLfmgLvlkowgPDwgVm1SU1MgIC0+IHNtYXBzIOivu+S4jeWFqCwg5o2i55SoIG1hcHMrc3RhdG0g5Lqk5Y+J6aqM6K+BIgo=
+#!/usr/bin/env bash
+# origin-mem-probe.sh —— 定位 Origin 启动时是什么在吃内存
+#
+# 用法:
+#   bash ~/.local/bin/origin-mem-probe.sh              # 采样并启动 Origin
+#   bash ~/.local/bin/origin-mem-probe.sh --no-launch  # 只分析现有进程
+#   bash ~/.local/bin/origin-mem-probe.sh --pid <PID>  # 采样指定进程
+#
+# 2026-12-07 实测: Origin 的 RSS 以约 800 MiB/秒 线性增长, 8 秒到 5.5 GiB 被杀。
+#   第一版探针按 "增长 > 2 MB" 过滤, 结果一行都没输出 ——
+#   说明增长**分散在很多个映射里, 每个都不到 2 MB**。
+#   => 这版: 不设阈值, 直接列增长 top 8; 并做总量校验
+#      (采样总和 vs VmRSS), 避免解析出错时给出假结论。
+set -uo pipefail
+
+prefix="${ORIGIN_PREFIX:-$HOME/.local/share/neutron/prefixes/origin2025b}"
+out_dir="$HOME/.local/state/neutron-origin"
+mkdir -p "$out_dir"
+
+launch=1
+pid_arg=""
+case "${1:-}" in
+    --no-launch) launch=0 ;;
+    --pid) pid_arg="${2:-}"; launch=0 ;;
+esac
+
+# ---------- 采样: 输出 "KB<TAB>key" 列表 ----------
+sample() {
+    python3 - "$1" <<'PYEOF'
+import sys, re, collections
+agg = collections.Counter()
+cur = None
+try:
+    with open(f"/proc/{sys.argv[1]}/smaps", encoding='utf-8', errors='replace') as f:
+        for line in f:
+            m = re.match(r'^([0-9a-f]+)-([0-9a-f]+) (\S+) (\S+) (\S+) (\S+)\s*(.*)$', line)
+            if m:
+                path = m.group(7).strip()
+                if not path:
+                    key = '[anon]'
+                elif path.startswith('['):
+                    key = path
+                elif '/dev/dri' in path:
+                    key = '/dev/dri/*'
+                elif '.dll' in path.lower() or '.so' in path.lower():
+                    key = 'DLL:' + path.rsplit('/', 1)[-1]
+                elif path.startswith('/'):
+                    key = 'FILE:' + path.rsplit('/', 1)[-1]
+                else:
+                    key = path
+                cur = key
+                continue
+            if line.startswith('Rss:') and cur:
+                agg[cur] += int(line.split()[1])
+except OSError as e:
+    print(f"ERR:{e}", file=sys.stderr)
+for k, v in agg.items():
+    print(f"{v}\t{k}")
+PYEOF
+}
+
+total_of() { awk '{s+=$1} END{print s+0}' 2>/dev/null; }
+
+if [[ -n "$pid_arg" ]]; then
+    pid="$pid_arg"
+else
+    if [[ $launch -eq 1 ]]; then
+        echo "=== 启动 Origin (内存上限 ${ORIGIN_MEM_MAX:-6G}) ==="
+        ( ORIGIN_MEM_MAX="${ORIGIN_MEM_MAX:-6G}" "$HOME/.local/bin/origin2025b" >/dev/null 2>&1 & )
+        sleep 1
+    fi
+    echo "等待 Origin64.exe 出现..."
+    pid=""
+    for i in $(seq 1 40); do
+        pid=$(pgrep -f "Origin64\.exe" 2>/dev/null | head -1)
+        [[ -n "$pid" ]] && break
+        sleep 0.3
+    done
+    if [[ -z "$pid" ]]; then
+        echo "❌ 没找到 Origin64.exe 进程" >&2
+        exit 1
+    fi
+fi
+echo "PID: $pid"
+echo
+
+echo "=== 采样中 (每秒一次) ==="
+prev=""
+prev_rss=0
+for i in $(seq 1 30); do
+    [[ -r /proc/$pid/status ]] || { echo "  [$i] 进程已退出"; break; }
+    rss=$(awk '/^VmRSS/{print $2}' /proc/$pid/status 2>/dev/null)
+    cur=$(sample "$pid" 2>/dev/null)
+    tot=$(printf '%s\n' "$cur" | total_of)
+    if [[ -n "$cur" ]]; then
+        echo "  [$i] VmRSS=$((rss/1024)) MiB   采样总和=$((tot/1024)) MiB   映射数=$(printf '%s\n' "$cur" | wc -l)"
+        out=$(python3 - "$prev" "$cur" <<'PYEOF'
+import sys
+def parse(s):
+    d = {}
+    for line in (s or '').split('\n'):
+        if '\t' in line:
+            v, k = line.split('\t', 1)      # sample 输出的是 "值\t键"
+            try: d[k] = int(v)
+            except ValueError: pass
+    return d
+a, b = parse(sys.argv[1]), parse(sys.argv[2])
+items = [(b.get(k,0)-a.get(k,0), k) for k in set(a)|set(b)]
+items = [(d,k) for d,k in items if d > 0]
+items.sort(reverse=True)
+if not items:
+    print("      (无增长)")
+for d, k in items[:8]:
+    print(f"      +{d//1024:>6} MiB  {k[:64]}")
+PYEOF
+)
+        echo "$out"
+        # 同时打印当前最大的几个映射 —— 进程随时可能被杀, 死了也要留下快照
+        printf '%s\n' "$cur" | sort -rn | head -4 | while IFS=$'\t' read -r kb k; do
+            printf "        当前最大: %8.1f MiB  %s\n" "$(awk "BEGIN{print $kb/1024}")" "${k:0:52}"
+        done
+    else
+        echo "  [$i] VmRSS=$((rss/1024)) MiB   (smaps 读取失败)"
+    fi
+    prev="$cur"; prev_rss="$rss"
+    sleep 1
+done
+
+echo
+echo "=== 最终最大的映射 (前 10) ==="
+if [[ -r /proc/$pid/smaps ]]; then
+    sample "$pid" 2>/dev/null | sort -rn | head -10 | while IFS=$'\t' read -r kb k; do
+        printf "    %7.1f MiB  %s\n" "$(awk "BEGIN{print $kb/1024}")" "${k:0:60}"
+    done
+else
+    echo "  进程已退出"
+fi
+echo
+echo "=== 怎么读 ==="
+echo "  · 增长项全是 [anon]  -> 进程自己在堆上分配(循环 malloc 或帧缓冲泄漏)"
+echo "  · 增长项是某个 DLL    -> 该模块的数据段在涨"
+echo "  · 增长项是 /dev/dri/* -> GPU 缓冲映射在涨(渲染路径)"
+echo "  · 采样总和 << VmRSS  -> smaps 读不全, 换用 maps+statm 交叉验证"

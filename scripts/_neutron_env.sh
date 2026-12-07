@@ -1,1 +1,112 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIF9uZXV0cm9uX2Vudi5zaCDigJTigJQg5YWs5YWx546v5aKD5o6i5rWLICjooqvlhbblroPohJrmnKwgc291cmNlKQojCiMg5o+Q5L6bOgojICAgTkVVVFJPTl9ST09UICAgTmV1dHJvbiDpg6jnvbLmoLnnm67lvZUKIyAgIFdJTl9CSU4gICAgICAgIHdpbmUgLyB3aW5lc2VydmVyIOaJgOWcqOebruW9lQojICAgTElCMzIgICAgICAgICAgMzIg5L2N5bqT55uu5b2VIChsaWIzMnJvb3QvdXNyL2xpYjMyKQojICAgUFJFRklYX0RJUiAgICAgT3JpZ2luIHByZWZpeCDot6/lvoQKIyAgIFJVTlRJTUVfVkVSICAgIHdpbmUg6L+Q6KGM5pe254mI5pys5Y+3CiMgICBFWEVfRElSICAgICAgICBPcmlnaW4g56iL5bqP55uu5b2VCiMKIyDmjqLmtYvpobrluo86CiMgICAxKSDnjq/looPlj5jph48gTkVVVFJPTl9ST09UIC8gT1JJR0lOX1BSRUZJWAojICAgMikgfi8ubG9jYWwvc2hhcmUvbmV1dHJvbgojICAgMykgL3J1bi9tZWRpYS8qL3dpbmVyL25ldXRyb24tZGVwbG95ICAgICAgKOWklue9ruebmOmDqOe9siwg5pyA5bi46KeBKQojICAgNCkgfi93aW5lci9uZXV0cm9uLWRlcGxveQojICAgNSkg5YWo55uYIGZpbmQg5LiA5LiqIG5ldXRyb24tZGVwbG95IOebruW9lQojCiMg55So5rOVOiAgc291cmNlICIkKGRpcm5hbWUgIiQwIikvX25ldXRyb25fZW52LnNoIgoKIyAtLS0tIHByZWZpeCAtLS0tClBSRUZJWF9ESVI9IiR7T1JJR0lOX1BSRUZJWDotJEhPTUUvLmxvY2FsL3NoYXJlL25ldXRyb24vcHJlZml4ZXMvb3JpZ2luMjAyNWJ9IgpBUFBfTkFNRT0iJHtPUklHSU5fQVBQOi1vcmlnaW4yMDI1Yn0iCgojIC0tLS0g5om+IE5ldXRyb24g6YOo572y5qC5ICjlv4XpobvmmK8qKuWQq+i/kOihjOaXtioq55qE6YKj5Liq55uu5b2VKSAtLS0tCiMg5rOo5oSPOiB+Ly5sb2NhbC9zaGFyZS9uZXV0cm9uIOaYryoq55So5oi35pWw5o2uKirnm67lvZUocHJlZml4IOaUvui/mSksCiMgICAgICAg6L+Q6KGM5pe2KHJ1bnRpbWVzKeWcqCoq6YOo572yKirnm67lvZXph4wsIOS4pOiAheWPr+iDveS4jeWcqOS4gOWkhCwg5Lmf5Y+v6IO95YiG5bGe5LiN5ZCM5Y2344CCCl9oYXNfcnVudGltZSgpIHsKICAgIFtbIC1uICIkMSIgJiYgLWQgIiQxL3hkZy9kYXRhL25ldXRyb24vcnVudGltZXMiIF1dICYmIFwKICAgICAgICBscyAiJDEveGRnL2RhdGEvbmV1dHJvbi9ydW50aW1lcyIgMj4vZGV2L251bGwgfCBncmVwIC1xIG5ldXRyb24td2luZQp9CgpfZmluZF9uZXV0cm9uX3Jvb3QoKSB7CiAgICBsb2NhbCBjCiAgICAjIDEpIOaYvuW8j+aMh+WumgogICAgaWYgX2hhc19ydW50aW1lICIke05FVVRST05fUk9PVDotfSI7IHRoZW4gZWNobyAiJE5FVVRST05fUk9PVCI7IHJldHVybjsgZmkKICAgICMgMikg55So5oi35pWw5o2u55uu5b2V5peB6L65KOafkOS6m+mDqOe9suaWueW8j+aKiuS4pOiAheaUvuS4gOi1tykKICAgIGZvciBjIGluICIkSE9NRS8ubG9jYWwvc2hhcmUvbmV1dHJvbiIgIiRIT01FLy5sb2NhbC9zaGFyZS9uZXV0cm9uL25ldXRyb24tZGVwbG95IjsgZG8KICAgICAgICBfaGFzX3J1bnRpbWUgIiRjIiAmJiB7IGVjaG8gIiRjIjsgcmV0dXJuOyB9CiAgICBkb25lCiAgICAjIDMpIOWklue9ruebmCAoTmV1dHJvbiDpg6jnvbLku4votKjluLjmjILlnKggL3J1bi9tZWRpYS88bGFiZWw+L3dpbmVyL25ldXRyb24tZGVwbG95KQogICAgZm9yIGMgaW4gL3J1bi9tZWRpYS8qL3dpbmVyL25ldXRyb24tZGVwbG95IC9tZWRpYS8qL3dpbmVyL25ldXRyb24tZGVwbG95IFwKICAgICAgICAgICAgIC9ydW4vbWVkaWEvKi9uZXV0cm9uLWRlcGxveSAvbWVkaWEvKi9uZXV0cm9uLWRlcGxveTsgZG8KICAgICAgICBfaGFzX3J1bnRpbWUgIiRjIiAmJiB7IGVjaG8gIiRjIjsgcmV0dXJuOyB9CiAgICBkb25lCiAgICAjIDQpIOWutuebruW9lQogICAgZm9yIGMgaW4gIiRIT01FL3dpbmVyL25ldXRyb24tZGVwbG95IiAiJEhPTUUvbmV1dHJvbi1kZXBsb3kiOyBkbwogICAgICAgIF9oYXNfcnVudGltZSAiJGMiICYmIHsgZWNobyAiJGMiOyByZXR1cm47IH0KICAgIGRvbmUKICAgICMgNSkg5YWc5bqVOiDlhajnm5jmib4KICAgIGM9JChmaW5kIC9ydW4vbWVkaWEgL21lZGlhICIkSE9NRSIgLW1heGRlcHRoIDYgLXR5cGUgZCAtbmFtZSBuZXV0cm9uLWRlcGxveSAyPi9kZXYvbnVsbCB8IGhlYWQgLTEpCiAgICBbWyAtbiAiJGMiIF1dICYmIHsgZWNobyAiJGMiOyByZXR1cm47IH0KICAgIGVjaG8gIiIKfQoKTkVVVFJPTl9ST09UPSIkKF9maW5kX25ldXRyb25fcm9vdCkiCmV4cG9ydCBORVVUUk9OX1JPT1QKCiMgTmV1dHJvbiDnmoTov5DooYzml7blnKggPHJvb3Q+L3hkZy9kYXRhL25ldXRyb24vcnVudGltZXMvbmV1dHJvbi13aW5lLTx2ZXI+LwpSVU5USU1FX1ZFUj0iJHtORVVUUk9OX1dJTkVfVkVSU0lPTjotfSIKaWYgW1sgLXogIiRSVU5USU1FX1ZFUiIgJiYgLW4gIiRORVVUUk9OX1JPT1QiIF1dOyB0aGVuCiAgICAjIOazqOaEjzog54mI5pys5Y+36YeM5bim55+t5qiq57q/LCDlpoIgIjExLjEwLTI0MCIg4oCU4oCUIOeUqOWJjee8gOWJpeemu+iAjOS4jeaYr+ato+WImeaIquaVsOWtlwogICAgUlVOVElNRV9WRVI9JChscyAiJE5FVVRST05fUk9PVCIveGRnL2RhdGEvbmV1dHJvbi9ydW50aW1lcy8gMj4vZGV2L251bGwgXAogICAgICAgICAgICAgICAgICB8IGdyZXAgJ15uZXV0cm9uLXdpbmUtJyB8IGhlYWQgLTEgfCBzZWQgJ3MvXm5ldXRyb24td2luZS0vLycpCmZpCmV4cG9ydCBSVU5USU1FX1ZFUgoKaWYgW1sgLW4gIiRORVVUUk9OX1JPT1QiICYmIC1uICIkUlVOVElNRV9WRVIiIF1dOyB0aGVuCiAgICBSVU5USU1FX0RJUj0iJE5FVVRST05fUk9PVC94ZGcvZGF0YS9uZXV0cm9uL3J1bnRpbWVzL25ldXRyb24td2luZS0kUlVOVElNRV9WRVIiCiAgICBXSU5fQklOPSIkUlVOVElNRV9ESVIvYmluIgogICAgV0lOX0xJQj0iJFJVTlRJTUVfRElSL2xpYi93aW5lIgplbHNlCiAgICBSVU5USU1FX0RJUj0iIgogICAgV0lOX0JJTj0iIgogICAgV0lOX0xJQj0iIgpmaQpleHBvcnQgUlVOVElNRV9ESVIgV0lOX0JJTiBXSU5fTElCCgojIC0tLS0gMzIg5L2N5bqTICh3aW5lIOeahCAzMiDkvY3kvqfpnIDopoEpIC0tLS0KX2ZpbmRfbGliMzIoKSB7CiAgICBsb2NhbCBjCiAgICBmb3IgYyBpbiAiJE5FVVRST05fUk9PVC9saWIzMnJvb3QvdXNyL2xpYjMyIiBcCiAgICAgICAgICAgICAiJE5FVVRST05fUk9PVC8uLi9uZXV0cm9uLWRlcGxveS9saWIzMnJvb3QvdXNyL2xpYjMyIiBcCiAgICAgICAgICAgICAiJE5FVVRST05fUk9PVC9saWIzMnJvb3QvdXNyL2xpYiI7IGRvCiAgICAgICAgW1sgLWYgIiRjL2xpYmZyZWV0eXBlLnNvIiBdXSAmJiB7IGVjaG8gIiRjIjsgcmV0dXJuOyB9CiAgICBkb25lCiAgICBlY2hvICIiCn0KTElCMzI9IiQoX2ZpbmRfbGliMzIpIgpleHBvcnQgTElCMzIKCiMgLS0tLSBPcmlnaW4g56iL5bqP55uu5b2VIC0tLS0KIyBwcmVmaXgg5ZCN6YCa5bi45pivIG9yaWdpbjIwMjViLCDkvYblronoo4Xnm67lvZXmmK8gT3JpZ2luMjAyNWIgKOWkp+Wwj+WGmeS4jeWQjCksCiMg5omA5Lul6L+Z6YeM5LiN5Y6754yc5ZCN5a2XLCDogIzmmK/lnKggUHJvZ3JhbSBGaWxlcy9PcmlnaW5MYWIvIOS4i+aJvuWQqyBPcmlnaW42NC5leGUg55qE6YKj5Liq44CCCkVYRV9ESVI9IiIKX2xhYnJvb3Q9IiRQUkVGSVhfRElSL2RyaXZlX2MvUHJvZ3JhbSBGaWxlcy9PcmlnaW5MYWIiCmZvciBfZCBpbiAiJF9sYWJyb290LyRBUFBfTkFNRSIgIiRfbGFicm9vdC9PcmlnaW4kQVBQX05BTUUiICIkX2xhYnJvb3QiLyo7IGRvCiAgICBbWyAtZCAiJF9kIiBdXSB8fCBjb250aW51ZQogICAgaWYgW1sgLWYgIiRfZC9PcmlnaW42NC5leGUiIF1dOyB0aGVuIEVYRV9ESVI9IiRfZCI7IGJyZWFrOyBmaQpkb25lCltbIC16ICIkRVhFX0RJUiIgJiYgLWQgIiRfbGFicm9vdCIgXV0gJiYgRVhFX0RJUj0iJF9sYWJyb290LyR7QVBQX05BTUVefSIKZXhwb3J0IEVYRV9ESVIKCiMgLS0tLSDkvr/mjbflh73mlbAgLS0tLQpuZXV0cm9uX3JlcXVpcmUoKSB7CiAgICBpZiBbWyAteiAiJE5FVVRST05fUk9PVCIgfHwgISAteCAiJFdJTl9CSU4vd2luZSIgXV07IHRoZW4KICAgICAgICBlY2hvICLmib7kuI3liLAgTmV1dHJvbiDov5DooYzml7bjgIIiID4mMgogICAgICAgIGVjaG8gIiAg6K+36K6+572uIE5FVVRST05fUk9PVCDmjIflkJEgTmV1dHJvbiDpg6jnvbLnm67lvZUsIOS+i+WmgjoiID4mMgogICAgICAgIGVjaG8gIiAgICBleHBvcnQgTkVVVFJPTl9ST09UPS9ydW4vbWVkaWEvPOWNt+aghz4vd2luZXIvbmV1dHJvbi1kZXBsb3kiID4mMgogICAgICAgIGV4aXQgMQogICAgZmkKfQo=
+#!/usr/bin/env bash
+# _neutron_env.sh —— 公共环境探测 (被其它脚本 source)
+#
+# 提供:
+#   NEUTRON_ROOT   Neutron 部署根目录
+#   WIN_BIN        wine / wineserver 所在目录
+#   LIB32          32 位库目录 (lib32root/usr/lib32)
+#   PREFIX_DIR     Origin prefix 路径
+#   RUNTIME_VER    wine 运行时版本号
+#   EXE_DIR        Origin 程序目录
+#
+# 探测顺序:
+#   1) 环境变量 NEUTRON_ROOT / ORIGIN_PREFIX
+#   2) ~/.local/share/neutron
+#   3) /run/media/*/winer/neutron-deploy      (外置盘部署, 最常见)
+#   4) ~/winer/neutron-deploy
+#   5) 全盘 find 一个 neutron-deploy 目录
+#
+# 用法:  source "$(dirname "$0")/_neutron_env.sh"
+
+# ---- prefix ----
+PREFIX_DIR="${ORIGIN_PREFIX:-$HOME/.local/share/neutron/prefixes/origin2025b}"
+APP_NAME="${ORIGIN_APP:-origin2025b}"
+
+# ---- 找 Neutron 部署根 (必须是**含运行时**的那个目录) ----
+# 注意: ~/.local/share/neutron 是**用户数据**目录(prefix 放这),
+#       运行时(runtimes)在**部署**目录里, 两者可能不在一处, 也可能分属不同卷。
+_has_runtime() {
+    [[ -n "$1" && -d "$1/xdg/data/neutron/runtimes" ]] && \
+        ls "$1/xdg/data/neutron/runtimes" 2>/dev/null | grep -q neutron-wine
+}
+
+_find_neutron_root() {
+    local c
+    # 1) 显式指定
+    if _has_runtime "${NEUTRON_ROOT:-}"; then echo "$NEUTRON_ROOT"; return; fi
+    # 2) 用户数据目录旁边(某些部署方式把两者放一起)
+    for c in "$HOME/.local/share/neutron" "$HOME/.local/share/neutron/neutron-deploy"; do
+        _has_runtime "$c" && { echo "$c"; return; }
+    done
+    # 3) 外置盘 (Neutron 部署介质常挂在 /run/media/<label>/winer/neutron-deploy)
+    for c in /run/media/*/winer/neutron-deploy /media/*/winer/neutron-deploy \
+             /run/media/*/neutron-deploy /media/*/neutron-deploy; do
+        _has_runtime "$c" && { echo "$c"; return; }
+    done
+    # 4) 家目录
+    for c in "$HOME/winer/neutron-deploy" "$HOME/neutron-deploy"; do
+        _has_runtime "$c" && { echo "$c"; return; }
+    done
+    # 5) 兜底: 全盘找
+    c=$(find /run/media /media "$HOME" -maxdepth 6 -type d -name neutron-deploy 2>/dev/null | head -1)
+    [[ -n "$c" ]] && { echo "$c"; return; }
+    echo ""
+}
+
+NEUTRON_ROOT="$(_find_neutron_root)"
+export NEUTRON_ROOT
+
+# Neutron 的运行时在 <root>/xdg/data/neutron/runtimes/neutron-wine-<ver>/
+RUNTIME_VER="${NEUTRON_WINE_VERSION:-}"
+if [[ -z "$RUNTIME_VER" && -n "$NEUTRON_ROOT" ]]; then
+    # 注意: 版本号里带短横线, 如 "11.10-240" —— 用前缀剥离而不是正则截数字
+    RUNTIME_VER=$(ls "$NEUTRON_ROOT"/xdg/data/neutron/runtimes/ 2>/dev/null \
+                  | grep '^neutron-wine-' | head -1 | sed 's/^neutron-wine-//')
+fi
+export RUNTIME_VER
+
+if [[ -n "$NEUTRON_ROOT" && -n "$RUNTIME_VER" ]]; then
+    RUNTIME_DIR="$NEUTRON_ROOT/xdg/data/neutron/runtimes/neutron-wine-$RUNTIME_VER"
+    WIN_BIN="$RUNTIME_DIR/bin"
+    WIN_LIB="$RUNTIME_DIR/lib/wine"
+else
+    RUNTIME_DIR=""
+    WIN_BIN=""
+    WIN_LIB=""
+fi
+export RUNTIME_DIR WIN_BIN WIN_LIB
+
+# ---- 32 位库 (wine 的 32 位侧需要) ----
+_find_lib32() {
+    local c
+    for c in "$NEUTRON_ROOT/lib32root/usr/lib32" \
+             "$NEUTRON_ROOT/../neutron-deploy/lib32root/usr/lib32" \
+             "$NEUTRON_ROOT/lib32root/usr/lib"; do
+        [[ -f "$c/libfreetype.so" ]] && { echo "$c"; return; }
+    done
+    echo ""
+}
+LIB32="$(_find_lib32)"
+export LIB32
+
+# ---- Origin 程序目录 ----
+# prefix 名通常是 origin2025b, 但安装目录是 Origin2025b (大小写不同),
+# 所以这里不去猜名字, 而是在 Program Files/OriginLab/ 下找含 Origin64.exe 的那个。
+EXE_DIR=""
+_labroot="$PREFIX_DIR/drive_c/Program Files/OriginLab"
+for _d in "$_labroot/$APP_NAME" "$_labroot/Origin$APP_NAME" "$_labroot"/*; do
+    [[ -d "$_d" ]] || continue
+    if [[ -f "$_d/Origin64.exe" ]]; then EXE_DIR="$_d"; break; fi
+done
+[[ -z "$EXE_DIR" && -d "$_labroot" ]] && EXE_DIR="$_labroot/${APP_NAME^}"
+export EXE_DIR
+
+# ---- 便捷函数 ----
+neutron_require() {
+    if [[ -z "$NEUTRON_ROOT" || ! -x "$WIN_BIN/wine" ]]; then
+        echo "找不到 Neutron 运行时。" >&2
+        echo "  请设置 NEUTRON_ROOT 指向 Neutron 部署目录, 例如:" >&2
+        echo "    export NEUTRON_ROOT=/run/media/<卷标>/winer/neutron-deploy" >&2
+        exit 1
+    fi
+}

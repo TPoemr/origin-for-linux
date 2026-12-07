@@ -1,1 +1,49 @@
-IyBPcmlnaW4g5ZWG5Lia6L2v5Lu25pys5L2T5LiO5a6J6KOF5LuL6LSo77yI5L2T56ev5aSn77yM5LiU5LiN5bGe5pys5LuT5bqT5YiG5Y+R6IyD5Zu077yJClNldHVwLwpTZXR1cC5leGUKT3JpZ2luKi5leGUKT3JpZ2luKlNldHVwKgoqLnppcAoqLjd6Ciouc2Z4LmV4ZQpQcm9ncmFtIEZpbGVzLwoKIyB3aW5lIHByZWZpeCDkuqfniakKcHJlZml4ZXMvCnByZWZpeC8KKi5yZWcKKi5yZWcuYmFrLSoKc3lzdGVtLnJlZwpzeXN0ZW0ucmVnLmJhay0qCnVzZXIucmVnCnVzZXIucmVnLmJhay0qCnVzZXJkZWYucmVnCi5kcml2ZV9jLwoKIyBPcmlnaW4g5a6J6KOF5pel5b+X5LiO6L+Q6KGM5Lqn54mpCioubG9nCmxvZ3MvCioub3BqdQoqLm9wagoqLm9ndwoqLm9ndy0qCioudG1wCgojIOWtl+S9k+aWh+S7tu+8iOS9k+enr+Wkp++8iQoqLnR0YwoqLnR0ZgoqLm90ZgoKIyDns7vnu5/kuI7nvJbovpHlmagKLkRTX1N0b3JlClRodW1icy5kYgoqLnN3cAoqfgouaWRlYS8KLnZzY29kZS8KCiMg5Li05pe25paH5Lu2CiouYmFrCgojIEFJIOWKqeaJi+W3peS9nOWMuu+8iOS4jeWxnuS6jumhueebruWGheWuue+8iQoud29ya2J1ZGR5Lwo=
+# Origin 商业软件本体与安装介质（体积大，且不属本仓库分发范围）
+Setup/
+Setup.exe
+Origin*.exe
+Origin*Setup*
+*.zip
+*.7z
+*.sfx.exe
+Program Files/
+
+# wine prefix 产物
+prefixes/
+prefix/
+*.reg
+*.reg.bak-*
+system.reg
+system.reg.bak-*
+user.reg
+user.reg.bak-*
+userdef.reg
+.drive_c/
+
+# Origin 安装日志与运行产物
+*.log
+logs/
+*.opju
+*.opj
+*.ogw
+*.ogw-*
+*.tmp
+
+# 字体文件（体积大）
+*.ttc
+*.ttf
+*.otf
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# 临时文件
+*.bak
+
+# AI 助手工作区（不属于项目内容）
+.workbuddy/

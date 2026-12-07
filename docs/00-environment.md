@@ -1,1 +1,174 @@
-IyDnjq/looMKCiMjIOehrOS7tuS4jumpseWKqAoKfCDpobkgfCDlgLwgfCDlpIfms6ggfAp8LS0tfC0tLXwtLS18Cnwg5Y+R6KGM54mIIHwgQXJjaCBMaW51eCB8IFdheWxhbmQg5Lya6K+dIHwKfCDmoLjmmL4gfCBBTUQgUmFkZW9uIFZlZ2EgKENlemFubmUpIHwgYGFtZGdwdWAg5q2j5bi477yMKirlrp7pmYXkvb/nlKjnmoQgR1BVKiogfAp8IOeLrOaYviB8IE5WSURJQSBHVFggMTY1MCBNb2JpbGUgfCAqKuiiqyB2ZmlvLXBjaSDnm7TpgJrljaDnlKgqKiDihpIgYC9kZXYvbnZpZGlhKmAg5LiN5a2Y5Zyo77yMbnZpZGlhIOaooeWdl+acquWKoOi9vSB8CnwgTWVzYSB8IDI2LjMuMSAoYGxpYmdhbGxpdW0tMjYuMy4xYCkgfCBPcmlnaW4g6LWw6L2v5Lu25YWJ5qCF5YyWIHwKCiMjIyDni6zmmL7ooqsgdmZpbyDljaDnlKjmhI/lkbPnnYDku4DkuYgKCmBgYAokIGxzcGNpIC1ubmsgfCBncmVwIC1BMyAiM0QgY29udHJvbGxlciIKMDE6MDAuMCAzRCBjb250cm9sbGVyIFswMzAyXTogTlZJRElBIENvcnBvcmF0aW9uIFRVMTE3TSBbR2VGb3JjZSBHVFggMTY1MCBNb2JpbGVdCglLZXJuZWwgZHJpdmVyIGluIHVzZTogdmZpby1wY2kKCUtlcm5lbCBtb2R1bGVzOiBub3V2ZWF1LCBudmlkaWFfZHJtLCBudmlkaWEKMDU6MDAuMCBWR0EgY29tcGF0aWJsZSBjb250cm9sbGVyIFswMzAwXTogQWR2YW5jZWQgTWljcm8gRGV2aWNlcywgQ2V6YW5uZQoJS2VybmVsIGRyaXZlciBpbiB1c2U6IGFtZGdwdQpgYGAKCuWQjuaenO+8mgoKLSB3aW5lIOeahCBOVklESUEgR0wg6amx5YqoKirkuI3lj6/nlKgqKu+8iOayoeaciSBgL2Rldi9udmlkaWEqYCDorr7lpIfoioLngrnvvIkKLSDlj6rog73otbAgTWVzYSDnmoQgYGxsdm1waXBlYCAvIGB6aW5rYCDova/ku7bot6/lvoQKLSAzRCDmm7LpnaLlm77jgIHlpI3mnYIgMkQg5riy5p+T5Lya5piO5pi+5YGP5oWiCi0g5YaF5qC45pel5b+X6YeM5Lya5Y+N5aSN5Ye6546wIGBOVlJNOiBHUFUgMDAwMDowMTowMC4wIGlzIGFscmVhZHkgYm91bmQgdG8gdmZpby1wY2lgIOKAlOKAlCAqKui/meaYr+ato+W4uOeOsOixoe+8jOS4jeaYr+mUmeivryoqCgrlpoLmnpzpnIDopoHnoazku7bliqDpgJ/vvIzlvpflnKggQklPUy9QQ0llIOiuvue9rumHjOaKiueLrOaYvuS7jiB2ZmlvIOebtOmAmumHjOaRmOWHuuadpeOAggoKIyMgTmV1dHJvbgoKTmV1dHJvbiDmmK8gRnJvZ2dpbmctRmFtaWx5IOeahCB3aW5lIOWPkeihjOeJiO+8iOWfuuS6jiB3aW5lLXRrZ++8ieOAguacrOaWh+aho+S9v+eUqOeahOi/kOihjOaXtu+8mgoKYGBgCm5ldXRyb24td2luZS0xMS4xMC0yNDAKYGBgCgrot6/lvoTnuqblrprvvJoKCmBgYAp+Ly5sb2NhbC9zaGFyZS9uZXV0cm9uLyAgICAgICAgICAgICAgICAgICAgICAgICAjIOeUqOaIt+aVsOaNrgp+Ly5sb2NhbC9zaGFyZS9uZXV0cm9uL3ByZWZpeGVzL29yaWdpbjIwMjViLyAgICAgIyBwcmVmaXgKL3J1bi9tZWRpYS885aSW572u55uYPi93aW5lci9uZXV0cm9uLWRlcGxveS8gICAgICAgICMg6L+Q6KGM5pe277yI6YOo572y5LuL6LSo77yJCmBgYAoKIyMjIOWumuWItiB3aW5lIOeahOWHoOS4quWFs+mUruW3ruW8ggoKKioxLiBudGRsbCDph4zmsqHmnIkgQVBJIHNldCDmmKDlsIQqKgoKYGBgCiQgc3RyaW5ncyBudGRsbC5kbGwgfCBncmVwIC1jICJhcGktbXMtd2luLWNydCIgICAjIOKGkiAwCiQgc3RyaW5ncyBudGRsbC5kbGwgfCBncmVwIC1jICJhcGktbXMtd2luLWNvcmUiICAgIyDihpIgMApgYGAKCuWOn+eUnyBXaW5kb3dzIOS+nei1liBgYXBpLW1zLXdpbi1jcnQtKmAgLyBgYXBpLW1zLXdpbi1jb3JlLSpgIOi/meWllyBBUEkgc2V0IOi9rOWPkeWZqOOAggpOZXV0cm9uIOaKiiBgdWNydGJhc2UuZGxsYCDmjaLmiJDkuobnsr7nroDniYjvvIjlj6rpnIDopoEgYEtFUk5FTDMyLmRsbGDvvInvvIzkvYYqKuayoeaciSoq5o+Q5L6b6L2s5Y+R5ZmoIERMTOOAggoK4oaSIOS7u+S9leS+nei1lui/meS6myBBUEkgc2V0IOeahCoq5Y6f55SfKiogV2luZG93cyBETEwg6YO95Lya5Yqg6L295aSx6LSl44CCT3JpZ2luIOeahCBWQysrIOi/kOihjOW6k+ato+WlveWcqOWGheOAggoKKioyLiBgdWNydGJhc2UuZGxsYCDmmK/nsr7nroDniYgqKgoKYGBgCnN5c3RlbTMyL3VjcnRiYXNlLmRsbCAgICAgICAxMjIgS0IgIOKGkiAg5Y+q6ZyA6KaBIEtFUk5FTDMyLmRsbApzeXN0ZW0zMi91Y3J0YmFzZV9vcmlnLmRsbCAgOTg2IEtCICDihpIgIOW+rui9r+WOn+eJiCwg6ZyA6KaBIDI1IOS4qiBhcGktbXMtd2luLWNvcmUtKgpgYGAKCioqMy4gYERsbE92ZXJyaWRlc2Ag6YeM5pyJ5LiA5om55peg5pWI55qEIGAqeHh4YCDmnaHnm64qKgoKYGBgCiIqY29uY3J0MTQwIj0ibmF0aXZlLGJ1aWx0aW4iICAgICDihpAg6YCa6YWN5YaZ5rOVLCDljLnphY3kuI3liLDku7vkvZUgRExMIOWQjQoiKm1zdmNwMTQwIj0ibmF0aXZlLGJ1aWx0aW4iCiIqdmNydW50aW1lMTQwIj0ibmF0aXZlLGJ1aWx0aW4iCmBgYAoKd2luZSDnmoQgb3ZlcnJpZGUg5Yy56YWN5LiN5ZCDKirliY3lr7wqKiBgKmDvvIjpgJrphY3mmK/lkI7nvIDlvI8gYG5hbWUqYO+8ieOAgui/meaJueadoeebruWFqOmDqOaXoOaViOOAggoKKio0LiDlhoXnva7nmoQgYFdJTkVETExPVkVSUklERVNgKioKCk5ldXRyb24g5rqQ56CB56ysIDEwMiDooYzvvJoKCmBgYHB5dGhvbgpXSU5FRExMT1ZFUlJJREVTID0gInVjcnRiYXNlPW4sYjtkd3JpdGU9YiIKYGBgCgrlj6ropobnm5YgYHVjcnRiYXNlYCDlkowgYGR3cml0ZWDvvIwqKlZDKysg5a6M5YWo5LiN6KaG55uWKirjgIIKCiMjIHByZWZpeCDnu5PmnoQKCmBgYAp+Ly5sb2NhbC9zaGFyZS9uZXV0cm9uL3ByZWZpeGVzL29yaWdpbjIwMjViLwrilJzilIDilIAgZHJpdmVfYy8K4pSCICAg4pSc4pSA4pSAIFByb2dyYW0gRmlsZXMvT3JpZ2luTGFiL09yaWdpbjIwMjViLyAgICAgICAgIyDnqIvluo/mnKzkvZMgKDE2NyDkuKogRExMKQrilIIgICDilJzilIDilIAgUHJvZ3JhbURhdGEvT3JpZ2luTGFiLzEwMmIvCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBQeVBhY2thZ2UvUHkzLyAgICAgICAgICAgICAgICAgICAgICAgICAgICMgb3JpZ2lucHJvIDEuMS4xMSAvIG51bXB5IDIuMi42IC8gcGFuZGFzIDMuMS4yCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBMb2NhbGl6YXRpb24ve0MsRSxHLEp9LyAgICAgICAgICAgICAgICAgICMgQz3nroDkuK0gRT3oi7EgRz3lvrcgSj3ml6UK4pSCICAg4pSCICAg4pSU4pSA4pSAIE9yaWdpbi9TdGFydHVwLyAgICAgICAgICAgICAgICAgICAgICAgICAgIyDlkK/liqjohJrmnKznm67lvZUo5a6e5rWL5LiN5Lya6KKr6Ieq5Yqo5omn6KGMKQrilIIgICDilJzilIDilIAgdXNlcnMvWlkvRG9jdW1lbnRzL09yaWdpbkxhYi/nlKjmiLfmlofku7YvICAgICAgICMgT3JpZ2luIOeahOeUqOaIt+aWh+S7tuebruW9lQrilIIgICDilJTilIDilIAgd2luZG93cy8K4pSCICAgICAgIOKUnOKUgOKUgCBzeXN0ZW0zMi8gICAgIyA2NCDkvY0gRExMICsgMTUg5LiqIGFwaS1tcy13aW4tY3J0ICsgMjUg5LiqIGFwaS1tcy13aW4tY29yZQrilIIgICAgICAg4pSU4pSA4pSAIHN5c3dvdzY0LyAgICAjIDMyIOS9jSBETEwgKyAxNSDkuKogYXBpLW1zLXdpbi1jcnQK4pSc4pSA4pSAIHVzZXIucmVnICAgICAgICAgICMgSEtDVVxTb2Z0d2FyZVwqLCBIS0NVXENvbnRyb2wgUGFuZWxcKgrilJzilIDilIAgdXNlcmRlZi5yZWcgICAgICAgIyBIS0NVIOm7mOiupOWAvArilJzilIDilIAgc3lzdGVtLnJlZyAgICAgICAgIyBIS0xNXCoK4pSU4pSA4pSAIG5ldXRyb24tbmF0aXZlcy1zdGFnZWQuanNvbiAgICMgTmV1dHJvbiDorrDlvZXlk6rkupsgRExMIOiiq+iuvuS4uiBuYXRpdmUKYGBgCgojIyMg5rOo5YaM6KGo6YeM5Yeg5Liq5LiO5pys6Zeu6aKY55u45YWz55qE5q61CgpgYGAKdXNlci5yZWcgIFtTb2Z0d2FyZVxXaW5lXERsbE92ZXJyaWRlc10gICAgICAgICAgICAgICAgICAgICAgICAjIERMTCDliqDovb3nrZbnlaUKdXNlci5yZWcgIFtTb2Z0d2FyZVxPcmlnaW5MYWJcT3JpZ2luIDEwLjJiXEludGVybmF0aW9uYWxdICAgICAjIE9yaWdpbiDnlYzpnaLor63oqIAgTEMKdXNlci5yZWcgIFtDb250cm9sIFBhbmVsXEludGVybmF0aW9uYWxdICAgICAgICAgICAgICAgICAgICAgICAgIyB3aW5lIOWxgiBsb2NhbGUKdXNlci5yZWcgIFtTb2Z0d2FyZVxDbGFzc2VzXE9yaWdpbi5BcHBsaWNhdGlvbl0gICAgICAgICAgICAgICAgIyBDT00g5rOo5YaMCmBgYAoKIyMjIGBuZXV0cm9uLW5hdGl2ZXMtc3RhZ2VkLmpzb25gCgpOZXV0cm9uIOiusOW9leWug+aKiuWTquS6myBETEwg6K6+5oiQ5LqGIG5hdGl2Ze+8mgoKYGBganNvbgp7ImZvcm1hdCI6IDEsICJydW50aW1lIjogIm5ldXRyb24td2luZS0xMS4xMC0yNDAiLAogImZpbGVzIjogWwogICB7InBhdGgiOiAic3lzdGVtMzIvdWNydGJhc2UuZGxsIiwgInNoYTI1NiI6ICIuLi4iLCAib3ZlcnJpZGUiOiB7Iip1Y3J0YmFzZSI6ICJuYXRpdmUsYnVpbHRpbiJ9fSwKICAgeyJwYXRoIjogInN5c3RlbTMyL2QzZDExLmRsbCIsICAgInNoYTI1NiI6ICIuLi4iLCAib3ZlcnJpZGUiOiB7ImQzZDExIjogIm5hdGl2ZSJ9fSwKICAgLi4uCiBdfQpgYGAKCioqVkMrKyDkuI3lnKjov5nkuKrliJfooajph4wqKiDigJTigJQg6L+Z5pivIE5ldXRyb24g55qE5pei5a6a5YGH6K6+77yIVkMrKyDnlLEgdmNyZWRpc3Qg5o+Q5L6b44CB55SoIGJ1aWx0aW4g5Y2z5Y+v77yJ44CC6ICM6L+Z5Liq5YGH6K6+5Zyo5pysIHByZWZpeCDkuIrkuI3miJDnq4vjgIIKCiMjIOaYvuekuumpseWKqAoKTmV1dHJvbiDnmoQgcGF0Y2hlZCB3aW5lIOacieWOn+eUnyBXYXlsYW5kIOmpseWKqO+8iGB3aW5ld2F5bGFuZGDvvInvvIzmupDnoIHms6jph4rvvJoKCj4gZXZlcnkgZ3JhcGhpY3MgZml4IHNvIGZhciBsaXZlcyBpbiB3aW5ld2F5bGFuZAo+IFgxMSBzdXBwb3J0IGlzIGV4cGVyaW1lbnRhbAoKYGFwcGx5X3Nlc3Npb25fZGlzcGxheSgpYCDlnKggd2F5bGFuZCDmqKHlvI/kuIvkvJogKipwb3Ag5o6JIGBESVNQTEFZYCoq77yM5Y+q55WZIGBXQVlMQU5EX0RJU1BMQVlg44CC5ZCv5Yqo5Zmo5b+F6aG75a+56b2Q6L+Z5Liq6KGM5Li677yaCgpgYGBiYXNoCmlmIFtbICIke1hER19TRVNTSU9OX1RZUEU6LX0iID09ICJ3YXlsYW5kIiB8fCAtbiAiJHtXQVlMQU5EX0RJU1BMQVk6LX0iIF1dOyB0aGVuCiAgICB1bnNldCBESVNQTEFZCiAgICBleHBvcnQgV0FZTEFORF9ESVNQTEFZPSIke1dBWUxBTkRfRElTUExBWTotd2F5bGFuZC0wfSIKZWxzZQogICAgZXhwb3J0IERJU1BMQVk9IiR7RElTUExBWTotOjB9IgpmaQpgYGAKCiMjIHdpbmUtbm9idXMKCk5ldXRyb24g55qEIHdpbmUg5Zyo5ZCv5YqoIHByZWZpeCDml7bvvIxgbW91bnRtZ3Iuc3lzYCDkvJrlkIzml7bvvJoKCjEuIOS4u+e6v+eoi+WkhOeQhiBNT1VOVE1HUiDnmoQgSU9DVEzvvIjmjIHmnIkgYGRldmljZV9zZWN0aW9uYCDkuLTnlYzljLrvvIkKMi4gdWRpc2tzMiDnur/nqIvmjqXmlLYgRC1CdXMg57O757uf5oC757q/55qE5bGe5oCn5Y+Y5pu05L+h5Y+377yIYmx1ZXogLyBVUG93ZXIgLyBOZXR3b3JrTWFuYWdlciAvIHVkaXNrczIg6YO95Zyo5Yi35LqL5Lu277yJCgrkuKTogIXkupLnm7jnrYnlvoUg4oaSICoq6ZSB5Y+N6L2s5q276ZSBKirvvIznur/nqIsgMTAwJSDljaDmu6EgQ1BV77yMcHJlZml4IOeahCLlkK/liqjlrozmiJAi5LqL5Lu25rC46L+c5LiN572u5L2N44CC5LqO5pivIGB3aW5lYm9vdGAg5Y2h5ZyoIGBhbm9uX3BpcGVfcmVhZGDvvIzku7vkvZUgd2luZSDnqIvluo/pg73lgZzlnKjlkK/liqjpmLbmrrXjgIIKCmBzY3JpcHRzL3dpbmUtbm9idXNgIOaKiiBgL3J1bi9kYnVzYCDnlKjnqbogdG1wZnMg6YGu5L2P77yM57uV5byA6L+Z5p2h6Lev5b6E77yaCgpgYGBiYXNoCnVuc2hhcmUgLVVyIC1tIHNoIC1jICdtb3VudCAtdCB0bXBmcyBub25lIC9ydW4vZGJ1cyAyPi9kZXYvbnVsbCB8fCB0cnVlOyBleGVjICIkQCInIHNoICIkQCIKYGBgCgojIyDlhoXlrZjkuIrpmZAKCueUqCBzeXN0ZW1kIHVzZXIgc2NvcGUg6ZmQ5Yi2IE9yaWdpbiDnmoTlhoXlrZjvvIzpmLLmraLlroPmiormlbTmnLrmi5blnq7vvJoKCmBgYGJhc2gKc3lzdGVtZC1ydW4gLS11c2VyIC0tc2NvcGUgLXAgIk1lbW9yeU1heD02RyIgLXAgIk1lbW9yeVN3YXBNYXg9MCIgPHJ1bm5lci4uLj4KYGBgCgoqKuazqOaEjyoq77ya5o6i5rWLIHNjb3BlIOaYr+WQpuWPr+eUqOimgeeUqCBgc3lzdGVtZC1ydW4gLS11c2VyIC0tc2NvcGUgLS1xdWlldCB0cnVlYO+8iOecn+eahOi1t+S4gOS4quepuiBzY29wZSDlho3pgIDlh7rvvInvvIzogIzkuI3mmK8gYHN5c3RlbWQtcnVuIC0tdXNlciAtLXNjb3BlIC0tcXVpZXQgdHJ1ZWAg4oCU4oCUIOWQjuiAheS8muaKiiBgdHJ1ZWAg5b2T5oiQ6KaB6L+Q6KGM55qE5ZG95Luk77yM6K+t5LmJ5a6M5YWo5LiN5ZCM44CCCg==
+# 环境
+
+## 硬件与驱动
+
+| 项 | 值 | 备注 |
+|---|---|---|
+| 发行版 | Arch Linux | Wayland 会话 |
+| 核显 | AMD Radeon Vega (Cezanne) | `amdgpu` 正常，**实际使用的 GPU** |
+| 独显 | NVIDIA GTX 1650 Mobile | **被 vfio-pci 直通占用** → `/dev/nvidia*` 不存在，nvidia 模块未加载 |
+| Mesa | 26.3.1 (`libgallium-26.3.1`) | Origin 走软件光栅化 |
+
+### 独显被 vfio 占用意味着什么
+
+```
+$ lspci -nnk | grep -A3 "3D controller"
+01:00.0 3D controller [0302]: NVIDIA Corporation TU117M [GeForce GTX 1650 Mobile]
+	Kernel driver in use: vfio-pci
+	Kernel modules: nouveau, nvidia_drm, nvidia
+05:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Cezanne
+	Kernel driver in use: amdgpu
+```
+
+后果：
+
+- wine 的 NVIDIA GL 驱动**不可用**（没有 `/dev/nvidia*` 设备节点）
+- 只能走 Mesa 的 `llvmpipe` / `zink` 软件路径
+- 3D 曲面图、复杂 2D 渲染会明显偏慢
+- 内核日志里会反复出现 `NVRM: GPU 0000:01:00.0 is already bound to vfio-pci` —— **这是正常现象，不是错误**
+
+如果需要硬件加速，得在 BIOS/PCIe 设置里把独显从 vfio 直通里摘出来。
+
+## Neutron
+
+Neutron 是 Frogging-Family 的 wine 发行版（基于 wine-tkg）。本文档使用的运行时：
+
+```
+neutron-wine-11.10-240
+```
+
+路径约定：
+
+```
+~/.local/share/neutron/                         # 用户数据
+~/.local/share/neutron/prefixes/origin2025b/     # prefix
+/run/media/<外置盘>/winer/neutron-deploy/        # 运行时（部署介质）
+```
+
+### 定制 wine 的几个关键差异
+
+**1. ntdll 里没有 API set 映射**
+
+```
+$ strings ntdll.dll | grep -c "api-ms-win-crt"   # → 0
+$ strings ntdll.dll | grep -c "api-ms-win-core"   # → 0
+```
+
+原生 Windows 依赖 `api-ms-win-crt-*` / `api-ms-win-core-*` 这套 API set 转发器。
+Neutron 把 `ucrtbase.dll` 换成了精简版（只需要 `KERNEL32.dll`），但**没有**提供转发器 DLL。
+
+→ 任何依赖这些 API set 的**原生** Windows DLL 都会加载失败。Origin 的 VC++ 运行库正好在内。
+
+**2. `ucrtbase.dll` 是精简版**
+
+```
+system32/ucrtbase.dll       122 KB  →  只需要 KERNEL32.dll
+system32/ucrtbase_orig.dll  986 KB  →  微软原版, 需要 25 个 api-ms-win-core-*
+```
+
+**3. `DllOverrides` 里有一批无效的 `*xxx` 条目**
+
+```
+"*concrt140"="native,builtin"     ← 通配写法, 匹配不到任何 DLL 名
+"*msvcp140"="native,builtin"
+"*vcruntime140"="native,builtin"
+```
+
+wine 的 override 匹配不吃**前导** `*`（通配是后缀式 `name*`）。这批条目全部无效。
+
+**4. 内置的 `WINEDLLOVERRIDES`**
+
+Neutron 源码第 102 行：
+
+```python
+WINEDLLOVERRIDES = "ucrtbase=n,b;dwrite=b"
+```
+
+只覆盖 `ucrtbase` 和 `dwrite`，**VC++ 完全不覆盖**。
+
+## prefix 结构
+
+```
+~/.local/share/neutron/prefixes/origin2025b/
+├── drive_c/
+│   ├── Program Files/OriginLab/Origin2025b/        # 程序本体 (167 个 DLL)
+│   ├── ProgramData/OriginLab/102b/
+│   │   ├── PyPackage/Py3/                           # originpro 1.1.11 / numpy 2.2.6 / pandas 3.1.2
+│   │   ├── Localization/{C,E,G,J}/                  # C=简中 E=英 G=德 J=日
+│   │   └── Origin/Startup/                          # 启动脚本目录(实测不会被自动执行)
+│   ├── users/ZY/Documents/OriginLab/用户文件/       # Origin 的用户文件目录
+│   └── windows/
+│       ├── system32/    # 64 位 DLL + 15 个 api-ms-win-crt + 25 个 api-ms-win-core
+│       └── syswow64/    # 32 位 DLL + 15 个 api-ms-win-crt
+├── user.reg          # HKCU\Software\*, HKCU\Control Panel\*
+├── userdef.reg       # HKCU 默认值
+├── system.reg        # HKLM\*
+└── neutron-natives-staged.json   # Neutron 记录哪些 DLL 被设为 native
+```
+
+### 注册表里几个与本问题相关的段
+
+```
+user.reg  [Software\Wine\DllOverrides]                        # DLL 加载策略
+user.reg  [Software\OriginLab\Origin 10.2b\International]     # Origin 界面语言 LC
+user.reg  [Control Panel\International]                        # wine 层 locale
+user.reg  [Software\Classes\Origin.Application]                # COM 注册
+```
+
+### `neutron-natives-staged.json`
+
+Neutron 记录它把哪些 DLL 设成了 native：
+
+```json
+{"format": 1, "runtime": "neutron-wine-11.10-240",
+ "files": [
+   {"path": "system32/ucrtbase.dll", "sha256": "...", "override": {"*ucrtbase": "native,builtin"}},
+   {"path": "system32/d3d11.dll",   "sha256": "...", "override": {"d3d11": "native"}},
+   ...
+ ]}
+```
+
+**VC++ 不在这个列表里** —— 这是 Neutron 的既定假设（VC++ 由 vcredist 提供、用 builtin 即可）。而这个假设在本 prefix 上不成立。
+
+## 显示驱动
+
+Neutron 的 patched wine 有原生 Wayland 驱动（`winewayland`），源码注释：
+
+> every graphics fix so far lives in winewayland
+> X11 support is experimental
+
+`apply_session_display()` 在 wayland 模式下会 **pop 掉 `DISPLAY`**，只留 `WAYLAND_DISPLAY`。启动器必须对齐这个行为：
+
+```bash
+if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+    unset DISPLAY
+    export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+else
+    export DISPLAY="${DISPLAY:-:0}"
+fi
+```
+
+## wine-nobus
+
+Neutron 的 wine 在启动 prefix 时，`mountmgr.sys` 会同时：
+
+1. 主线程处理 MOUNTMGR 的 IOCTL（持有 `device_section` 临界区）
+2. udisks2 线程接收 D-Bus 系统总线的属性变更信号（bluez / UPower / NetworkManager / udisks2 都在刷事件）
+
+两者互相等待 → **锁反转死锁**，线程 100% 占满 CPU，prefix 的"启动完成"事件永远不置位。于是 `wineboot` 卡在 `anon_pipe_read`，任何 wine 程序都停在启动阶段。
+
+`scripts/wine-nobus` 把 `/run/dbus` 用空 tmpfs 遮住，绕开这条路径：
+
+```bash
+unshare -Ur -m sh -c 'mount -t tmpfs none /run/dbus 2>/dev/null || true; exec "$@"' sh "$@"
+```
+
+## 内存上限
+
+用 systemd user scope 限制 Origin 的内存，防止它把整机拖垮：
+
+```bash
+systemd-run --user --scope -p "MemoryMax=6G" -p "MemorySwapMax=0" <runner...>
+```
+
+**注意**：探测 scope 是否可用要用 `systemd-run --user --scope --quiet true`（真的起一个空 scope 再退出），而不是 `systemd-run --user --scope --quiet true` —— 后者会把 `true` 当成要运行的命令，语义完全不同。

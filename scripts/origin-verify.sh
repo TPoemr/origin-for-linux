@@ -1,1 +1,110 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi12ZXJpZnkuc2gg4oCU4oCUIOS4gOasoeaAp+mqjOivgSBPcmlnaW4g55qEIERMTCDliqDovb3kuI7lhoXlrZjnirblhrUKIwojIOeUqOazlToKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi12ZXJpZnkuc2gKIwojIOi3keS4gOasoSwg57uZ5Ye657uT6K66OgojICAgwrcgT3JpZ2luNjQuZXhlIOaYr+WQpuWQr+WKqAojICAgwrcg5Yqg6L295LqG5aSa5bCR5qih5Z2XICjlhbPplK7lgaXlurfmjIfmoIc6IOato+W4uOW6lOWHoOeZvuS4qikKIyAgIMK3IGltcG9ydF9kbGwg6ZSZ6K+v5pWwICsgVG9wIOmUmeivrwojICAgwrcgVkMrKyAvIGFwaS1tcy13aW4tY3J0IOaYr+WQpuWKoOi9veaIkOWKnwojICAgwrcg5YaF5a2Y5bOw5YC8CiMKIyDimIUg5b+F6aG75Zyo55yf5a6e5qGM6Z2i57uI56uv6LeRICjmspnnrrEvUElEIG5hbWVzcGFjZSDph4zot5HkuI3kuoYgd2luZSkg4piFCnNldCAtdW8gcGlwZWZhaWwKCiMg5YWs5YWx546v5aKD5o6i5rWLICjop4EgX25ldXRyb25fZW52LnNoKQpzb3VyY2UgIiQoZGlybmFtZSAiJChyZWFkbGluayAtZiAiJDAiKSIpL19uZXV0cm9uX2Vudi5zaCIKcHJlZml4PSIkUFJFRklYX0RJUiIKd2luZWJpbj0iJFdJTl9CSU4iCmxpYjMyPSIkTElCMzIiCmV4ZV9kaXI9IiRwcmVmaXgvZHJpdmVfYy9Qcm9ncmFtIEZpbGVzL09yaWdpbkxhYi9PcmlnaW4yMDI1YiIKd29yaz0iJEhPTUUvLmxvY2FsL3N0YXRlL25ldXRyb24tb3JpZ2luIgpta2RpciAtcCAiJHdvcmsiCgpsb2c9IiR3b3JrL3ZlcmlmeS0kKGRhdGUgKyVIJU0lUykubG9nIgoKZWNobyAiPT09IOWJjee9ruajgOafpSA9PT0iCmVjaG8gIiAgcHJlZml4IDogJHByZWZpeCIKZm9yIGYgaW4gYXBpLW1zLXdpbi1jcnQtcnVudGltZS1sMS0xLTAuZGxsIGFwaS1tcy13aW4tY3J0LXN0ZGlvLWwxLTEtMC5kbGwgXAogICAgICAgICBhcGktbXMtd2luLWNydC1oZWFwLWwxLTEtMC5kbGwgYXBpLW1zLXdpbi1jcnQtc3RyaW5nLWwxLTEtMC5kbGwgXAogICAgICAgICBhcGktbXMtd2luLWNydC1sb2NhbGUtbDEtMS0wLmRsbCBhcGktbXMtd2luLWNydC1tYXRoLWwxLTEtMC5kbGwgXAogICAgICAgICBhcGktbXMtd2luLWNydC1tdWx0aWJ5dGUtbDEtMS0wLmRsbCBhcGktbXMtd2luLWNydC1jb252ZXJ0LWwxLTEtMC5kbGwgXAogICAgICAgICBhcGktbXMtd2luLWNydC10aW1lLWwxLTEtMC5kbGwgYXBpLW1zLXdpbi1jcnQtZmlsZXN5c3RlbS1sMS0xLTAuZGxsIFwKICAgICAgICAgYXBpLW1zLXdpbi1jcnQtZW52aXJvbm1lbnQtbDEtMS0wLmRsbCBhcGktbXMtd2luLWNydC1wcm9jZXNzLWwxLTEtMC5kbGwgXAogICAgICAgICBhcGktbXMtd2luLWNydC11dGlsaXR5LWwxLTEtMC5kbGwgYXBpLW1zLXdpbi1jcnQtY29uaW8tbDEtMS0wLmRsbDsgZG8KICAgIFtbIC1mICIkcHJlZml4L2RyaXZlX2Mvd2luZG93cy9zeXN0ZW0zMi8kZiIgXV0gfHwgZWNobyAiICDinYwg57y6ICRmIgpkb25lCmVjaG8gIiAg6L2s5Y+R5ZmoOiAkKGxzICIkcHJlZml4L2RyaXZlX2Mvd2luZG93cy9zeXN0ZW0zMiIgMj4vZGV2L251bGwgfCBncmVwIC1jICdeYXBpLW1zLXdpbi1jcnQnKSDkuKogKHN5c3RlbTMyKSIKZWNobyAiICDml6Xlv5cgIDogJGxvZyIKZWNobwoKZXhwb3J0IFdJTkVQUkVGSVg9IiRwcmVmaXgiIFdJTkVBUkNIPXdpbjY0IFdJTkVERUJVRz0iK2xvYWRkbGwiCmV4cG9ydCBXSU5FU0VSVkVSPSIkd2luZWJpbi93aW5lc2VydmVyIiBQQVRIPSIkd2luZWJpbjokUEFUSCIKZXhwb3J0IExEX0xJQlJBUllfUEFUSD0iJGxpYjMyJHtMRF9MSUJSQVJZX1BBVEg6KzokTERfTElCUkFSWV9QQVRIfSIKZXhwb3J0IFdJTkVETExPVkVSUklERVM9IiR7V0lORURMTE9WRVJSSURFUzotbXNjb3JlZT1uLG1zaHRtbD1ifSIKaWYgW1sgIiR7WERHX1NFU1NJT05fVFlQRTotfSIgPT0gIndheWxhbmQiIHx8IC1uICIke1dBWUxBTkRfRElTUExBWTotfSIgXV07IHRoZW4KICAgIHVuc2V0IERJU1BMQVk7IGV4cG9ydCBXQVlMQU5EX0RJU1BMQVk9IiR7V0FZTEFORF9ESVNQTEFZOi13YXlsYW5kLTB9IgplbHNlCiAgICBleHBvcnQgRElTUExBWT0iJHtESVNQTEFZOi06MH0iCmZpCgplY2hvICI9PT0g5ZCv5YqoIE9yaWdpbiAo5pyA5aSaIDMwIOenkikgPT09IgpjZCAiJGV4ZV9kaXIiIHx8IGV4aXQgMQppZiBbWyAteCAiJEhPTUUvLmxvY2FsL2Jpbi93aW5lLW5vYnVzIiBdXTsgdGhlbgogICAgKCIkSE9NRS8ubG9jYWwvYmluL3dpbmUtbm9idXMiICIkd2luZWJpbi93aW5lIiBPcmlnaW42NC5leGUgPiAiJGxvZyIgMj4mMSAmKQplbHNlCiAgICAoIiR3aW5lYmluL3dpbmUiIE9yaWdpbjY0LmV4ZSA+ICIkbG9nIiAyPiYxICYpCmZpCgpwZWFrPTAKZm9yIGkgaW4gJChzZXEgMSAzMCk7IGRvCiAgICBwZ3JlcCAtZiAiT3JpZ2luNjRcLmV4ZSIgPi9kZXYvbnVsbCAyPiYxIHx8IGJyZWFrCiAgICBwPSQocHMgLWVvIHJzcyxjb21tIC0tbm8taGVhZGVycyAyPi9kZXYvbnVsbCB8IGF3ayAnJDIgfiAvT3JpZ2luNjQvIHtwcmludCAkMX0nIHwgc29ydCAtcm4gfCBoZWFkIC0xKQogICAgW1sgLW4gIiRwIiBdXSAmJiBbWyAiJHAiIC1ndCAiJHBlYWsiIF1dICYmIHBlYWs9JHAKICAgIHNsZWVwIDEKZG9uZQpwa2lsbCAtZiAiT3JpZ2luNjRcLmV4ZSIgMj4vZGV2L251bGwKc2xlZXAgMgoKZWNobwplY2hvICLilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAiCmVjaG8gIiDnu5PmnpwiCmVjaG8gIuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCIKb3BpZD0kKGdyZXAgLWEgLW0xICJPcmlnaW42NC5leGUiICIkbG9nIiAyPi9kZXYvbnVsbCB8IGN1dCAtZDogLWYxKQppZiBbWyAteiAiJG9waWQiIF1dOyB0aGVuCiAgICBlY2hvICIgIOKdjCBPcmlnaW42NC5leGUg5qC55pys5rKh5ZCv5YqoIgogICAgZWNobyAiICAgICDml6Xlv5flj6rmnIkgJCh3YyAtbCA8ICIkbG9nIiAyPi9kZXYvbnVsbCkg6KGMIOKAlOKAlCDnnIvnnIvmmK/kuI3mmK8gd2luZSDmnI3liqHmsqHotbfmnaUiCiAgICBlY2hvICIgICAgIOaXpeW/lzogJGxvZyIKZWxzZQogICAgZXJycz0kKGdyZXAgLWEgIl4kb3BpZDoiICIkbG9nIiB8IGdyZXAgLWEgLWMgImltcG9ydF9kbGwiIDI+L2Rldi9udWxsIHwgaGVhZCAtMSB8IHRyIC1kICdbOnNwYWNlOl0nKQogICAgW1sgLXogIiRlcnJzIiBdXSAmJiBlcnJzPTAKICAgIG1vZHM9JChncmVwIC1hICJeJG9waWQ6IiAiJGxvZyIgfCBncmVwIC1hIC1jICJMb2FkZWQgTCIgMj4vZGV2L251bGwgfCBoZWFkIC0xIHwgdHIgLWQgJ1s6c3BhY2U6XScpCiAgICBbWyAteiAiJG1vZHMiIF1dICYmIG1vZHM9MAogICAgZWNobyAiICBPcmlnaW42NC5leGUgUElEIDogJG9waWQiCiAgICBlY2hvICIgIOWKoOi9veeahOaooeWdl+aVsCAgICAgOiAkbW9kcyAgICAo5q2j5bi45bqU5Yeg55m+OyA8NTAg6K+05piO5LuN5Y2h5Zyo5L6d6LWW5Yqg6L29KSIKICAgIGVjaG8gIiAgaW1wb3J0X2RsbCDplJnor68gIDogJGVycnMiCiAgICBlY2hvICIgIOWGheWtmOWzsOWAvCAgICAgICAgIDogJCgocGVhay8xMDI0KSkgTWlCIgogICAgZWNobwogICAgZWNobyAiICDilIDilIAgVkMrKyAvIGFwaS1tcyDliqDovb3mg4XlhrUg4pSA4pSAIgogICAgZm9yIGQgaW4gbXN2Y3AxNDAuZGxsIHZjcnVudGltZTE0MC5kbGwgdWNydGJhc2UuZGxsIFwKICAgICAgICAgICAgIGFwaS1tcy13aW4tY3J0LXJ1bnRpbWUtbDEtMS0wLmRsbCBhcGktbXMtd2luLWNydC1zdGRpby1sMS0xLTAuZGxsOyBkbwogICAgICAgICMg4piFIOW/hemhu+eUqCAtaTogd2luZSDml6Xlv5forrDnmoTmmK8gV2luZG93cyDkvqfnmoTlrp7pmYXmlofku7blkI0o5aSn5YaZIE1TVkNQMTQwLmRsbCksCiAgICAgICAgIyAgIOiAjOi/memHjOeahOajgOafpeWIl+ihqOaYr+Wwj+WGmSAtPiDlpKflsI/lhpnmlY/mhJ/nmoQgZ3JlcCDkvJrmvI/mjoksIOivr+aKpeaIkCDinYzjgIIKICAgICAgICBuPSQoZ3JlcCAtYSAiXiRvcGlkOiIgIiRsb2ciIHwgZ3JlcCAtYSAtaWMgIkxvYWRlZC4qJGQiIDI+L2Rldi9udWxsIHwgaGVhZCAtMSB8IHRyIC1kICdbOnNwYWNlOl0nKQogICAgICAgIFtbIC16ICIkbiIgXV0gJiYgbj0wCiAgICAgICAgaWYgW1sgIiRuIiA9fiBeWzAtOV0rJCBdXSAmJiBbWyAiJG4iIC1ndCAwIF1dOyB0aGVuIGVjaG8gIiAgICAg4pyFICRkIjsgZWxzZSBlY2hvICIgICAgIOKdjCAkZCI7IGZpCiAgICBkb25lCiAgICBlY2hvCiAgICBpZiBbWyAiJGVycnMiIC1ndCAwIF1dOyB0aGVuCiAgICAgICAgZWNobyAiICDilIDilIAg5q6L5L2Z6ZSZ6K+vIFRvcCDilIDilIAiCiAgICAgICAgZ3JlcCAtYSAiXiRvcGlkOiIgIiRsb2ciIHwgZ3JlcCAtYSAtbyAtRSAnTGlicmFyeSBbXiBdKyBcKHdoaWNoIGlzIG5lZWRlZCBieScgXAogICAgICAgICAgICB8IHNlZCAncy9MaWJyYXJ5IC8vOyBzLyAod2hpY2ggaXMgbmVlZGVkIGJ5Ly8nIHwgc29ydCB8IHVuaXEgLWMgfCBzb3J0IC1ybiB8IGhlYWQgLTggfCBzZWQgJ3MvXi8gICAgIC8nCiAgICAgICAgZWNobwogICAgICAgIGVjaG8gIiAg4pSA4pSAIOWFtuWug+mUmeivr+agt+acrCDilIDilIAiCiAgICAgICAgZ3JlcCAtYSAiXiRvcGlkOiIgIiRsb2ciIHwgZ3JlcCAtYSAtRSAiZXJyOnxmaXhtZToiIHwgZ3JlcCAtYXYgImltcG9ydF9kbGwiIHwgaGVhZCAtNiB8IGN1dCAtYzEtMTUwIHwgc2VkICdzL14vICAgICAvJwogICAgZmkKZmkKZWNobwplY2hvICIgIOWujOaVtOaXpeW/lzogJGxvZyIK
+#!/usr/bin/env bash
+# origin-verify.sh —— 一次性验证 Origin 的 DLL 加载与内存状况
+#
+# 用法:
+#   bash ~/.local/bin/origin-verify.sh
+#
+# 跑一次, 给出结论:
+#   · Origin64.exe 是否启动
+#   · 加载了多少模块 (关键健康指标: 正常应几百个)
+#   · import_dll 错误数 + Top 错误
+#   · VC++ / api-ms-win-crt 是否加载成功
+#   · 内存峰值
+#
+# ★ 必须在真实桌面终端跑 (沙箱/PID namespace 里跑不了 wine) ★
+set -uo pipefail
+
+# 公共环境探测 (见 _neutron_env.sh)
+source "$(dirname "$(readlink -f "$0")")/_neutron_env.sh"
+prefix="$PREFIX_DIR"
+winebin="$WIN_BIN"
+lib32="$LIB32"
+exe_dir="$prefix/drive_c/Program Files/OriginLab/Origin2025b"
+work="$HOME/.local/state/neutron-origin"
+mkdir -p "$work"
+
+log="$work/verify-$(date +%H%M%S).log"
+
+echo "=== 前置检查 ==="
+echo "  prefix : $prefix"
+for f in api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-stdio-l1-1-0.dll \
+         api-ms-win-crt-heap-l1-1-0.dll api-ms-win-crt-string-l1-1-0.dll \
+         api-ms-win-crt-locale-l1-1-0.dll api-ms-win-crt-math-l1-1-0.dll \
+         api-ms-win-crt-multibyte-l1-1-0.dll api-ms-win-crt-convert-l1-1-0.dll \
+         api-ms-win-crt-time-l1-1-0.dll api-ms-win-crt-filesystem-l1-1-0.dll \
+         api-ms-win-crt-environment-l1-1-0.dll api-ms-win-crt-process-l1-1-0.dll \
+         api-ms-win-crt-utility-l1-1-0.dll api-ms-win-crt-conio-l1-1-0.dll; do
+    [[ -f "$prefix/drive_c/windows/system32/$f" ]] || echo "  ❌ 缺 $f"
+done
+echo "  转发器: $(ls "$prefix/drive_c/windows/system32" 2>/dev/null | grep -c '^api-ms-win-crt') 个 (system32)"
+echo "  日志  : $log"
+echo
+
+export WINEPREFIX="$prefix" WINEARCH=win64 WINEDEBUG="+loaddll"
+export WINESERVER="$winebin/wineserver" PATH="$winebin:$PATH"
+export LD_LIBRARY_PATH="$lib32${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree=n,mshtml=b}"
+if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+    unset DISPLAY; export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+else
+    export DISPLAY="${DISPLAY:-:0}"
+fi
+
+echo "=== 启动 Origin (最多 30 秒) ==="
+cd "$exe_dir" || exit 1
+if [[ -x "$HOME/.local/bin/wine-nobus" ]]; then
+    ("$HOME/.local/bin/wine-nobus" "$winebin/wine" Origin64.exe > "$log" 2>&1 &)
+else
+    ("$winebin/wine" Origin64.exe > "$log" 2>&1 &)
+fi
+
+peak=0
+for i in $(seq 1 30); do
+    pgrep -f "Origin64\.exe" >/dev/null 2>&1 || break
+    p=$(ps -eo rss,comm --no-headers 2>/dev/null | awk '$2 ~ /Origin64/ {print $1}' | sort -rn | head -1)
+    [[ -n "$p" ]] && [[ "$p" -gt "$peak" ]] && peak=$p
+    sleep 1
+done
+pkill -f "Origin64\.exe" 2>/dev/null
+sleep 2
+
+echo
+echo "════════════════════════════════════════════"
+echo " 结果"
+echo "════════════════════════════════════════════"
+opid=$(grep -a -m1 "Origin64.exe" "$log" 2>/dev/null | cut -d: -f1)
+if [[ -z "$opid" ]]; then
+    echo "  ❌ Origin64.exe 根本没启动"
+    echo "     日志只有 $(wc -l < "$log" 2>/dev/null) 行 —— 看看是不是 wine 服务没起来"
+    echo "     日志: $log"
+else
+    errs=$(grep -a "^$opid:" "$log" | grep -a -c "import_dll" 2>/dev/null | head -1 | tr -d '[:space:]')
+    [[ -z "$errs" ]] && errs=0
+    mods=$(grep -a "^$opid:" "$log" | grep -a -c "Loaded L" 2>/dev/null | head -1 | tr -d '[:space:]')
+    [[ -z "$mods" ]] && mods=0
+    echo "  Origin64.exe PID : $opid"
+    echo "  加载的模块数     : $mods    (正常应几百; <50 说明仍卡在依赖加载)"
+    echo "  import_dll 错误  : $errs"
+    echo "  内存峰值         : $((peak/1024)) MiB"
+    echo
+    echo "  ── VC++ / api-ms 加载情况 ──"
+    for d in msvcp140.dll vcruntime140.dll ucrtbase.dll \
+             api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-stdio-l1-1-0.dll; do
+        # ★ 必须用 -i: wine 日志记的是 Windows 侧的实际文件名(大写 MSVCP140.dll),
+        #   而这里的检查列表是小写 -> 大小写敏感的 grep 会漏掉, 误报成 ❌。
+        n=$(grep -a "^$opid:" "$log" | grep -a -ic "Loaded.*$d" 2>/dev/null | head -1 | tr -d '[:space:]')
+        [[ -z "$n" ]] && n=0
+        if [[ "$n" =~ ^[0-9]+$ ]] && [[ "$n" -gt 0 ]]; then echo "     ✅ $d"; else echo "     ❌ $d"; fi
+    done
+    echo
+    if [[ "$errs" -gt 0 ]]; then
+        echo "  ── 残余错误 Top ──"
+        grep -a "^$opid:" "$log" | grep -a -o -E 'Library [^ ]+ \(which is needed by' \
+            | sed 's/Library //; s/ (which is needed by//' | sort | uniq -c | sort -rn | head -8 | sed 's/^/     /'
+        echo
+        echo "  ── 其它错误样本 ──"
+        grep -a "^$opid:" "$log" | grep -a -E "err:|fixme:" | grep -av "import_dll" | head -6 | cut -c1-150 | sed 's/^/     /'
+    fi
+fi
+echo
+echo "  完整日志: $log"

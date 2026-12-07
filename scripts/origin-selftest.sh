@@ -1,1 +1,136 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1zZWxmdGVzdC5zaCDigJTigJQg6Ieq5Yqo6LeRIE9yaWdpbiDlip/og73oh6rmtYsKIwojIOeUqOazlToKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1zZWxmdGVzdC5zaAojCiMg5rWB56iLOgojICAgMS4g6Z2Z5oCB5a6h6K6hICjkuI3pnIDopoEgd2luZSkKIyAgIDIuIOaKiuiHqua1i+iEmuacrOWtmOaIkCAuY3BwIChPcmlnaW4g55qEIFB5dGhvbiDohJrmnKzmianlsZXlkI0pCiMgICAzLiDnlKjlrpjmlrnnmoQgUnVuT3JpZ2luRmlsZS5leGUg6Kem5Y+R5omn6KGMOgojICAgICAgICBSdW5PcmlnaW5GaWxlLmV4ZSA8ZmlsZS5jcHA+ICAtPiAgT3JpZ2luIOmHjOaJp+ihjCBlZC5vcGVuKDxmaWxlPikKIyAgICAgICjor6UgZXhlIOaYryBPcmlnaW5MYWIg5a6Y5pa5IFZCNiDlt6XlhbcsIOi1sCBPcmlnaW4uQXBwbGljYXRpb24gQ09NIOaOpeWPozsKIyAgICAgICDlroPoh6rlt7HnmoTlrZfnrKbkuLLph4zlhpnnnYA6IC5jcHAgLT4gZWQub3BlbiglQiksIC5vcGogLT4gZG9jIC1vICVCKQojICAgNC4g562J5oql5ZGK5Ye6546wLCDor7vlh7rmnaUKIwojIOKYhSBTdGFydHVwIOebruW9lemCo+adoei3r+S4jeihjDog5a6e5rWLIE9yaWdpbiDkuI3kvJroh6rliqjmiafooYwgU3RhcnR1cCDph4znmoQgLnB5Ly5vZ3MsCiMgICDmiYDku6XmlLnotbAgUnVuT3JpZ2luRmlsZS5leGUg6L+Z5p2h5a6Y5pa56YCa6YGT44CCCnNldCAtdW8gcGlwZWZhaWwKCiMg5YWs5YWx546v5aKD5o6i5rWLICjop4EgX25ldXRyb25fZW52LnNoKQpzb3VyY2UgIiQoZGlybmFtZSAiJChyZWFkbGluayAtZiAiJDAiKSIpL19uZXV0cm9uX2Vudi5zaCIKcHJlZml4PSIkUFJFRklYX0RJUiIKd2luZWJpbj0iJFdJTl9CSU4iCmxpYjMyPSIkTElCMzIiCmFwcGRpcj0iJHByZWZpeC9kcml2ZV9jL1Byb2dyYW0gRmlsZXMvT3JpZ2luTGFiL09yaWdpbjIwMjViIgpweXBrZz0iJHByZWZpeC9kcml2ZV9jL1Byb2dyYW1EYXRhL09yaWdpbkxhYi8xMDJiL1B5UGFja2FnZS9QeTMiCnNlbGZ0ZXN0PSIkSE9NRS8ubG9jYWwvYmluL29yaWdpbi1zZWxmdGVzdC5weSIKcmVwb3J0PSIkSE9NRS8ubG9jYWwvc3RhdGUvbmV1dHJvbi1vcmlnaW4vc2VsZnRlc3QtcmVwb3J0LnR4dCIKd29yaz0iJEhPTUUvLmxvY2FsL3N0YXRlL25ldXRyb24tb3JpZ2luIgpta2RpciAtcCAiJHdvcmsiCgpjbGVhbnVwKCkgeyBwa2lsbCAtZiAiT3JpZ2luNjRcLmV4ZSIgMj4vZGV2L251bGw7IH0KdHJhcCBjbGVhbnVwIEVYSVQKCmVjaG8gIuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCIKZWNobyAiIDEpIOmdmeaAgeWuoeiuoSIKZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgpiYXNoICIkSE9NRS8ubG9jYWwvYmluL29yaWdpbi1hdWRpdC5zaCIgMj4mMSB8IHRhaWwgLTI2CmVjaG8KCmVjaG8gIuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCIKZWNobyAiIDIpIOWHhuWkh+iHqua1i+iEmuacrCAoLmNwcCA9IE9yaWdpbiDnmoQgUHl0aG9uIOiEmuacrOaJqeWxleWQjSkiCmVjaG8gIuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCIKcm0gLWYgIiRyZXBvcnQiCgpjcHA9IiRhcHBkaXIvb3JpZ2luX3NlbGZ0ZXN0LmNwcCIKY3AgIiRzZWxmdGVzdCIgIiRjcHAiICYmIGVjaG8gIiDinIUgJGNwcCIKY3AgIiRzZWxmdGVzdCIgIiRweXBrZy9vcmlnaW5fc2VsZnRlc3QucHkiIDI+L2Rldi9udWxsICYmIGVjaG8gIiDinIUgJHB5cGtnL29yaWdpbl9zZWxmdGVzdC5weSIKZWNobwoKZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgplY2hvICIgMykg6YCa6L+HIE9yaWdpbiDnmoQgQ09NIOaOpeWPo+inpuWPkSAo5pyA5aSaIDE4MCDnp5IpIgplY2hvICLilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAiCgpleHBvcnQgV0lORVBSRUZJWD0iJHByZWZpeCIgV0lORUFSQ0g9d2luNjQgV0lORURFQlVHPS1hbGwKZXhwb3J0IFdJTkVTRVJWRVI9IiR3aW5lYmluL3dpbmVzZXJ2ZXIiIFBBVEg9IiR3aW5lYmluOiRQQVRIIgpleHBvcnQgTERfTElCUkFSWV9QQVRIPSIkbGliMzIke0xEX0xJQlJBUllfUEFUSDorOiRMRF9MSUJSQVJZX1BBVEh9IgpleHBvcnQgV0lORURMTE9WRVJSSURFUz0iJHtXSU5FRExMT1ZFUlJJREVTOi1tc2NvcmVlPW4sbXNodG1sPWJ9IgppZiBbWyAiJHtYREdfU0VTU0lPTl9UWVBFOi19IiA9PSAid2F5bGFuZCIgfHwgLW4gIiR7V0FZTEFORF9ESVNQTEFZOi19IiBdXTsgdGhlbgogICAgdW5zZXQgRElTUExBWTsgZXhwb3J0IFdBWUxBTkRfRElTUExBWT0iJHtXQVlMQU5EX0RJU1BMQVk6LXdheWxhbmQtMH0iCmVsc2UKICAgIGV4cG9ydCBESVNQTEFZPSIke0RJU1BMQVk6LTowfSIKZmkKCmNkICIkYXBwZGlyIiB8fCBleGl0IDEKcnVubmVyPSgiJHdpbmViaW4vd2luZSIpCltbIC14ICIkSE9NRS8ubG9jYWwvYmluL3dpbmUtbm9idXMiIF1dICYmIHJ1bm5lcj0oIiRIT01FLy5sb2NhbC9iaW4vd2luZS1ub2J1cyIgIiR3aW5lYmluL3dpbmUiKQoKIyDot6/lvoTnn63nmoQgVkJTIOaUvuWcqCBhcHBkaXIg5LiLLCDpgb/lhY3plb/ot6/lvoTkuI7ovazkuYkKY3AgIiRIT01FLy5sb2NhbC9iaW4vb3JpZ2luLXNlbGZ0ZXN0LnZicyIgIiRhcHBkaXIvb3JpZ2luX3NlbGZ0ZXN0LnZicyIKCiMg4piFIOWFiOato+W4uOWQr+WKqOS4gOS4qiBPcmlnaW4g5a6e5L6LIOKYhQojICAgT3JpZ2luLkFwcGxpY2F0aW9uU0kgPSAi6L+e5Yiw5bey5Zyo6L+Q6KGM55qE5a6e5L6LIiAoU2luZ2xlIEluc3RhbmNlKQojICAgT3JpZ2luLkFwcGxpY2F0aW9uICAgPSAi5paw6LW35LiA5LiqIGF1dG9tYXRpb24g5a6e5L6LIgojIOWQjuiAheaWsOW7uueahOWunuS+i+WPr+iDveS4jeWkhOeQhuaIkeS7rOWPkeeahCBMYWJUYWxrIOWRveS7pCDigJTigJQKIyDmiYDku6XlhYjotbfkuIDkuKrmraPluLjnmoQgR1VJIOWunuS+iywg5YaN6K6pIFZCUyDnlKggU0kg6L+e5a6D44CCCmVjaG8gIiAg5ZCv5YqoIE9yaWdpbiAo57uZIFNJIOi/nuaOpeeUqCkgLi4uIgooIiR7cnVubmVyW0BdfSIgT3JpZ2luNjQuZXhlID4gIiR3b3JrL29yaWdpbi1ndWkubG9nIiAyPiYxICYpCmZvciBpIGluICQoc2VxIDEgNDApOyBkbwogICAgcGdyZXAgLWYgIk9yaWdpbjY0XC5leGUiID4vZGV2L251bGwgMj4mMSAmJiBicmVhawogICAgc2xlZXAgMQpkb25lCnNsZWVwIDE1CmVjaG8gIiAgT3JpZ2luIFBJRDogJChwZ3JlcCAtZiAnT3JpZ2luNjRcLmV4ZScgfCBoZWFkIC0xKSIKCiMg5YaN55SoIENPTSDop6blj5EKKCIke3J1bm5lcltAXX0iIGNzY3JpcHQuZXhlICJDOlxcUHJvZ3JhbSBGaWxlc1xcT3JpZ2luTGFiXFxPcmlnaW4yMDI1Ylxcb3JpZ2luX3NlbGZ0ZXN0LnZicyIgXAogICAgPiAiJHdvcmsvc2VsZnRlc3QtdmJzLmxvZyIgMj4mMSAmKQoKbWFya2VyPSIkd29yay9zZWxmdGVzdC1tYXJrZXIudHh0Igpwcm9iZT0iJHdvcmsvY29tLXByb2JlLnR4dCIKcm0gLWYgIiRyZXBvcnQiICIkbWFya2VyIiAiJHByb2JlIgoKbGFzdF9saW5lcz0wCmZvciBpIGluICQoc2VxIDEgMTgwKTsgZG8KICAgIGlmIFtbIC1mICIkcmVwb3J0IiBdXTsgdGhlbgogICAgICAgIHNsZWVwIDEKICAgICAgICBlY2hvCiAgICAgICAgZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgogICAgICAgIGVjaG8gIiA0KSDoh6rmtYvmiqXlkYoiCiAgICAgICAgZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgogICAgICAgIGNhdCAiJHJlcG9ydCIKICAgICAgICBlY2hvCiAgICAgICAgZWNobyAi4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIgogICAgICAgIGVjaG8gIiBWQlNjcmlwdCAoQ09NIOWuouaIt+errykg55qE6L6T5Ye6OiIKICAgICAgICBlY2hvICLilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAiCiAgICAgICAgY2F0ICIkd29yay9zZWxmdGVzdC12YnMubG9nIiAyPi9kZXYvbnVsbCB8IHNlZCAncy9eLyAgIC8nCiAgICAgICAgZXhpdCAwCiAgICBmaQogICAgc2xlZXAgMQogICAgaWYgW1sgJCgoaSAlIDIwKSkgLWVxIDAgXV07IHRoZW4KICAgICAgICBlY2hvICIgIC4uLiDnrYnlvoXkuK0gKCR7aX1zKSIKICAgICAgICAjIOWPquaYvuekuuaWsOWHuueOsOeahOihjCwg5LiN6YeN5aSN5Yi35bGPCiAgICAgICAgdGFpbCAtbiArJCgobGFzdF9saW5lcyArIDEpKSAiJHdvcmsvc2VsZnRlc3QtdmJzLmxvZyIgMj4vZGV2L251bGwgfCBzZWQgJ3MvXi8gICAgIC8nCiAgICAgICAgbGFzdF9saW5lcz0kKHdjIC1sIDwgIiR3b3JrL3NlbGZ0ZXN0LXZicy5sb2ciIDI+L2Rldi9udWxsIHx8IGVjaG8gMCkKICAgICAgICBbWyAtZiAiJG1hcmtlciIgXV0gJiYgZWNobyAiICAgICDimIUg6ISa5pys5bey6KKr6LCD55SoIChtYXJrZXIg5a2Y5ZyoKSIKICAgICAgICBbWyAtZiAiJHByb2JlIiBdXSAmJiBlY2hvICIgICAgIOKYhSBDT00g5o6i6ZKI5oiQ5YqfIChPcmlnaW4g6IO95YaZ5paH5Lu2KSIKICAgIGZpCmRvbmUKCmVjaG8KZWNobyAi4pqg77iPICAxODAg56eS5YaF5rKh562J5Yiw5oql5ZGK44CC6K+K5patOiIKZWNobwpbWyAtZiAiJHByb2JlIiBdXSAmJiBlY2hvICIgICDinIUgQ09NIOaOoumSiOaIkOWKnyDigJTigJQgQ09NIOWIsOi+vuS6hiBPcmlnaW4sIOS4lCBPcmlnaW4g6IO95YaZ5paH5Lu2IiBcCiAgICAgICAgICAgICAgICAgIHx8IGVjaG8gIiAgIOKdjCBDT00g5o6i6ZKI5aSx6LSlIOKAlOKAlCBDT00g5rKh5Yiw6L6+IE9yaWdpbiwg5oiWIExhYlRhbGsg5ZG95LukL+mHjeWumuWQkeS4jeiiq+aUr+aMgSIKW1sgLWYgIiRtYXJrZXIiIF1dICYmIGVjaG8gIiAgIOKchSDohJrmnKzooqvosIPnlKjkuoYg4oCU4oCUIOivtOaYjuWRveS7pOWQjeWvuSwg5L2G6ISa5pys5YaF6YOo5pyJ6Zeu6aKYIiBcCiAgICAgICAgICAgICAgICAgICAgfHwgZWNobyAiICAg4p2MIOiEmuacrOayoeiiq+iwg+eUqCDigJTigJQgTGFiVGFsayDlkb3ku6TlkI3kuI3lr7kgKHJ1biAtcCAvIHB5dGhvbiAvIGVkLm9wZW4g6YO95LiN6K6kKSIKZWNobwplY2hvICIgICBWQlNjcmlwdCDnmoTovpPlh7o6IgpjYXQgIiR3b3JrL3NlbGZ0ZXN0LXZicy5sb2ciIDI+L2Rldi9udWxsIHwgc2VkICdzL14vICAgICAvJwplY2hvCmVjaG8gIiAgIOaJi+WKqOi3keazlSAoT3JpZ2luIOeql+WPoyDihpIg6ISa5pys56qX5Y+jIOKGkiDmlrDlu7og4oaSIOeymOi0tCDihpIg6L+Q6KGMKToiCmVjaG8gIiAgICAgZXhlYyhvcGVuKHInQzpcXFxcUHJvZ3JhbSBGaWxlc1xcXFxPcmlnaW5MYWJcXFxcT3JpZ2luMjAyNWJcXFxcb3JpZ2luX3NlbGZ0ZXN0LmNwcCcsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKSkiCmVjaG8KZWNobyAiICAg5oiWIE9yaWdpbiDlkb3ku6Tnqpflj6MgKEN0cmwrU2hpZnQrTyk6IgplY2hvICIgICAgIHB5dGhvbiBcIkM6XFxcXFByb2dyYW0gRmlsZXNcXFxcT3JpZ2luTGFiXFxcXE9yaWdpbjIwMjViXFxcXG9yaWdpbl9zZWxmdGVzdC5jcHBcIiIK
+#!/usr/bin/env bash
+# origin-selftest.sh —— 自动跑 Origin 功能自测
+#
+# 用法:
+#   bash ~/.local/bin/origin-selftest.sh
+#
+# 流程:
+#   1. 静态审计 (不需要 wine)
+#   2. 把自测脚本存成 .cpp (Origin 的 Python 脚本扩展名)
+#   3. 用官方的 RunOriginFile.exe 触发执行:
+#        RunOriginFile.exe <file.cpp>  ->  Origin 里执行 ed.open(<file>)
+#      (该 exe 是 OriginLab 官方 VB6 工具, 走 Origin.Application COM 接口;
+#       它自己的字符串里写着: .cpp -> ed.open(%B), .opj -> doc -o %B)
+#   4. 等报告出现, 读出来
+#
+# ★ Startup 目录那条路不行: 实测 Origin 不会自动执行 Startup 里的 .py/.ogs,
+#   所以改走 RunOriginFile.exe 这条官方通道。
+set -uo pipefail
+
+# 公共环境探测 (见 _neutron_env.sh)
+source "$(dirname "$(readlink -f "$0")")/_neutron_env.sh"
+prefix="$PREFIX_DIR"
+winebin="$WIN_BIN"
+lib32="$LIB32"
+appdir="$prefix/drive_c/Program Files/OriginLab/Origin2025b"
+pypkg="$prefix/drive_c/ProgramData/OriginLab/102b/PyPackage/Py3"
+selftest="$HOME/.local/bin/origin-selftest.py"
+report="$HOME/.local/state/neutron-origin/selftest-report.txt"
+work="$HOME/.local/state/neutron-origin"
+mkdir -p "$work"
+
+cleanup() { pkill -f "Origin64\.exe" 2>/dev/null; }
+trap cleanup EXIT
+
+echo "════════════════════════════════════════════════════════"
+echo " 1) 静态审计"
+echo "════════════════════════════════════════════════════════"
+bash "$HOME/.local/bin/origin-audit.sh" 2>&1 | tail -26
+echo
+
+echo "════════════════════════════════════════════════════════"
+echo " 2) 准备自测脚本 (.cpp = Origin 的 Python 脚本扩展名)"
+echo "════════════════════════════════════════════════════════"
+rm -f "$report"
+
+cpp="$appdir/origin_selftest.cpp"
+cp "$selftest" "$cpp" && echo " ✅ $cpp"
+cp "$selftest" "$pypkg/origin_selftest.py" 2>/dev/null && echo " ✅ $pypkg/origin_selftest.py"
+echo
+
+echo "════════════════════════════════════════════════════════"
+echo " 3) 通过 Origin 的 COM 接口触发 (最多 180 秒)"
+echo "════════════════════════════════════════════════════════"
+
+export WINEPREFIX="$prefix" WINEARCH=win64 WINEDEBUG=-all
+export WINESERVER="$winebin/wineserver" PATH="$winebin:$PATH"
+export LD_LIBRARY_PATH="$lib32${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree=n,mshtml=b}"
+if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+    unset DISPLAY; export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+else
+    export DISPLAY="${DISPLAY:-:0}"
+fi
+
+cd "$appdir" || exit 1
+runner=("$winebin/wine")
+[[ -x "$HOME/.local/bin/wine-nobus" ]] && runner=("$HOME/.local/bin/wine-nobus" "$winebin/wine")
+
+# 路径短的 VBS 放在 appdir 下, 避免长路径与转义
+cp "$HOME/.local/bin/origin-selftest.vbs" "$appdir/origin_selftest.vbs"
+
+# ★ 先正常启动一个 Origin 实例 ★
+#   Origin.ApplicationSI = "连到已在运行的实例" (Single Instance)
+#   Origin.Application   = "新起一个 automation 实例"
+# 后者新建的实例可能不处理我们发的 LabTalk 命令 ——
+# 所以先起一个正常的 GUI 实例, 再让 VBS 用 SI 连它。
+echo "  启动 Origin (给 SI 连接用) ..."
+("${runner[@]}" Origin64.exe > "$work/origin-gui.log" 2>&1 &)
+for i in $(seq 1 40); do
+    pgrep -f "Origin64\.exe" >/dev/null 2>&1 && break
+    sleep 1
+done
+sleep 15
+echo "  Origin PID: $(pgrep -f 'Origin64\.exe' | head -1)"
+
+# 再用 COM 触发
+("${runner[@]}" cscript.exe "C:\\Program Files\\OriginLab\\Origin2025b\\origin_selftest.vbs" \
+    > "$work/selftest-vbs.log" 2>&1 &)
+
+marker="$work/selftest-marker.txt"
+probe="$work/com-probe.txt"
+rm -f "$report" "$marker" "$probe"
+
+last_lines=0
+for i in $(seq 1 180); do
+    if [[ -f "$report" ]]; then
+        sleep 1
+        echo
+        echo "════════════════════════════════════════════════════════"
+        echo " 4) 自测报告"
+        echo "════════════════════════════════════════════════════════"
+        cat "$report"
+        echo
+        echo "────────────────────────────────────────────────────────"
+        echo " VBScript (COM 客户端) 的输出:"
+        echo "────────────────────────────────────────────────────────"
+        cat "$work/selftest-vbs.log" 2>/dev/null | sed 's/^/   /'
+        exit 0
+    fi
+    sleep 1
+    if [[ $((i % 20)) -eq 0 ]]; then
+        echo "  ... 等待中 (${i}s)"
+        # 只显示新出现的行, 不重复刷屏
+        tail -n +$((last_lines + 1)) "$work/selftest-vbs.log" 2>/dev/null | sed 's/^/     /'
+        last_lines=$(wc -l < "$work/selftest-vbs.log" 2>/dev/null || echo 0)
+        [[ -f "$marker" ]] && echo "     ★ 脚本已被调用 (marker 存在)"
+        [[ -f "$probe" ]] && echo "     ★ COM 探针成功 (Origin 能写文件)"
+    fi
+done
+
+echo
+echo "⚠️  180 秒内没等到报告。诊断:"
+echo
+[[ -f "$probe" ]] && echo "   ✅ COM 探针成功 —— COM 到达了 Origin, 且 Origin 能写文件" \
+                  || echo "   ❌ COM 探针失败 —— COM 没到达 Origin, 或 LabTalk 命令/重定向不被支持"
+[[ -f "$marker" ]] && echo "   ✅ 脚本被调用了 —— 说明命令名对, 但脚本内部有问题" \
+                    || echo "   ❌ 脚本没被调用 —— LabTalk 命令名不对 (run -p / python / ed.open 都不认)"
+echo
+echo "   VBScript 的输出:"
+cat "$work/selftest-vbs.log" 2>/dev/null | sed 's/^/     /'
+echo
+echo "   手动跑法 (Origin 窗口 → 脚本窗口 → 新建 → 粘贴 → 运行):"
+echo "     exec(open(r'C:\\\\Program Files\\\\OriginLab\\\\Origin2025b\\\\origin_selftest.cpp', encoding='utf-8').read())"
+echo
+echo "   或 Origin 命令窗口 (Ctrl+Shift+O):"
+echo "     python \"C:\\\\Program Files\\\\OriginLab\\\\Origin2025b\\\\origin_selftest.cpp\""

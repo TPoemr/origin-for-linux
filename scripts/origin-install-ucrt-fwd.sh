@@ -1,1 +1,222 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1pbnN0YWxsLXVjcnQtZndkLnNoIOKAlOKAlCDnu5kgT3JpZ2luIOeahCBwcmVmaXgg6KGl5LiKIFVDUlQg55qEIEFQSSBzZXQg6L2s5Y+R5ZmoCiMKIyDnlKjms5U6CiMgICBiYXNoIH4vLmxvY2FsL2Jpbi9vcmlnaW4taW5zdGFsbC11Y3J0LWZ3ZC5zaCAgICAgICAgICAgICMg5a6J6KOFCiMgICBiYXNoIH4vLmxvY2FsL2Jpbi9vcmlnaW4taW5zdGFsbC11Y3J0LWZ3ZC5zaCAtLWRyeS1ydW4gICMg5Y+q5oql5ZGKCiMKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyDkuLrku4DkuYjpnIDopoEgKDIwMjYtMTItMDcg5a6e5rWL5b6X5Ye655qE5qC55ZugKQojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIHdpbmUg55qEIG50ZGxsICoq5LiN5ZCrKiogYXBpLW1zLXdpbi1jcnQtKiAvIGFwaS1tcy13aW4tY29yZS0qIOeahCBBUEkgc2V0IOaYoOWwhAojIChzdHJpbmdzIG50ZGxsLmRsbCB8IGdyZXAgYXBpLW1zLXdpbi1jcnQgLT4gMCDmrKE7IOi/kOihjOaXtuWFqOebmOaQnOS5n+aYryAwIOS4quaWh+S7tinjgIIKIyDov5nmraPmmK8gTmV1dHJvbiDopoHmioogdWNydGJhc2Ug5o2i5oiQ57K+566A54mI55qE5Y6f5ZugOgojICAgICBzeXN0ZW0zMi91Y3J0YmFzZS5kbGwgICAgICAgMTIyIEtCICAtPiDlj6rpnIDopoEgS0VSTkVMMzIuZGxsICAgICAgICAoTmV1dHJvbiDmjaLnmoQpCiMgICAgIHN5c3RlbTMyL3VjcnRiYXNlX29yaWcuZGxsICA5ODYgS0IgIC0+IOmcgOimgSAyNSDkuKogYXBpLW1zLXdpbi1jb3JlLSogKOW+rui9r+WOn+eJiCkKIwojIOiAjOW+rui9r+ecn+WTgeeahCBWQysrIOi/kOihjOW6k+imgei/meS6m+i9rOWPkeWZqDoKIyAgICAgJCBvYmpkdW1wIC1wIHN5c3RlbTMyL21zdmNwMTQwLmRsbCB8IGdyZXAgIkRMTCBOYW1lIgojICAgICAgICAgRExMIE5hbWU6IFZDUlVOVElNRTE0MC5kbGwKIyAgICAgICAgIERMTCBOYW1lOiBhcGktbXMtd2luLWNydC1zdHJpbmctbDEtMS0wLmRsbAojICAgICAgICAgRExMIE5hbWU6IGFwaS1tcy13aW4tY3J0LWhlYXAtbDEtMS0wLmRsbAojICAgICAgICAgLi4uICjlhbEgMTIg5LiqIGFwaS1tcy13aW4tY3J0LSopIC4uLgojICAgICAgICAgRExMIE5hbWU6IEtFUk5FTDMyLmRsbAojICAgICAkIG9iamR1bXAgLXAgc3lzdGVtMzIvdmNydW50aW1lMTQwLmRsbCB8IGdyZXAgIkRMTCBOYW1lIgojICAgICAgICAgRExMIE5hbWU6IGFwaS1tcy13aW4tY3J0LXJ1bnRpbWUtbDEtMS0wLmRsbAojICAgICAgICAgLi4uICjlhbEgNSDkuKopIC4uLgojCiMgPT4g6L2s5Y+R5Zmo57y65aSxIC0+IHZjcnVudGltZTE0MC5kbGwg5Yqg6L295aSx6LSlIC0+IE1TVkNQMTQwLmRsbCDliqDovb3lpLHotKUKIyAgICAtPiBPU3RyaW5ncy5kbGwgLyBvY1V0aWxzLmRsbCAvIE91dGwuZGxsIC8gb3BlbmN2XyouZGxsIC8gbWZjMTQwdS5kbGwg5YWo57qn6IGU5aSx6LSlCiMgICAgLT4gT3JpZ2luIOWPjeWkjemHjeivleWKoOi9vSAtPiDloIbku6XnuqYgODUwIE1pQi/np5Ig57q/5oCn5aKe6ZW/IC0+IOiiqyBPT00g5p2A5o6JCiMKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyDkvp3mja46IFdpbmUg5a6Y5pa5IGJ1ZyB0cmFja2VyIOeahOW3suefpeaWueahiAojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojICAgQnVnIDM5NDM3ICh3aW5laHEpOiDop6PljovliLAgJFdJTkVQUkVGSVgvZHJpdmVfYy93aW5kb3dzL3N5c3RlbTMyLyAo5by65Yi26KaG55uWKQojICAgICAgICAgICAgICAgICAgICAgICDlubbmioogbXN2Y3AxNDAvdmNydW50aW1lMTQwL3VjcnRiYXNlICsgYXBpLW1zLXdpbi1jcnQtKiDlhajorr7kuLogbmF0aXZlCiMgICBCdWcgNDA5MDUgKHdpbmVocSk6IOacieaViOeahCBvdmVycmlkZSDnu4TlkIjmmK8KIyAgICAgICAgICAgICAgICAgICAgICAgYXBpLW1zLXdpbi1jcnQtcnVudGltZS1sMS0xLTAuZGxsLCBhcGktbXMtd2luLWNydC1zdGRpby1sMS0xLTAuZGxsLAojICAgICAgICAgICAgICAgICAgICAgICB1Y3J0YmFzZSwgdmNydW50aW1lMTQwICAg5YWo6YOoIFtuYXRpdmUsIGJ1aWx0aW5dCiMgICB3aW5ldHJpY2tzIOeahCB2Y3J1bjIwMTUgdmVyYjog5LuOIHZjX3JlZGlzdCDnmoQgY2FiIOmHjCBjYWJleHRyYWN0IOWHuiBtc3ZjcDE0MC5kbGwvdWNydGJhc2UuZGxsLAojICAgICAgICAgICAgICAgICAgICAgICDlubbnlKggd19vdmVycmlkZV9kbGxzIOiuvumCo+S4gOmVv+S4siBvdmVycmlkZQojCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg5pys6ISa5pys5YGa5LuA5LmICiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgICAxLiDkuIvovb3lvq7ova/lrpjmlrkgdmNfcmVkaXN0Lng4Ni5leGUgLyB4NjQuZXhlICgyMDE1IOeJiCwgd2luZXRyaWNrcyDnlKjnmoTlkIzkuIDku70sCiMgICAgICBzaGEyNTYg5bey5qCh6aqMKSDigJTigJQg5a6D55qEIGExMCBjYWIg6YeM5q2j5aW95pivIDQ3IOS4qiBETEw6CiMgICAgICAxNSDkuKogYXBpLW1zLXdpbi1jcnQtKiArIDI1IOS4qiBhcGktbXMtd2luLWNvcmUtKiArIDcg5LiqIFZDKysgRExMCiMgICAyLiDoo4Xov5sgc3lzdGVtMzIoNjTkvY0pIC8gc3lzd293NjQoMzLkvY0pLCDlubbmioogY2FiIOmHjOeahOS4i+WIkue6v+aWh+S7tuWQjQojICAgICAgYXBpX21zX3dpbl9jcnRfWF9sMV8xXzAuZGxsIOi/mOWOn+aIkCBXaW5kb3dzIOmjjuagvOeahCBhcGktbXMtd2luLWNydC1YLWwxLTEtMC5kbGwKIyAgIDMuIOiuvue9riB3aW5ldHJpY2tzIOWumOaWuemCo+S4siBvdmVycmlkZSAobmF0aXZlLGJ1aWx0aW4pCiMgICA0LiAqKuS4jeWKqCoqIHVjcnRiYXNlLmRsbCAo5L+d55WZIE5ldXRyb24g55qE57K+566A54mIKSDkuI4gbWZjMTQwdS5kbGwKIyAgIDUuICoq5LiN6LeRIHdpbmVib290IC11Kiog4oCU4oCUIOmCo+S8miByZXZlcnQgTmV1dHJvbiDnmoQgcGF0Y2hlZCBuYXRpdmVzIChkd3JpdGUvZGNvbXAvZHhjb3JlKQpzZXQgLXVvIHBpcGVmYWlsCgpwcmVmaXg9IiR7T1JJR0lOX1BSRUZJWDotJEhPTUUvLmxvY2FsL3NoYXJlL25ldXRyb24vcHJlZml4ZXMvb3JpZ2luMjAyNWJ9Igpkcnk9MApbWyAiJHsxOi19IiA9PSAiLS1kcnktcnVuIiBdXSAmJiBkcnk9MQoKY2FjaGU9IiRIT01FLy5jYWNoZS9vcmlnaW4tdWNydCIKbWtkaXIgLXAgIiRjYWNoZSIKCiMg5b6u6L2v5a6Y5pa5IHZjX3JlZGlzdCAyMDE1IOeJiCAod2luZXRyaWNrcyB2Y3J1bjIwMTUgdmVyYiDnlKjnmoTlkIzkuIDku70pClg4Nl9VUkw9Imh0dHBzOi8vZG93bmxvYWQubWljcm9zb2Z0LmNvbS9kb3dubG9hZC82L0QvRi82REYzRkY5NC1GN0Y5LTRGMEItODM4Qy1BMzI4RDFBN0QwRUUvdmNfcmVkaXN0Lng4Ni5leGUiClg4Nl9TSEE9ImRhZmI4YjVmNGI0NmJmYWY3ZmFhMWQwYWQwNTIxMWY1Yzk4NTVmMDAwNWNkNjAzZjhiNTAzN2I2YTcwOGQ2YjYiClg2NF9VUkw9Imh0dHBzOi8vZG93bmxvYWQubWljcm9zb2Z0LmNvbS9kb3dubG9hZC82L0QvRi82REYzRkY5NC1GN0Y5LTRGMEItODM4Qy1BMzI4RDFBN0QwRUUvdmNfcmVkaXN0Lng2NC5leGUiClg2NF9TSEE9ImQ3MjU3MjY1ZGJjMDYzNWM5NmRkNjdkZGY5MzhhMDlhYmUwODY2Y2IyZDRmYTA1ZjhiNzU4Yzg2NDRlNzI0ZTQiCgplY2hvICLilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAiCmVjaG8gIiDnu5kgT3JpZ2luIHByZWZpeCDlronoo4UgVUNSVCBBUEkgc2V0IOi9rOWPkeWZqCIKZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgplY2hvICIgIHByZWZpeDogJHByZWZpeCIKZWNobwoKIyAtLS0tLS0tLS0tIDEuIOS4i+i9vSArIOagoemqjCAtLS0tLS0tLS0tCmZldGNoKCkgewogICAgbG9jYWwgdXJsPSIkMSIgc2hhPSIkMiIgb3V0PSIkMyIKICAgIGlmIFtbIC1mICIkb3V0IiBdXSAmJiBbWyAiJChzaGEyNTZzdW0gIiRvdXQiIHwgY3V0IC1kJyAnIC1mMSkiID09ICIkc2hhIiBdXTsgdGhlbgogICAgICAgIGVjaG8gIiAg4pyFICQoYmFzZW5hbWUgIiRvdXQiKSDlt7LnvJPlrZjkuJTmoKHpqozpgJrov4ciCiAgICAgICAgcmV0dXJuIDAKICAgIGZpCiAgICBlY2hvICIgIOKGkyDkuIvovb0gJChiYXNlbmFtZSAiJG91dCIpIC4uLiIKICAgIGlmICEgY3VybCAtZnNTTCAtbyAiJG91dCIgIiR1cmwiOyB0aGVuCiAgICAgICAgZWNobyAiICDinYwg5LiL6L295aSx6LSlOiAkdXJsIjsgcmV0dXJuIDEKICAgIGZpCiAgICBsb2NhbCBnb3QKICAgIGdvdD0kKHNoYTI1NnN1bSAiJG91dCIgfCBjdXQgLWQnICcgLWYxKQogICAgaWYgW1sgIiRnb3QiICE9ICIkc2hhIiBdXTsgdGhlbgogICAgICAgIGVjaG8gIiAg4p2MIHNoYTI1NiDkuI3ljLnphY0gKOacn+acmyAkc2hhLCDlrp7lvpcgJGdvdCkiOyByZXR1cm4gMQogICAgZmkKICAgIGVjaG8gIiAg4pyFICQoYmFzZW5hbWUgIiRvdXQiKSDkuIvovb3lrozmiJDkuJQgc2hhMjU2IOWMuemFjSIKICAgIHJldHVybiAwCn0KCmZldGNoICIkWDg2X1VSTCIgIiRYODZfU0hBIiAiJGNhY2hlL3ZjX3JlZGlzdC54ODYuZXhlIiB8fCBleGl0IDEKZmV0Y2ggIiRYNjRfVVJMIiAiJFg2NF9TSEEiICIkY2FjaGUvdmNfcmVkaXN0Lng2NC5leGUiIHx8IGV4aXQgMQoKIyAtLS0tLS0tLS0tIDIuIOaPkOWPluWGheWxgiBjYWIgKGExMCkgLS0tLS0tLS0tLQpleHRyYWN0X2ExMCgpIHsKICAgIGxvY2FsIGV4ZT0iJDEiIG91dD0iJDIiCiAgICBybSAtcmYgIiRvdXQiOyBta2RpciAtcCAiJG91dCIKICAgIGNhYmV4dHJhY3QgLUYgJ2ExMCcgLWQgIiRvdXQiICIkZXhlIiA+L2Rldi9udWxsIDI+JjEKICAgIFtbIC1mICIkb3V0L2ExMCIgXV0gfHwgeyBlY2hvICIgIOKdjCAkZXhlIOmHjOaJvuS4jeWIsCBhMTAgY2FiIjsgcmV0dXJuIDE7IH0KICAgIHJtIC1yZiAiJG91dC9maWxlcyI7IG1rZGlyIC1wICIkb3V0L2ZpbGVzIgogICAgY2FiZXh0cmFjdCAtZCAiJG91dC9maWxlcyIgIiRvdXQvYTEwIiA+L2Rldi9udWxsIDI+JjEKICAgIGVjaG8gIiAg4pyFICQoYmFzZW5hbWUgIiRleGUiKSAtPiBhMTAgLT4gJChscyAiJG91dC9maWxlcyIgfCB3YyAtbCkg5Liq5paH5Lu2IgogICAgcmV0dXJuIDAKfQoKZWNobwplY2hvICI9PT0g5o+Q5Y+WIERMTCA9PT0iCmV4dHJhY3RfYTEwICIkY2FjaGUvdmNfcmVkaXN0Lng4Ni5leGUiICIkY2FjaGUveDg2IiB8fCBleGl0IDEKZXh0cmFjdF9hMTAgIiRjYWNoZS92Y19yZWRpc3QueDY0LmV4ZSIgIiRjYWNoZS94NjQiIHx8IGV4aXQgMQoKIyAtLS0tLS0tLS0tIDMuIOWuieijhSAtLS0tLS0tLS0tCiMgY2FiIOmHjOeahOWQjeWtlzogYXBpX21zX3dpbl9jcnRfcnVudGltZV9sMV8xXzAuZGxsCiMgV2luZG93cyDph4znmoTlkI3lrZc6IGFwaS1tcy13aW4tY3J0LXJ1bnRpbWUtbDEtMS0wLmRsbAojIOinhOWImTogYXBpX21zX3dpbl8oY3J0fGNvcmUpX1ggIC0+ICBhcGktbXMtd2luLShjcnR8Y29yZSktWCAgIChYIOmHjOeahCBfIOaNouaIkCAtKQppbnN0YWxsX2RsbHMoKSB7CiAgICBsb2NhbCBzcmM9IiQxIiBkc3Q9IiQyIiBsYWJlbD0iJDMiCiAgICBsb2NhbCBuPTAKICAgIGZvciBmIGluICIkc3JjIi8qOyBkbwogICAgICAgIFtbIC1mICIkZiIgXV0gfHwgY29udGludWUKICAgICAgICBsb2NhbCBibiBuZXcKICAgICAgICBibj0kKGJhc2VuYW1lICIkZiIpCiAgICAgICAgaWYgW1sgIiRibiIgPT0gYXBpX21zX3dpbl9jcnRfKiB8fCAiJGJuIiA9PSBhcGlfbXNfd2luX2NvcmVfKiBdXTsgdGhlbgogICAgICAgICAgICBuZXc9JChlY2hvICIkYm4iIHwgc2VkIC1FICdzL15hcGlfbXNfd2luXyhjcnR8Y29yZSlfKC4qKSQvYXBpLW1zLXdpbi1cMS1cMi8nIHwgdHIgJ18nICctJykKICAgICAgICBlbHNlCiAgICAgICAgICAgIG5ldz0iJGJuIgogICAgICAgIGZpCiAgICAgICAgIyBtZmMxNDAqLmRsbCDmmK8gTUZDIOW6kywgT3JpZ2luIOeUqOeahOaYryBwcmVmaXgg6YeM5bey5pyJ55qE6YKj5Lu9KDE3OjA0IHZjcmVkaXN0IOijheeahCksCiAgICAgICAgIyDkuI3nlKggMjAxNSDniYjnmoTmm7/mjaIg4oCU4oCUIE1GQyDniYjmnKzkuI4gT3JpZ2luIDIwMjViIOe8luivkeaXtueUqOeahOS4jeS4gOiHtOWPjeiAjOWPr+iDveWHuumXrumimOOAggogICAgICAgIGNhc2UgIiRuZXciIGluCiAgICAgICAgICAgIG1mYzE0MCp8bWZjbTE0MCopIGNvbnRpbnVlIDs7CiAgICAgICAgZXNhYwogICAgICAgIGlmIFtbICRkcnkgLWVxIDEgXV07IHRoZW4KICAgICAgICAgICAgZWNobyAiICAgIChkcnkpICRsYWJlbC8kbmV3IgogICAgICAgIGVsc2UKICAgICAgICAgICAgY3AgLWYgIiRmIiAiJGRzdC8kbmV3IiAmJiBuPSQoKG4rMSkpCiAgICAgICAgZmkKICAgIGRvbmUKICAgIFtbICRkcnkgLWVxIDAgXV0gJiYgZWNobyAiICDinIUgJGxhYmVsOiDlronoo4UgJG4g5LiqIERMTCIKICAgIHJldHVybiAwCn0KCmVjaG8KZWNobyAiPT09IOWuieijhSA9PT0iCmlmIFtbICRkcnkgLWVxIDEgXV07IHRoZW4KICAgIGVjaG8gIiAgW2RyeS1ydW5dIOS4jeWunumZheWGmeWFpSIKZWxzZQogICAgIyDlpIfku73lsIbooqvopobnm5bnmoTlkIzlkI3mlofku7YKICAgIGJhaz0iJEhPTUUvLmxvY2FsL3N0YXRlL25ldXRyb24tb3JpZ2luL3VjcnQtZndkLWJhY2t1cC0kKGRhdGUgKyVtJWQtJUglTSVTKSIKICAgIG1rZGlyIC1wICIkYmFrIgogICAgZm9yIHNjb3BlIGluIHN5c3RlbTMyIHN5c3dvdzY0OyBkbwogICAgICAgIGQ9IiRwcmVmaXgvZHJpdmVfYy93aW5kb3dzLyRzY29wZSIKICAgICAgICBbWyAtZCAiJGQiIF1dIHx8IGNvbnRpbnVlCiAgICAgICAgZm9yIGYgaW4gIiRkIi8qLmRsbDsgZG8KICAgICAgICAgICAgYm49JChiYXNlbmFtZSAiJGYiKQogICAgICAgICAgICBbWyAiJGJuIiA9PSBhcGktbXMtd2luLWNydC0qIHx8ICIkYm4iID09IGFwaS1tcy13aW4tY29yZS0qIF1dICYmIGNwICIkZiIgIiRiYWsvJHNjb3BlLSRibiIKICAgICAgICBkb25lCiAgICBkb25lCiAgICBlY2hvICIgIOW3suWkh+S7veeOsOaciei9rOWPkeWZqOWIsCAkYmFrIgpmaQoKaW5zdGFsbF9kbGxzICIkY2FjaGUveDY0L2ZpbGVzIiAiJHByZWZpeC9kcml2ZV9jL3dpbmRvd3Mvc3lzdGVtMzIiICJzeXN0ZW0zMig2NOS9jSkiCmluc3RhbGxfZGxscyAiJGNhY2hlL3g4Ni9maWxlcyIgIiRwcmVmaXgvZHJpdmVfYy93aW5kb3dzL3N5c3dvdzY0IiAic3lzd293NjQoMzLkvY0pIgoKIyAtLS0tLS0tLS0tIDQuIOiuvue9riBvdmVycmlkZSAtLS0tLS0tLS0tCiMgd2luZXRyaWNrcyB2Y3J1bjIwMTUgdmVyYiDnmoTlrpjmlrnnu4TlkIggKyB2Y3J1bjIwMjIg6KGl5YWF55qEIF8xL18yL2F0b21pY193YWl0L2NvZGVjdnQKT1ZFUlJJREVTPSJhcGktbXMtd2luLWNydC1wcml2YXRlLWwxLTEtMCBhcGktbXMtd2luLWNydC1jb25pby1sMS0xLTAgYXBpLW1zLXdpbi1jcnQtY29udmVydC1sMS0xLTAgYXBpLW1zLXdpbi1jcnQtZW52aXJvbm1lbnQtbDEtMS0wIGFwaS1tcy13aW4tY3J0LWZpbGVzeXN0ZW0tbDEtMS0wIGFwaS1tcy13aW4tY3J0LWhlYXAtbDEtMS0wIGFwaS1tcy13aW4tY3J0LWxvY2FsZS1sMS0xLTAgYXBpLW1zLXdpbi1jcnQtbWF0aC1sMS0xLTAgYXBpLW1zLXdpbi1jcnQtbXVsdGlieXRlLWwxLTEtMCBhcGktbXMtd2luLWNydC1wcm9jZXNzLWwxLTEtMCBhcGktbXMtd2luLWNydC1ydW50aW1lLWwxLTEtMCBhcGktbXMtd2luLWNydC1zdGRpby1sMS0xLTAgYXBpLW1zLXdpbi1jcnQtc3RyaW5nLWwxLTEtMCBhcGktbXMtd2luLWNydC11dGlsaXR5LWwxLTEtMCBhcGktbXMtd2luLWNydC10aW1lLWwxLTEtMCBhdGwxNDAgY29uY3J0MTQwIG1zdmNwMTQwIG1zdmNwMTQwXzEgbXN2Y3AxNDBfMiBtc3ZjcDE0MF9hdG9taWNfd2FpdCBtc3ZjcDE0MF9jb2RlY3Z0X2lkcyB1Y3J0YmFzZSB2Y2FtcDE0MCB2Y29tcDE0MCB2Y2NvcmxpYjE0MCB2Y3J1bnRpbWUxNDAgdmNydW50aW1lMTQwXzEiCgplY2hvCmVjaG8gIj09PSDorr7nva4gRExMIG92ZXJyaWRlIChuYXRpdmUsYnVpbHRpbikgPT09IgppZiBbWyAkZHJ5IC1lcSAxIF1dOyB0aGVuCiAgICBlY2hvICIgIFtkcnktcnVuXSDlsIblhpnlhaUgdXNlci5yZWcg55qEIERsbE92ZXJyaWRlcyIKZWxzZQogICAgcHl0aG9uMyAtICIkcHJlZml4L3VzZXIucmVnIiAiJE9WRVJSSURFUyIgPDwnUFlFT0YnCmltcG9ydCByZSwgc3lzCnAsIG92ID0gc3lzLmFyZ3ZbMV0sIHN5cy5hcmd2WzJdCnQgPSBvcGVuKHAsIGVuY29kaW5nPSd1dGYtOCcsIGVycm9ycz0ncmVwbGFjZScpLnJlYWQoKQpuYW1lcyA9IG92LnNwbGl0KCkKIyDliKDmjonmiYDmnIkgKiDliY3nvIDmnaHnm64o5a6D5Lus5Yy56YWN5LiN5Yiw5Lu75L2VIERMTCwg5Y+q5Lya6K+v5a+8KSwg5o2i5oiQ5pi+5byP55qECnQgPSByZS5zdWIociciXCpbQS1aYS16MC05X10rIj0iW14iXSoiXG4nLCAnJywgdCkKIyDimIUg56m65YC85p2h55uuKCJ4eHgiPSIiKeWcqCB3aW5lIOmHjOetieS6jiLnp7vpmaTor6Ugb3ZlcnJpZGUiIC0+IOi1sOm7mOiupChidWlsdGluIOS8mOWFiCnjgIIKIyAgIHZjcnVudGltZTE0MCDnmoTnqbrlgLzmnaHnm67mmK8gTmV1dHJvbiDoh6rluKbnmoQsIOS9humCo+adoemTvuaYr+aWreeahDoKIyAgICAgICB2Y3J1bnRpbWUxNDBfMSAobmF0aXZlLGJ1aWx0aW4pIC0+IHZjcnVudGltZTE0MCAo56m65YC8IC0+IGJ1aWx0aW4pCiMgICAgICAgLT4gbmV1dHJvbiDlrprliLYgd2luZSDnmoQgYnVpbHRpbiBWQysrIOWKoOi9vemTvuS4jeaIkOeriyAtPiDmlbTmnaHpk77lpLHotKUKIyAgIOaUueaIkCBuYXRpdmUsYnVpbHRpbiDorqkgd2luZSDljrsgcHJlZml4IOaJvuW+rui9r+ecn+WTgSjkvp3otZYgYXBpLW1zLXdpbi1jcnQtKiwg5bey6KOFKeOAggpmb3IgbmFtZSBpbiBuYW1lczoKICAgIHQgPSB0LnJlcGxhY2UoJyIlcyI9IiInICUgbmFtZSwgJyIlcyI9Im5hdGl2ZSxidWlsdGluIicgJSBuYW1lKQpleHRyYSA9ICJcbiIuam9pbignIiVzIj0ibmF0aXZlLGJ1aWx0aW4iJyAlIG4gZm9yIG4gaW4gbmFtZXMpCm0gPSByZS5zZWFyY2gocidcW1NvZnR3YXJlXFxcXFdpbmVcXFxcRGxsT3ZlcnJpZGVzXF0nLCB0KQppZiBtOgogICAgaSA9IHQuaW5kZXgoJyInLCBtLmVuZCgpKQogICAgdCA9IHRbOmldICsgZXh0cmEgKyAiXG4iICsgdFtpOl0KZWxzZToKICAgIHQgKz0gJ1xuW1NvZnR3YXJlXFxcXFdpbmVcXFxcRGxsT3ZlcnJpZGVzXVxuJyArIGV4dHJhICsgJ1xuJwpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04JywgZXJyb3JzPSdyZXBsYWNlJykud3JpdGUodCkKcHJpbnQoIiAg4pyFIOW3suWGmeWFpSAlZCDmnaHmmL7lvI8gb3ZlcnJpZGUsIOW5tuaKiuepuuWAvOadoeebruaUueaIkCBuYXRpdmUsYnVpbHRpbiIgJSBsZW4obmFtZXMpKQpQWUVPRgpmaQoKZWNobwplY2hvICI9PT0g5qCh6aqMID09PSIKaWYgW1sgJGRyeSAtZXEgMCBdXTsgdGhlbgogICAgczMyPSIkcHJlZml4L2RyaXZlX2Mvd2luZG93cy9zeXN0ZW0zMiIKICAgIHMzMmM9JChscyAiJHMzMiIgMj4vZGV2L251bGwgfCBncmVwIC1jICJeYXBpLW1zLXdpbi1jcnQtIikKICAgIHMzMms9JChscyAiJHMzMiIgMj4vZGV2L251bGwgfCBncmVwIC1jICJeYXBpLW1zLXdpbi1jb3JlLSIpCiAgICBzdzY0PSIkcHJlZml4L2RyaXZlX2Mvd2luZG93cy9zeXN3b3c2NCIKICAgIHN3Yz0kKGxzICIkc3c2NCIgMj4vZGV2L251bGwgfCBncmVwIC1jICJeYXBpLW1zLXdpbi1jcnQtIikKICAgIGVjaG8gIiAgc3lzdGVtMzIgIDogYXBpLW1zLXdpbi1jcnQgJHMzMmMg5LiqLCBhcGktbXMtd2luLWNvcmUgJHMzMmsg5LiqIgogICAgZWNobyAiICBzeXN3b3c2NCAgOiBhcGktbXMtd2luLWNydCAkc3djIOS4qiIKICAgIGVjaG8KICAgIGVjaG8gIj09PSDlkK/liqjpqozor4EgPT09IgogICAgZWNobyAiICB+Ly5sb2NhbC9iaW4vb3JpZ2luMjAyNWIiCiAgICBlY2hvCiAgICBlY2hvICIgIOKYhSDlkK/liqjlmajnmoQgV0lORURMTE9WRVJSSURFUyDlv4XpobvlkIzmraXmlLnmiJAgKOingeS4iyksIOWQpuWImSBlbnYg6YeM55qEIgogICAgZWNobyAiICAgIG5hdGl2ZSBvdmVycmlkZSDkvJrnm5bmjonms6jlhozooajph4zliJrorr7nmoQgbmF0aXZlLGJ1aWx0aW46IgogICAgZWNobyAiICAgIFdJTkVETExPVkVSUklERVM9XCJtc2NvcmVlPW4sbXNodG1sPWIsJE9WRVJSSURFU1wiIgplbHNlCiAgICBlY2hvICIgIFtkcnktcnVuXSDmnKrlgZrku7vkvZXkv67mlLkiCmZpCg==
+#!/usr/bin/env bash
+# origin-install-ucrt-fwd.sh —— 给 Origin 的 prefix 补上 UCRT 的 API set 转发器
+#
+# 用法:
+#   bash ~/.local/bin/origin-install-ucrt-fwd.sh            # 安装
+#   bash ~/.local/bin/origin-install-ucrt-fwd.sh --dry-run  # 只报告
+#
+# ------------------------------------------------------------------
+# 为什么需要 (2026-12-07 实测得出的根因)
+# ------------------------------------------------------------------
+# wine 的 ntdll **不含** api-ms-win-crt-* / api-ms-win-core-* 的 API set 映射
+# (strings ntdll.dll | grep api-ms-win-crt -> 0 次; 运行时全盘搜也是 0 个文件)。
+# 这正是 Neutron 要把 ucrtbase 换成精简版的原因:
+#     system32/ucrtbase.dll       122 KB  -> 只需要 KERNEL32.dll        (Neutron 换的)
+#     system32/ucrtbase_orig.dll  986 KB  -> 需要 25 个 api-ms-win-core-* (微软原版)
+#
+# 而微软真品的 VC++ 运行库要这些转发器:
+#     $ objdump -p system32/msvcp140.dll | grep "DLL Name"
+#         DLL Name: VCRUNTIME140.dll
+#         DLL Name: api-ms-win-crt-string-l1-1-0.dll
+#         DLL Name: api-ms-win-crt-heap-l1-1-0.dll
+#         ... (共 12 个 api-ms-win-crt-*) ...
+#         DLL Name: KERNEL32.dll
+#     $ objdump -p system32/vcruntime140.dll | grep "DLL Name"
+#         DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+#         ... (共 5 个) ...
+#
+# => 转发器缺失 -> vcruntime140.dll 加载失败 -> MSVCP140.dll 加载失败
+#    -> OStrings.dll / ocUtils.dll / Outl.dll / opencv_*.dll / mfc140u.dll 全级联失败
+#    -> Origin 反复重试加载 -> 堆以约 850 MiB/秒 线性增长 -> 被 OOM 杀掉
+#
+# ------------------------------------------------------------------
+# 依据: Wine 官方 bug tracker 的已知方案
+# ------------------------------------------------------------------
+#   Bug 39437 (winehq): 解压到 $WINEPREFIX/drive_c/windows/system32/ (强制覆盖)
+#                       并把 msvcp140/vcruntime140/ucrtbase + api-ms-win-crt-* 全设为 native
+#   Bug 40905 (winehq): 有效的 override 组合是
+#                       api-ms-win-crt-runtime-l1-1-0.dll, api-ms-win-crt-stdio-l1-1-0.dll,
+#                       ucrtbase, vcruntime140   全部 [native, builtin]
+#   winetricks 的 vcrun2015 verb: 从 vc_redist 的 cab 里 cabextract 出 msvcp140.dll/ucrtbase.dll,
+#                       并用 w_override_dlls 设那一长串 override
+#
+# ------------------------------------------------------------------
+# 本脚本做什么
+# ------------------------------------------------------------------
+#   1. 下载微软官方 vc_redist.x86.exe / x64.exe (2015 版, winetricks 用的同一份,
+#      sha256 已校验) —— 它的 a10 cab 里正好是 47 个 DLL:
+#      15 个 api-ms-win-crt-* + 25 个 api-ms-win-core-* + 7 个 VC++ DLL
+#   2. 装进 system32(64位) / syswow64(32位), 并把 cab 里的下划线文件名
+#      api_ms_win_crt_X_l1_1_0.dll 还原成 Windows 风格的 api-ms-win-crt-X-l1-1-0.dll
+#   3. 设置 winetricks 官方那串 override (native,builtin)
+#   4. **不动** ucrtbase.dll (保留 Neutron 的精简版) 与 mfc140u.dll
+#   5. **不跑 wineboot -u** —— 那会 revert Neutron 的 patched natives (dwrite/dcomp/dxcore)
+set -uo pipefail
+
+prefix="${ORIGIN_PREFIX:-$HOME/.local/share/neutron/prefixes/origin2025b}"
+dry=0
+[[ "${1:-}" == "--dry-run" ]] && dry=1
+
+cache="$HOME/.cache/origin-ucrt"
+mkdir -p "$cache"
+
+# 微软官方 vc_redist 2015 版 (winetricks vcrun2015 verb 用的同一份)
+X86_URL="https://download.microsoft.com/download/6/D/F/6DF3FF94-F7F9-4F0B-838C-A328D1A7D0EE/vc_redist.x86.exe"
+X86_SHA="dafb8b5f4b46bfaf7faa1d0ad05211f5c9855f0005cd603f8b5037b6a708d6b6"
+X64_URL="https://download.microsoft.com/download/6/D/F/6DF3FF94-F7F9-4F0B-838C-A328D1A7D0EE/vc_redist.x64.exe"
+X64_SHA="d7257265dbc0635c96dd67ddf938a09abe0866cb2d4fa05f8b758c8644e724e4"
+
+echo "════════════════════════════════════════════════════════"
+echo " 给 Origin prefix 安装 UCRT API set 转发器"
+echo "════════════════════════════════════════════════════════"
+echo "  prefix: $prefix"
+echo
+
+# ---------- 1. 下载 + 校验 ----------
+fetch() {
+    local url="$1" sha="$2" out="$3"
+    if [[ -f "$out" ]] && [[ "$(sha256sum "$out" | cut -d' ' -f1)" == "$sha" ]]; then
+        echo "  ✅ $(basename "$out") 已缓存且校验通过"
+        return 0
+    fi
+    echo "  ↓ 下载 $(basename "$out") ..."
+    if ! curl -fsSL -o "$out" "$url"; then
+        echo "  ❌ 下载失败: $url"; return 1
+    fi
+    local got
+    got=$(sha256sum "$out" | cut -d' ' -f1)
+    if [[ "$got" != "$sha" ]]; then
+        echo "  ❌ sha256 不匹配 (期望 $sha, 实得 $got)"; return 1
+    fi
+    echo "  ✅ $(basename "$out") 下载完成且 sha256 匹配"
+    return 0
+}
+
+fetch "$X86_URL" "$X86_SHA" "$cache/vc_redist.x86.exe" || exit 1
+fetch "$X64_URL" "$X64_SHA" "$cache/vc_redist.x64.exe" || exit 1
+
+# ---------- 2. 提取内层 cab (a10) ----------
+extract_a10() {
+    local exe="$1" out="$2"
+    rm -rf "$out"; mkdir -p "$out"
+    cabextract -F 'a10' -d "$out" "$exe" >/dev/null 2>&1
+    [[ -f "$out/a10" ]] || { echo "  ❌ $exe 里找不到 a10 cab"; return 1; }
+    rm -rf "$out/files"; mkdir -p "$out/files"
+    cabextract -d "$out/files" "$out/a10" >/dev/null 2>&1
+    echo "  ✅ $(basename "$exe") -> a10 -> $(ls "$out/files" | wc -l) 个文件"
+    return 0
+}
+
+echo
+echo "=== 提取 DLL ==="
+extract_a10 "$cache/vc_redist.x86.exe" "$cache/x86" || exit 1
+extract_a10 "$cache/vc_redist.x64.exe" "$cache/x64" || exit 1
+
+# ---------- 3. 安装 ----------
+# cab 里的名字: api_ms_win_crt_runtime_l1_1_0.dll
+# Windows 里的名字: api-ms-win-crt-runtime-l1-1-0.dll
+# 规则: api_ms_win_(crt|core)_X  ->  api-ms-win-(crt|core)-X   (X 里的 _ 换成 -)
+install_dlls() {
+    local src="$1" dst="$2" label="$3"
+    local n=0
+    for f in "$src"/*; do
+        [[ -f "$f" ]] || continue
+        local bn new
+        bn=$(basename "$f")
+        if [[ "$bn" == api_ms_win_crt_* || "$bn" == api_ms_win_core_* ]]; then
+            new=$(echo "$bn" | sed -E 's/^api_ms_win_(crt|core)_(.*)$/api-ms-win-\1-\2/' | tr '_' '-')
+        else
+            new="$bn"
+        fi
+        # mfc140*.dll 是 MFC 库, Origin 用的是 prefix 里已有的那份(17:04 vcredist 装的),
+        # 不用 2015 版的替换 —— MFC 版本与 Origin 2025b 编译时用的不一致反而可能出问题。
+        case "$new" in
+            mfc140*|mfcm140*) continue ;;
+        esac
+        if [[ $dry -eq 1 ]]; then
+            echo "    (dry) $label/$new"
+        else
+            cp -f "$f" "$dst/$new" && n=$((n+1))
+        fi
+    done
+    [[ $dry -eq 0 ]] && echo "  ✅ $label: 安装 $n 个 DLL"
+    return 0
+}
+
+echo
+echo "=== 安装 ==="
+if [[ $dry -eq 1 ]]; then
+    echo "  [dry-run] 不实际写入"
+else
+    # 备份将被覆盖的同名文件
+    bak="$HOME/.local/state/neutron-origin/ucrt-fwd-backup-$(date +%m%d-%H%M%S)"
+    mkdir -p "$bak"
+    for scope in system32 syswow64; do
+        d="$prefix/drive_c/windows/$scope"
+        [[ -d "$d" ]] || continue
+        for f in "$d"/*.dll; do
+            bn=$(basename "$f")
+            [[ "$bn" == api-ms-win-crt-* || "$bn" == api-ms-win-core-* ]] && cp "$f" "$bak/$scope-$bn"
+        done
+    done
+    echo "  已备份现有转发器到 $bak"
+fi
+
+install_dlls "$cache/x64/files" "$prefix/drive_c/windows/system32" "system32(64位)"
+install_dlls "$cache/x86/files" "$prefix/drive_c/windows/syswow64" "syswow64(32位)"
+
+# ---------- 4. 设置 override ----------
+# winetricks vcrun2015 verb 的官方组合 + vcrun2022 补充的 _1/_2/atomic_wait/codecvt
+OVERRIDES="api-ms-win-crt-private-l1-1-0 api-ms-win-crt-conio-l1-1-0 api-ms-win-crt-convert-l1-1-0 api-ms-win-crt-environment-l1-1-0 api-ms-win-crt-filesystem-l1-1-0 api-ms-win-crt-heap-l1-1-0 api-ms-win-crt-locale-l1-1-0 api-ms-win-crt-math-l1-1-0 api-ms-win-crt-multibyte-l1-1-0 api-ms-win-crt-process-l1-1-0 api-ms-win-crt-runtime-l1-1-0 api-ms-win-crt-stdio-l1-1-0 api-ms-win-crt-string-l1-1-0 api-ms-win-crt-utility-l1-1-0 api-ms-win-crt-time-l1-1-0 atl140 concrt140 msvcp140 msvcp140_1 msvcp140_2 msvcp140_atomic_wait msvcp140_codecvt_ids ucrtbase vcamp140 vcomp140 vccorlib140 vcruntime140 vcruntime140_1"
+
+echo
+echo "=== 设置 DLL override (native,builtin) ==="
+if [[ $dry -eq 1 ]]; then
+    echo "  [dry-run] 将写入 user.reg 的 DllOverrides"
+else
+    python3 - "$prefix/user.reg" "$OVERRIDES" <<'PYEOF'
+import re, sys
+p, ov = sys.argv[1], sys.argv[2]
+t = open(p, encoding='utf-8', errors='replace').read()
+names = ov.split()
+# 删掉所有 * 前缀条目(它们匹配不到任何 DLL, 只会误导), 换成显式的
+t = re.sub(r'"\*[A-Za-z0-9_]+"="[^"]*"\n', '', t)
+# ★ 空值条目("xxx"="")在 wine 里等于"移除该 override" -> 走默认(builtin 优先)。
+#   vcruntime140 的空值条目是 Neutron 自带的, 但那条链是断的:
+#       vcruntime140_1 (native,builtin) -> vcruntime140 (空值 -> builtin)
+#       -> neutron 定制 wine 的 builtin VC++ 加载链不成立 -> 整条链失败
+#   改成 native,builtin 让 wine 去 prefix 找微软真品(依赖 api-ms-win-crt-*, 已装)。
+for name in names:
+    t = t.replace('"%s"=""' % name, '"%s"="native,builtin"' % name)
+extra = "\n".join('"%s"="native,builtin"' % n for n in names)
+m = re.search(r'\[Software\\\\Wine\\\\DllOverrides\]', t)
+if m:
+    i = t.index('"', m.end())
+    t = t[:i] + extra + "\n" + t[i:]
+else:
+    t += '\n[Software\\\\Wine\\\\DllOverrides]\n' + extra + '\n'
+open(p, 'w', encoding='utf-8', errors='replace').write(t)
+print("  ✅ 已写入 %d 条显式 override, 并把空值条目改成 native,builtin" % len(names))
+PYEOF
+fi
+
+echo
+echo "=== 校验 ==="
+if [[ $dry -eq 0 ]]; then
+    s32="$prefix/drive_c/windows/system32"
+    s32c=$(ls "$s32" 2>/dev/null | grep -c "^api-ms-win-crt-")
+    s32k=$(ls "$s32" 2>/dev/null | grep -c "^api-ms-win-core-")
+    sw64="$prefix/drive_c/windows/syswow64"
+    swc=$(ls "$sw64" 2>/dev/null | grep -c "^api-ms-win-crt-")
+    echo "  system32  : api-ms-win-crt $s32c 个, api-ms-win-core $s32k 个"
+    echo "  syswow64  : api-ms-win-crt $swc 个"
+    echo
+    echo "=== 启动验证 ==="
+    echo "  ~/.local/bin/origin2025b"
+    echo
+    echo "  ★ 启动器的 WINEDLLOVERRIDES 必须同步改成 (见下), 否则 env 里的"
+    echo "    native override 会盖掉注册表里刚设的 native,builtin:"
+    echo "    WINEDLLOVERRIDES=\"mscoree=n,mshtml=b,$OVERRIDES\""
+else
+    echo "  [dry-run] 未做任何修改"
+fi

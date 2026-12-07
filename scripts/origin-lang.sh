@@ -1,1 +1,141 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1sYW5nLnNoIOKAlOKAlCDmo4Dmn6Uv5L+u5aSNIE9yaWdpbiDnmoTnlYzpnaLor63oqIAKIwojIOeUqOazlToKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1sYW5nLnNoICAgICAgICAgICAgIyDlj6rmiqXlkYoKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1sYW5nLnNoIC0tZml4ICAgICAgIyDlhbPmjonoi7Hmloflrp7kvossIOmHjeWQryB3aW5lc2VydmVyCiMKIyBPcmlnaW4g55qE6K+t6KiA6K6+572u5pyJ5LiJ5aSELCDliIbliKvlnKjkuI3lkIznmoTms6jlhozooajmlofku7Y6CiMgICAxKSB1c2VyZGVmLnJlZyA6IFtDb250cm9sIFBhbmVsXFxJbnRlcm5hdGlvbmFsXSAgICh3aW5lIOWxgueahCBsb2NhbGUpCiMgICAgICAgIHNMYW5ndWFnZT1DSFMgLyBMb2NhbGU9MDAwMDA4MDQgLyBMb2NhbGVOYW1lPXpoLUNOCiMgICAyKSB1c2VyLnJlZyAgICA6IFtTb2Z0d2FyZVxcT3JpZ2luTGFiXFxPcmlnaW4gMTAuMmJcXEludGVybmF0aW9uYWxdCiMgICAgICAgIExDPWR3b3JkOi4uLiAgIChPcmlnaW4g6Ieq5bex55qE55WM6Z2i6K+t6KiA57Si5byVKQojICAgMykgd2luZXNlcnZlciDov5vnqIvnmoTnjq/looMgKExDX0FMTC9MQ19DVFlQRS9MQU5HKQojICAgICAgICDigJTigJQg5a6D5piv6ZW/6am755qELCDlhrPlrprooqvlroPmi4notbfnmoTnqIvluo/nlKjlk6rnp43or63oqIDjgIIKIyAgICAgICAgQ09NL2F1dG9tYXRpb24g5ouJ6LW355qEIE9yaWdpbiDkuZ/kvJrnu6fmib/lroPjgIIKIwojIOW4uOingeaVhemanDog57uI56uv5pivIHpoX0NOLlVURi04LCDkvYYgT3JpZ2luIOeVjOmdouaYr+iLseaWhyDigJTigJQKIyAgICAgICAgICAg5Zug5Li66YKj5LiqIHdpbmVzZXJ2ZXIg5piv5Zyo6Iux5paHIGxvY2FsZSDkuIvotbfmnaXnmoQsCiMgICAgICAgICAgIOiAjOWug+aLiei1t+eahCBPcmlnaW4g5Y2g5L2P5LqG5Y2V5a6e5L6L5L2N572u44CCCnNldCAtdW8gcGlwZWZhaWwKCiMg5YWs5YWx546v5aKD5o6i5rWLICjop4EgX25ldXRyb25fZW52LnNoKQpzb3VyY2UgIiQoZGlybmFtZSAiJChyZWFkbGluayAtZiAiJDAiKSIpL19uZXV0cm9uX2Vudi5zaCIKcHJlZml4PSIkUFJFRklYX0RJUiIKZml4PTAKW1sgIiR7MTotfSIgPT0gIi0tZml4IiBdXSAmJiBmaXg9MQoKZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgplY2hvICIgT3JpZ2luIOeVjOmdouivreiogOiviuaWrSIKZWNobyAi4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQIgplY2hvCgpweXRob24zIC0gIiRwcmVmaXgiIDw8J1BZRU9GJwppbXBvcnQgc3lzLCBvcywgcmUKcHJlZml4ID0gc3lzLmFyZ3ZbMV0KYnMgPSBjaHIoOTIpKjIKCmRlZiBmaW5kX3NlY3Rpb24oZmlsZXMsIHBhdGgpOgogICAgIiIicGF0aCDlvaLlpoIgJ1NvZnR3YXJlXFxPcmlnaW5MYWJcXE9yaWdpbiAxMC4yYlxcSW50ZXJuYXRpb25hbCcg5oiWICdDb250cm9sIFBhbmVsXFxJbnRlcm5hdGlvbmFsJyIiIgogICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKGYpOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHQgPSBvcGVuKGYsIGVuY29kaW5nPSd1dGYtOCcsIGVycm9ycz0ncmVwbGFjZScpLnJlYWQoKQogICAgICAgIGZvciBwcmVmaXhfdHJ5IGluICgnW1NvZnR3YXJlJyArIGJzLCAnWycpOgogICAgICAgICAgICBzZWMgPSBwcmVmaXhfdHJ5ICsgcGF0aC5yZXBsYWNlKGNocig5MiksIGJzKSArICddJwogICAgICAgICAgICBpID0gdC5maW5kKHNlYykKICAgICAgICAgICAgaWYgaSA8IDA6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBqID0gdC5maW5kKCdcblsnLCBpKQogICAgICAgICAgICBib2R5ID0gdFtpOmogaWYgaiA+IDAgZWxzZSBsZW4odCldCiAgICAgICAgICAgIHZhbHMgPSB7fQogICAgICAgICAgICBmb3IgbCBpbiBib2R5LnNwbGl0KCdcbicpOgogICAgICAgICAgICAgICAgcyA9IGwuc3RyaXAoKQogICAgICAgICAgICAgICAgbSA9IHJlLm1hdGNoKHInXiIoW14iXSspIj0oLiopJCcsIHMpCiAgICAgICAgICAgICAgICBpZiBtOgogICAgICAgICAgICAgICAgICAgIHZhbHNbbS5ncm91cCgxKV0gPSBtLmdyb3VwKDIpCiAgICAgICAgICAgIGlmIHZhbHM6CiAgICAgICAgICAgICAgICByZXR1cm4gb3MucGF0aC5iYXNlbmFtZShmKSwgdmFscwogICAgcmV0dXJuIE5vbmUsIHt9CgpmaWxlcyA9IFtvcy5wYXRoLmpvaW4ocHJlZml4LCB4KSBmb3IgeCBpbiAoJ3VzZXIucmVnJywgJ3VzZXJkZWYucmVnJywgJ3N5c3RlbS5yZWcnKV0KCnByaW50KCItLSAxLiB3aW5lIOWxgiBsb2NhbGUgKOazqOWGjOihqCkgLS0iKQp3aGVyZSwgdmFscyA9IGZpbmRfc2VjdGlvbihmaWxlcywgJ0NvbnRyb2wgUGFuZWwnICsgY2hyKDkyKSArICdJbnRlcm5hdGlvbmFsJykKaWYgdmFsczoKICAgIHByaW50KCIgICDmlofku7YgICAgICAgOiIsIHdoZXJlKQogICAgZm9yIGsgaW4gKCdzTGFuZ3VhZ2UnLCAnTG9jYWxlTmFtZScsICdMb2NhbGUnKToKICAgICAgICBpZiBrIGluIHZhbHM6CiAgICAgICAgICAgIHByaW50KCIgICAlLTExczoiICUgaywgdmFsc1trXSkKICAgIG9rID0gJ0NIUycgaW4gdmFscy5nZXQoJ3NMYW5ndWFnZScsICcnKSBvciAnemgnIGluIHZhbHMuZ2V0KCdMb2NhbGVOYW1lJywgJycpLmxvd2VyKCkKICAgIHByaW50KCIgICDnirbmgIEgICAgICAgOiIsICLinIUg5Lit5paHIiBpZiBvayBlbHNlICLinYwg6Z2e5Lit5paHIikKZWxzZToKICAgIHByaW50KCIgICAo5pyq5om+5YiwIENvbnRyb2wgUGFuZWxcXEludGVybmF0aW9uYWwg5q61KSIpCgpwcmludCgpCnByaW50KCItLSAyLiBPcmlnaW4g6Ieq5bex55qE55WM6Z2i6K+t6KiAIC0tIikKd2hlcmUsIHZhbHMgPSBmaW5kX3NlY3Rpb24oZmlsZXMsICdTb2Z0d2FyZScgKyBjaHIoOTIpICsgJ09yaWdpbkxhYicgKyBjaHIoOTIpICsgJ09yaWdpbiAxMC4yYicgKyBjaHIoOTIpICsgJ0ludGVybmF0aW9uYWwnKQppZiB2YWxzOgogICAgcHJpbnQoIiAgIOaWh+S7tiAgICAgICA6Iiwgd2hlcmUpCiAgICBwcmludCgiICAgTEMgICAgICAgICA6IiwgdmFscy5nZXQoJ0xDJywgJzzml6A+JykpCiAgICBwID0gdmFscy5nZXQoJ1BhdGgnLCAnJykKICAgIHByaW50KCIgICDnlKjmiLfmlofku7YgICAgOiIsIHApCiAgICBpZiAnT3JpZ2luTGFiJyBpbiBwOgogICAgICAgIHRhaWwgPSBwLnJzcGxpdCgnT3JpZ2luTGFiJywgMSlbLTFdLnN0cmlwKCdcXCcpCiAgICAgICAgcHJpbnQoIiAgIOeUqOaIt+aWh+S7tuWkueWQjToiLCByZXByKHRhaWwpLCAiKOS4reaWh+WQjSA9IOS5i+WJjeaYr+S4reaWh+eVjOmdoikiKQogICAgcHJpbnQoIiAgIOWGmeWFpeaXtumXtCAgIDoiLCBlbmQ9IiAiKQogICAgdCA9IG9wZW4ob3MucGF0aC5qb2luKHByZWZpeCwgJ3VzZXIucmVnJyksIGVuY29kaW5nPSd1dGYtOCcsIGVycm9ycz0ncmVwbGFjZScpLnJlYWQoKQogICAgbSA9IHJlLnNlYXJjaChyJ1xbU29mdHdhcmUnICsgYnMgKyByJ09yaWdpbkxhYicgKyBicyArIHInT3JpZ2luIDEwXC4yYicgKyBicyArIHInSW50ZXJuYXRpb25hbFxdIChcZCspJywgdCkKICAgIGlmIG06CiAgICAgICAgaW1wb3J0IGRhdGV0aW1lCiAgICAgICAgcHJpbnQoZGF0ZXRpbWUuZGF0ZXRpbWUuZnJvbXRpbWVzdGFtcChpbnQobS5ncm91cCgxKSkpLnN0cmZ0aW1lKCclWS0lbS0lZCAlSDolTTolUycpKQogICAgZWxzZToKICAgICAgICBwcmludCgiPyIpCmVsc2U6CiAgICBwcmludCgiICAgKOacquaJvuWIsCBPcmlnaW5MYWJcXE9yaWdpbiAxMC4yYlxcSW50ZXJuYXRpb25hbCDmrrUpIikKUFlFT0YKCmVjaG8KZWNobyAiLS0gMy4gd2luZXNlcnZlciDnmoQgbG9jYWxlICjlhrPlrprooqvlroPmi4notbfnmoTnqIvluo/nlKjku4DkuYjor63oqIApIC0tIgp3cz0kKHBncmVwIC1mICJ3aW5lc2VydmVyIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEpCmlmIFtbIC1uICIkd3MiIF1dOyB0aGVuCiAgICBsYW5nPSQodHIgJ1wwJyAnXG4nIDwgIi9wcm9jLyR3cy9lbnZpcm9uIiAyPi9kZXYvbnVsbCB8IGdyZXAgLW0xIC1FICdeKExDX0FMTHxMQ19DVFlQRXxMQU5HKT0nIHwgY3V0IC1kPSAtZjItKQogICAgZWNobyAiICAgd2luZXNlcnZlciBQSUQgOiAkd3MiCiAgICBlY2hvICIgICBsb2NhbGUgICAgICAgICA6ICR7bGFuZzotPOWPluS4jeWIsD59IgogICAgY2FzZSAiJGxhbmciIGluCiAgICAgICAgKnpoKnwqQ2hpbmVzZSopIGVjaG8gIiAgIOeKtuaAgSAgICAgICAgICAgOiDinIUg5Lit5paHIiA7OwogICAgICAgICIiKSAgICAgICAgICAgIGVjaG8gIiAgIOeKtuaAgSAgICAgICAgICAgOiDimqDvuI8gIOWPluS4jeWIsCjlj6/og73mmK/liKvnmoTnlKjmiLfkvJror50pIiA7OwogICAgICAgICopICAgICAgICAgICAgIGVjaG8gIiAgIOeKtuaAgSAgICAgICAgICAgOiDinYwg6Z2e5Lit5paHIOKAlOKAlCDooqvlroPmi4notbfnmoQgT3JpZ2luIOS8muaYr+iLseaWh+eVjOmdoiIgOzsKICAgIGVzYWMKZWxzZQogICAgZWNobyAiICAg5rKh5pyJIHdpbmVzZXJ2ZXIg5Zyo6LeRICjkuIvmrKHlkK/liqjkvJrnu6fmib/lvZPliY3nu4jnq6/nmoQgbG9jYWxlKSIKZmkKCmlmIFtbICRmaXggLWVxIDEgXV07IHRoZW4KICAgIGVjaG8KICAgIGVjaG8gIuKUgOKUgCDmiafooYzkv67lpI0g4pSA4pSAIgogICAgIyDimIUg5L+d5oqkOiB3aW5lc2VydmVyIC1rIOS8muadgOaOieivpSBwcmVmaXgg5LiL55qEKirmiYDmnIkqKui/m+eoi+OAggogICAgIyAgIOWFiOehruiupOayoeaciSBPcmlnaW4g5Zyo6LeRLCDlkKbliJnkuI3miafooYwsIOWPquaPkOekuuOAguKYhQogICAgcnVubmluZz0kKHBncmVwIC1mICJPcmlnaW42NFwuZXhlIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEpCiAgICBpZiBbWyAtbiAiJHJ1bm5pbmciIF1dOyB0aGVuCiAgICAgICAgZWNobyAiICAg4pqg77iPICBPcmlnaW4g5q2j5Zyo6L+Q6KGMIChQSUQgJHJ1bm5pbmcpIOKAlOKAlCB3aW5lc2VydmVyIC1rIOS8mui/nuW4puadgOaOieWugywg5bey6Lez6L+H44CCIgogICAgICAgIGVjaG8gIiAgICAgICDor7flhYjlhbPmjokgT3JpZ2luIOeql+WPo+WGjei/kOihjOacrOiEmuacrOOAgiIKICAgICAgICBlY2hvCiAgICAgICAgZWNobyAiICAg5oiW6ICF55u05o6l54K56K+V55So5a+56K+d5qGG5Y+z5LiL6KeS55qE44CM566A5L2T5Lit5paH44CNLCBPcmlnaW4g5Lya6Ieq5bex5oqKIExDIOWGmeWvueOAgiIKICAgICAgICBleGl0IDAKICAgIGZpCiAgICB3Yj0iJFdJTl9CSU4vd2luZXNlcnZlciIKICAgIFtbIC14ICIkd2IiIF1dIHx8IHdiPSIkKGNvbW1hbmQgLXYgd2luZXNlcnZlciAyPi9kZXYvbnVsbCB8fCB0cnVlKSIKICAgIFdJTkVQUkVGSVg9IiRwcmVmaXgiICIkd2IiIC1rIDI+L2Rldi9udWxsICYmIGVjaG8gIiAgIOW3suWFs+mXrSB3aW5lc2VydmVyIgogICAgc2xlZXAgMgogICAgIyDmuIXnkIbpmYjml6cgc29ja2V0LCDlkKbliJnkuIvkuIDmrKHlkK/liqjlj6/og73ov57kuI3kuIogd2luZXNlcnZlcgogICAgcm0gLXJmIC90bXAvLndpbmUtJChpZCAtdSkvc2VydmVyLSogMj4vZGV2L251bGwgJiYgZWNobyAiICAg5bey5riF55CG6ZmI5penIHdpbmVzZXJ2ZXIgc29ja2V0IgogICAgZWNobwogICAgZWNobyAiICAg546w5Zyo6YeN5paw5ZCv5YqoOiAgfi8ubG9jYWwvYmluL29yaWdpbjIwMjViIgplbHNlCiAgICBlY2hvCiAgICBlY2hvICLilIDilIAg5bu66K6uIOKUgOKUgCIKICAgIGVjaG8gIiAgIOeVjOmdouaYr+iLseaWh+eahOivnSwg5YWI6LeROiAgYmFzaCB+Ly5sb2NhbC9iaW4vb3JpZ2luLWxhbmcuc2ggLS1maXgiCiAgICBlY2hvICIgICDlho3nlKggfi8ubG9jYWwvYmluL29yaWdpbjIwMjViIOWQr+WKqOOAgiIKICAgIGVjaG8gIiAgIOKYhSDmnIDlv6vnmoTlip7ms5U6IOeCueivleeUqOWvueivneahhuWPs+S4i+inkueahOOAjOeugOS9k+S4reaWh+OAjSwgT3JpZ2luIOS8muiHquW3seaKiiBMQyDlhpnlr7njgIIiCmZpCg==
+#!/usr/bin/env bash
+# origin-lang.sh —— 检查/修复 Origin 的界面语言
+#
+# 用法:
+#   bash ~/.local/bin/origin-lang.sh            # 只报告
+#   bash ~/.local/bin/origin-lang.sh --fix      # 关掉英文实例, 重启 wineserver
+#
+# Origin 的语言设置有三处, 分别在不同的注册表文件:
+#   1) userdef.reg : [Control Panel\\International]   (wine 层的 locale)
+#        sLanguage=CHS / Locale=00000804 / LocaleName=zh-CN
+#   2) user.reg    : [Software\\OriginLab\\Origin 10.2b\\International]
+#        LC=dword:...   (Origin 自己的界面语言索引)
+#   3) wineserver 进程的环境 (LC_ALL/LC_CTYPE/LANG)
+#        —— 它是长驻的, 决定被它拉起的程序用哪种语言。
+#        COM/automation 拉起的 Origin 也会继承它。
+#
+# 常见故障: 终端是 zh_CN.UTF-8, 但 Origin 界面是英文 ——
+#           因为那个 wineserver 是在英文 locale 下起来的,
+#           而它拉起的 Origin 占住了单实例位置。
+set -uo pipefail
+
+# 公共环境探测 (见 _neutron_env.sh)
+source "$(dirname "$(readlink -f "$0")")/_neutron_env.sh"
+prefix="$PREFIX_DIR"
+fix=0
+[[ "${1:-}" == "--fix" ]] && fix=1
+
+echo "════════════════════════════════════════════════════════"
+echo " Origin 界面语言诊断"
+echo "════════════════════════════════════════════════════════"
+echo
+
+python3 - "$prefix" <<'PYEOF'
+import sys, os, re
+prefix = sys.argv[1]
+bs = chr(92)*2
+
+def find_section(files, path):
+    """path 形如 'Software\\OriginLab\\Origin 10.2b\\International' 或 'Control Panel\\International'"""
+    for f in files:
+        if not os.path.exists(f):
+            continue
+        t = open(f, encoding='utf-8', errors='replace').read()
+        for prefix_try in ('[Software' + bs, '['):
+            sec = prefix_try + path.replace(chr(92), bs) + ']'
+            i = t.find(sec)
+            if i < 0:
+                continue
+            j = t.find('\n[', i)
+            body = t[i:j if j > 0 else len(t)]
+            vals = {}
+            for l in body.split('\n'):
+                s = l.strip()
+                m = re.match(r'^"([^"]+)"=(.*)$', s)
+                if m:
+                    vals[m.group(1)] = m.group(2)
+            if vals:
+                return os.path.basename(f), vals
+    return None, {}
+
+files = [os.path.join(prefix, x) for x in ('user.reg', 'userdef.reg', 'system.reg')]
+
+print("-- 1. wine 层 locale (注册表) --")
+where, vals = find_section(files, 'Control Panel' + chr(92) + 'International')
+if vals:
+    print("   文件       :", where)
+    for k in ('sLanguage', 'LocaleName', 'Locale'):
+        if k in vals:
+            print("   %-11s:" % k, vals[k])
+    ok = 'CHS' in vals.get('sLanguage', '') or 'zh' in vals.get('LocaleName', '').lower()
+    print("   状态       :", "✅ 中文" if ok else "❌ 非中文")
+else:
+    print("   (未找到 Control Panel\\International 段)")
+
+print()
+print("-- 2. Origin 自己的界面语言 --")
+where, vals = find_section(files, 'Software' + chr(92) + 'OriginLab' + chr(92) + 'Origin 10.2b' + chr(92) + 'International')
+if vals:
+    print("   文件       :", where)
+    print("   LC         :", vals.get('LC', '<无>'))
+    p = vals.get('Path', '')
+    print("   用户文件    :", p)
+    if 'OriginLab' in p:
+        tail = p.rsplit('OriginLab', 1)[-1].strip('\\')
+        print("   用户文件夹名:", repr(tail), "(中文名 = 之前是中文界面)")
+    print("   写入时间   :", end=" ")
+    t = open(os.path.join(prefix, 'user.reg'), encoding='utf-8', errors='replace').read()
+    m = re.search(r'\[Software' + bs + r'OriginLab' + bs + r'Origin 10\.2b' + bs + r'International\] (\d+)', t)
+    if m:
+        import datetime
+        print(datetime.datetime.fromtimestamp(int(m.group(1))).strftime('%Y-%m-%d %H:%M:%S'))
+    else:
+        print("?")
+else:
+    print("   (未找到 OriginLab\\Origin 10.2b\\International 段)")
+PYEOF
+
+echo
+echo "-- 3. wineserver 的 locale (决定被它拉起的程序用什么语言) --"
+ws=$(pgrep -f "wineserver" 2>/dev/null | head -1)
+if [[ -n "$ws" ]]; then
+    lang=$(tr '\0' '\n' < "/proc/$ws/environ" 2>/dev/null | grep -m1 -E '^(LC_ALL|LC_CTYPE|LANG)=' | cut -d= -f2-)
+    echo "   wineserver PID : $ws"
+    echo "   locale         : ${lang:-<取不到>}"
+    case "$lang" in
+        *zh*|*Chinese*) echo "   状态           : ✅ 中文" ;;
+        "")            echo "   状态           : ⚠️  取不到(可能是别的用户会话)" ;;
+        *)             echo "   状态           : ❌ 非中文 —— 被它拉起的 Origin 会是英文界面" ;;
+    esac
+else
+    echo "   没有 wineserver 在跑 (下次启动会继承当前终端的 locale)"
+fi
+
+if [[ $fix -eq 1 ]]; then
+    echo
+    echo "── 执行修复 ──"
+    # ★ 保护: wineserver -k 会杀掉该 prefix 下的**所有**进程。
+    #   先确认没有 Origin 在跑, 否则不执行, 只提示。★
+    running=$(pgrep -f "Origin64\.exe" 2>/dev/null | head -1)
+    if [[ -n "$running" ]]; then
+        echo "   ⚠️  Origin 正在运行 (PID $running) —— wineserver -k 会连带杀掉它, 已跳过。"
+        echo "       请先关掉 Origin 窗口再运行本脚本。"
+        echo
+        echo "   或者直接点试用对话框右下角的「简体中文」, Origin 会自己把 LC 写对。"
+        exit 0
+    fi
+    wb="$WIN_BIN/wineserver"
+    [[ -x "$wb" ]] || wb="$(command -v wineserver 2>/dev/null || true)"
+    WINEPREFIX="$prefix" "$wb" -k 2>/dev/null && echo "   已关闭 wineserver"
+    sleep 2
+    # 清理陈旧 socket, 否则下一次启动可能连不上 wineserver
+    rm -rf /tmp/.wine-$(id -u)/server-* 2>/dev/null && echo "   已清理陈旧 wineserver socket"
+    echo
+    echo "   现在重新启动:  ~/.local/bin/origin2025b"
+else
+    echo
+    echo "── 建议 ──"
+    echo "   界面是英文的话, 先跑:  bash ~/.local/bin/origin-lang.sh --fix"
+    echo "   再用 ~/.local/bin/origin2025b 启动。"
+    echo "   ★ 最快的办法: 点试用对话框右下角的「简体中文」, Origin 会自己把 LC 写对。"
+fi

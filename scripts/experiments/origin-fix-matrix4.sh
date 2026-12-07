@@ -1,1 +1,151 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIG9yaWdpbi1maXgtbWF0cml4NC5zaCDigJTigJQg56ys5Zub6L2uKOacgOe7iCk6IFZDKysg5b+F6aG76LWwIGJ1aWx0aW4KIwojIOeUqOazlToKIyAgIGJhc2ggfi8ubG9jYWwvYmluL29yaWdpbi1maXgtbWF0cml4NC5zaAojCiMg4piFIOWJjeS4iei9rueahOWujOaVtOe7k+iuuiDimIUKIyAgIDEpIHdpbmUg55qEIG50ZGxsICoq5LiN5ZCrKiogYXBpLW1zLXdpbi1jcnQtKiDnmoQgQVBJIHNldCDmmKDlsIQKIyAgICAgIC0+IOW+rui9r+ecn+WTgSB2Y3J1bnRpbWUxNDAuZGxsIC8gbXN2Y3AxNDAuZGxsIOetieawuOi/nOWKoOi9veWksei0pQojICAgMikgdXNlci5yZWcg6YeM6YKj5om5IGAiKnZjcnVudGltZTE0MCI9Im5hdGl2ZSxidWlsdGluImAg5p2h55uuCiMgICAgICAqKuehruWunuWcqOeUn+aViCoqKHdpbmUg55qEIG92ZXJyaWRlIOWQjeWMuemFjeS4jeWQg+WJjeWvvCAqLCDkvYbov5nkupvmnaHnm67ku43miooKIyAgICAgIFZDKysg5oyH5ZCR5LqGIG5hdGl2ZSkgLT4g5b6u6L2v55yf5ZOBIC0+IOWksei0pSAtPiDnuqfogZQgLT4gT3JpZ2luIOWPjeWkjemHjeivlQojICAgICAgLT4g5aCGIDg1MCBNaUIv56eSIC0+IE9PTQojICAgMykgd2luZSBidWlsdGluIOeahOWQjOWQjSBETEwg5L6d6LWW6ZO+5bmy5YeAOgojICAgICAgdmNydW50aW1lMTQwLmRsbCAtPiBrZXJuZWwzMi5kbGwsIG50ZGxsLmRsbCwgdWNydGJhc2UuZGxsCiMgICAgICB1Y3J0YmFzZS5kbGwgICAgLT4ga2VybmVsMzIuZGxsLCBudGRsbC5kbGwKIyAgICAgICoq5a6M5YWo5LiN56KwIGFwaS1tcy13aW4tY3J0LSoqKgojICAgNCkg56ys5LiJ6L2u55qE5YGl5bq35qOA5p+lKOWPquiuviBlbnYgIm1zY29yZWU9bixtc2h0bWw9YiIsIOS4jeaUuSB1c2VyLnJlZykKIyAgICAgIE9yaWdpbjY0LmV4ZSAqKuWQr+WKqOS6hioqLCDkvYblj6rliqDovb3kuoYgMyDkuKrmqKHlnZcoT0ZGVFcuZGxs44CBbGliZmZ0dzMtMy5kbGwpLAojICAgICAgMTAxNDEg5LiqIGltcG9ydF9kbGwg6ZSZ6K+vIOKAlOKAlCDlm6DkuLogdXNlci5yZWcg55qEIGAqYCDmnaHnm67ov5jlnKjlvLrliLYgbmF0aXZlCiMgICA1KSDkuIrkuIDova7lhpnnmoTmmL7lvI/mnaHnm67mmK8gIm5hdGl2ZSxidWlsdGluIiDigJTigJQgbmF0aXZlIOS8mOWFiCwg562J5LqO5rKh5pS5IQojICAgICAgKirlv4XpobvlhpkgImJ1aWx0aW4iKioKIwojIOKYhSDmnKzova7mjIfmoIcg4piFCiMgICDlhbPplK7lgaXlurfmjIfmoIcgPSAqKk9yaWdpbiDoh6rlt7HliqDovb3nmoTmqKHlnZfmlbAqKijmraPluLjlupTlh6Dnmb7kuKo7CiMgICDlgaXlurfmo4Dmn6Xlj6rliqDovb3kuoYgMyDkuKop44CC5YaN5YqgIGltcG9ydF9kbGwg6ZSZ6K+v5pWwICsg5a2Y5rS75pe26ZW/44CCCnNldCAtdW8gcGlwZWZhaWwKCnByZWZpeD0iJHtPUklHSU5fUFJFRklYOi0kSE9NRS8ubG9jYWwvc2hhcmUvbmV1dHJvbi9wcmVmaXhlcy9vcmlnaW4yMDI1Yn0iCnJ1bnRpbWVfdmVyPSIke05FVVRST05fV0lORV9WRVJTSU9OOi0xMS4xMC0yNDB9Igpzb3VyY2UgIiQoZGlybmFtZSAiJChyZWFkbGluayAtZiAiJDAiKSIpLy4uL19uZXV0cm9uX2Vudi5zaCIKbmV1dHJvbl9yb290PSIkTkVVVFJPTl9ST09UIgp3aW5lYmluPSIkbmV1dHJvbl9yb290L3hkZy9kYXRhL25ldXRyb24vcnVudGltZXMvbmV1dHJvbi13aW5lLSRydW50aW1lX3Zlci9iaW4iCmxpYjMyPSIkbmV1dHJvbl9yb290L2xpYjMycm9vdC91c3IvbGliMzIiCmV4ZV9kaXI9IiRwcmVmaXgvZHJpdmVfYy9Qcm9ncmFtIEZpbGVzL09yaWdpbkxhYi9PcmlnaW4yMDI1YiIKd29yaz0iJEhPTUUvLmxvY2FsL3N0YXRlL25ldXRyb24tb3JpZ2luIgpta2RpciAtcCAiJHdvcmsiCgpzdGFtcD0kKGRhdGUgKyVtJWQtJUglTSVTKQpCQUNLVVA9IiR3b3JrL3VzZXIucmVnLmJhay0kc3RhbXAiCmNwICIkcHJlZml4L3VzZXIucmVnIiAiJEJBQ0tVUCIgfHwgZXhpdCAxCmVjaG8gIuW3suWkh+S7vSB1c2VyLnJlZyAtPiAkQkFDS1VQIgpyZXN0b3JlKCkgeyBjcCAiJEJBQ0tVUCIgIiRwcmVmaXgvdXNlci5yZWciOyBlY2hvICLlt7Lov5jljp8gdXNlci5yZWciOyB9CnRyYXAgJ2VjaG87IGVjaG8gIj09PSDov5jljp8gPT09IjsgcmVzdG9yZScgRVhJVAoKIyAtLS0tIHVzZXIucmVnIOeahCBEbGxPdmVycmlkZXMg5pON5L2cIC0tLS0KIyDmqKHlvI8xOiDmiormiYDmnIkgIip4eHgiPSJuYXRpdmUsYnVpbHRpbiIg5p2h55uu5Yig6ZmkCnN0cmlwX3N0YXJfZW50cmllcygpIHsKICAgIHB5dGhvbjMgLSAiJHByZWZpeC91c2VyLnJlZyIgPDwnUFlFT0YnCmltcG9ydCByZSwgc3lzCnAgPSBzeXMuYXJndlsxXQp0ID0gb3BlbihwLCBlbmNvZGluZz0ndXRmLTgnLCBlcnJvcnM9J3JlcGxhY2UnKS5yZWFkKCkKdDIgPSByZS5zdWIociciXCpbQS1aYS16MC05X10rIj0iW14iXSoiXG4nLCAnJywgdCkKb3BlbihwLCAndycsIGVuY29kaW5nPSd1dGYtOCcsIGVycm9ycz0ncmVwbGFjZScpLndyaXRlKHQyKQpwcmludCgiICAgICAgKOW3suWIoOmZpCAlZCDmnaEgKiDliY3nvIDmnaHnm64pIiAlICh0LmNvdW50KCciKiInKSBhbmQgbGVuKHJlLmZpbmRhbGwociciXCpbQS1aYS16MC05X10rIj0iW14iXSoiXG4nLCB0KSkpKQpQWUVPRgp9CiMg5qih5byPMjog5YaZ5YWl5pi+5byP5p2h55uuIChtb2RlOiBidWlsdGluIC8gbmF0aXZlLGJ1aWx0aW4pCndyaXRlX2V4cGxpY2l0KCkgewogICAgbG9jYWwgbW9kZT0iJDEiCiAgICBweXRob24zIC0gIiRwcmVmaXgvdXNlci5yZWciICIkbW9kZSIgPDwnUFlFT0YnCmltcG9ydCByZSwgc3lzCnAsIG1vZGUgPSBzeXMuYXJndlsxXSwgc3lzLmFyZ3ZbMl0KdCA9IG9wZW4ocCwgZW5jb2Rpbmc9J3V0Zi04JywgZXJyb3JzPSdyZXBsYWNlJykucmVhZCgpCm5hbWVzID0gWyJ2Y3J1bnRpbWUxNDAiLCJ2Y3J1bnRpbWUxNDBfMSIsInZjcnVudGltZTE0MF90aHJlYWRzIiwKICAgICAgICAgIm1zdmNwMTQwIiwibXN2Y3AxNDBfMSIsIm1zdmNwMTQwXzIiLCJtc3ZjcDE0MF9hdG9taWNfd2FpdCIsCiAgICAgICAgICJtc3ZjcDE0MF9jb2RlY3Z0X2lkcyIsImNvbmNydDE0MCIsInVjcnRiYXNlIl0KZXh0cmEgPSAiXG4iLmpvaW4oJyIlcyI9IiVzIicgJSAoaywgbW9kZSkgZm9yIGsgaW4gbmFtZXMpCm0gPSByZS5zZWFyY2gocidcW1NvZnR3YXJlXFxcXFdpbmVcXFxcRGxsT3ZlcnJpZGVzXF0nLCB0KQppZiBtOgogICAgaSA9IHQuaW5kZXgoJyInLCBtLmVuZCgpKQogICAgdCA9IHRbOmldICsgZXh0cmEgKyAiXG4iICsgdFtpOl0KZWxzZToKICAgIHQgKz0gJ1xuW1NvZnR3YXJlXFxcXFdpbmVcXFxcRGxsT3ZlcnJpZGVzXVxuJyArIGV4dHJhICsgJ1xuJwpvcGVuKHAsICd3JywgZW5jb2Rpbmc9J3V0Zi04JywgZXJyb3JzPSdyZXBsYWNlJykud3JpdGUodCkKUFlFT0YKfQoKcnVuX3Rlc3QoKSB7CiAgICBsb2NhbCBsYWJlbD0iJDEiIG92ZXJyaWRlcz0iJDIiCiAgICBsb2NhbCBsb2c9IiR3b3JrL200LSQoZGF0ZSArJUglTSVTKS0kJC5sb2ciCiAgICBleHBvcnQgV0lORVBSRUZJWD0iJHByZWZpeCIgV0lORUFSQ0g9d2luNjQgRElTUExBWT0iJHtESVNQTEFZOi06MH0iCiAgICBleHBvcnQgV0lORVNFUlZFUj0iJHdpbmViaW4vd2luZXNlcnZlciIgUEFUSD0iJHdpbmViaW46JFBBVEgiCiAgICBleHBvcnQgTERfTElCUkFSWV9QQVRIPSIkbGliMzIke0xEX0xJQlJBUllfUEFUSDorOiRMRF9MSUJSQVJZX1BBVEh9IgogICAgZXhwb3J0IFdJTkVERUJVRz0iK2xvYWRkbGwiCiAgICBleHBvcnQgV0lORURMTE9WRVJSSURFUz0iJG92ZXJyaWRlcyIKICAgIGlmIFtbICIke1hER19TRVNTSU9OX1RZUEU6LX0iID09ICJ3YXlsYW5kIiB8fCAtbiAiJHtXQVlMQU5EX0RJU1BMQVk6LX0iIF1dOyB0aGVuCiAgICAgICAgdW5zZXQgRElTUExBWTsgZXhwb3J0IFdBWUxBTkRfRElTUExBWT0iJHtXQVlMQU5EX0RJU1BMQVk6LXdheWxhbmQtMH0iCiAgICBlbHNlCiAgICAgICAgZXhwb3J0IERJU1BMQVk9IiR7RElTUExBWTotOjB9IgogICAgZmkKICAgIGNkICIkZXhlX2RpciIgfHwgcmV0dXJuIDEKICAgIGlmIFtbIC14ICIkSE9NRS8ubG9jYWwvYmluL3dpbmUtbm9idXMiIF1dOyB0aGVuCiAgICAgICAgKCIkSE9NRS8ubG9jYWwvYmluL3dpbmUtbm9idXMiICIkd2luZWJpbi93aW5lIiBPcmlnaW42NC5leGUgPiAiJGxvZyIgMj4mMSAmKQogICAgZWxzZQogICAgICAgICgiJHdpbmViaW4vd2luZSIgT3JpZ2luNjQuZXhlID4gIiRsb2ciIDI+JjEgJikKICAgIGZpCiAgICBsb2NhbCBhbGl2ZT0i5ZCmIiB3YWl0ZWQ9MAogICAgZm9yIGkgaW4gJChzZXEgMSAyNSk7IGRvCiAgICAgICAgcGdyZXAgLWYgIk9yaWdpbjY0XC5leGUiID4vZGV2L251bGwgMj4mMSB8fCBicmVhawogICAgICAgIHdhaXRlZD0kaTsgc2xlZXAgMQogICAgZG9uZQogICAgW1sgJHdhaXRlZCAtZ2UgMjAgXV0gJiYgYWxpdmU9IuaYrygke3dhaXRlZH1zKSIKICAgIHBraWxsIC1mICJPcmlnaW42NFwuZXhlIiAyPi9kZXYvbnVsbAogICAgc2xlZXAgMQoKICAgIGxvY2FsIG9waWQgZXJycyBtb2RzCiAgICBvcGlkPSQoZ3JlcCAtYSAtbTEgIk9yaWdpbjY0LmV4ZSIgIiRsb2ciIDI+L2Rldi9udWxsIHwgY3V0IC1kOiAtZjEpCiAgICBpZiBbWyAtbiAiJG9waWQiIF1dOyB0aGVuCiAgICAgICAgZXJycz0kKGdyZXAgLWEgIl4kb3BpZDoiICIkbG9nIiAyPi9kZXYvbnVsbCB8IGdyZXAgLWEgLWMgImltcG9ydF9kbGwiIHx8IGVjaG8gMCkKICAgICAgICBtb2RzPSQoZ3JlcCAtYSAiXiRvcGlkOiIgIiRsb2ciIDI+L2Rldi9udWxsIHwgZ3JlcCAtYSAtYyAiTG9hZGVkIEwiIHx8IGVjaG8gMCkKICAgIGVsc2UKICAgICAgICBlcnJzPSLmnKrlkK/liqgiOyBtb2RzPTAKICAgIGZpCiAgICBwcmludGYgIiAgJS00MHMg6ZSZ6K+vOiAlLThzIOaooeWdlzogJS02cyDlrZjmtLs6ICVzXG4iICIkbGFiZWwiICIkZXJycyIgIiRtb2RzIiAiJGFsaXZlIgogICAgZWNobyAiICAgICAgICDml6Xlv5c6ICRsb2ciCiAgICBpZiBbWyAtbiAiJG9waWQiICYmICIkZXJycyIgIT0gIjAiICYmICIkZXJycyIgIT0gIuacquWQr+WKqCIgXV07IHRoZW4KICAgICAgICBncmVwIC1hICJeJG9waWQ6IiAiJGxvZyIgfCBncmVwIC1hIC1vIC1FICdMaWJyYXJ5IFteIF0rIFwod2hpY2ggaXMgbmVlZGVkIGJ5JyB8IHNlZCAncy9MaWJyYXJ5IC8vOyBzLyAod2hpY2ggaXMgbmVlZGVkIGJ5Ly8nIHwgc29ydCB8IHVuaXEgLWMgfCBzb3J0IC1ybiB8IGhlYWQgLTQgfCBzZWQgJ3MvXi8gICAgICAgICAgLycKICAgIGZpCn0KCkVOVl9CQVNFPSJtc2NvcmVlPW4sbXNodG1sPWIiCkVOVl9OQVRJVkU9Im1zY29yZWU9bixtc2h0bWw9Yix2Y3J1bnRpbWUxNDA9bix2Y3J1bnRpbWUxNDBfMT1uLG1zdmNwMTQwPW4sbXN2Y3AxNDBfMT1uLGNvbmNydDE0MD1uLHVjcnRiYXNlPW4iCgplY2hvCmVjaG8gIj09PSDnrKzlm5vova7nn6npmLUgKFZDKysg6LWwIGJ1aWx0aW4pID09PSIKCiMgQTog5Yig5o6JICog5p2h55uuLCDkuI3liqDku7vkvZUgVkMrKyDmnaHnm64gKOiuqSB3aW5lIOeUqOm7mOiupCBidWlsdGluKQpjcCAiJEJBQ0tVUCIgIiRwcmVmaXgvdXNlci5yZWciOyBzdHJpcF9zdGFyX2VudHJpZXMKcnVuX3Rlc3QgIkEg5YigICog5p2h55uuICsgZW52IOWPquaciSBtc2NvcmVlPW4iICIkRU5WX0JBU0UiCgojIEI6IOWIoOaOiSAqIOadoeebriArIOaYvuW8jyAiYnVpbHRpbiIg5p2h55uuCmNwICIkQkFDS1VQIiAiJHByZWZpeC91c2VyLnJlZyI7IHN0cmlwX3N0YXJfZW50cmllczsgd3JpdGVfZXhwbGljaXQgImJ1aWx0aW4iCnJ1bl90ZXN0ICJCIOWIoCAqICsg5pi+5byPIGJ1aWx0aW4g5p2h55uuIiAiJEVOVl9CQVNFIgoKIyBDOiDkv53nlZkgKiDmnaHnm64gKyDmmL7lvI8gImJ1aWx0aW4iIOadoeebriAo5pi+5byP6KaG55uWKQpjcCAiJEJBQ0tVUCIgIiRwcmVmaXgvdXNlci5yZWciOyB3cml0ZV9leHBsaWNpdCAiYnVpbHRpbiIKcnVuX3Rlc3QgIkMg5L+d55WZICogKyDmmL7lvI8gYnVpbHRpbiDmnaHnm64iICIkRU5WX0JBU0UiCgojIEQ6IOWIoOaOiSAqIOadoeebriArIOaYvuW8jyAiYnVpbHRpbiIgKyBlbnYg6YeM5Lmf5pi+5byPID1iCmNwICIkQkFDS1VQIiAiJHByZWZpeC91c2VyLnJlZyI7IHN0cmlwX3N0YXJfZW50cmllczsgd3JpdGVfZXhwbGljaXQgImJ1aWx0aW4iCnJ1bl90ZXN0ICJEIOWIoCAqICsg5pi+5byPIGJ1aWx0aW4gKyBlbnY9YiIgXAogICJtc2NvcmVlPW4sbXNodG1sPWIsdmNydW50aW1lMTQwPWIsdmNydW50aW1lMTQwXzE9Yix2Y3J1bnRpbWUxNDBfdGhyZWFkcz1iLG1zdmNwMTQwPWIsbXN2Y3AxNDBfMT1iLG1zdmNwMTQwXzI9Yixtc3ZjcDE0MF9hdG9taWNfd2FpdD1iLG1zdmNwMTQwX2NvZGVjdnRfaWRzPWIsY29uY3J0MTQwPWIsdWNydGJhc2U9YiIKCiMgRTog5a+554WnIOKAlOKAlCDkv53nlZkgKiDmnaHnm64obmF0aXZlLGJ1aWx0aW4pLCBlbnYg5Y+q5pyJIG1zY29yZWU9bgpjcCAiJEJBQ0tVUCIgIiRwcmVmaXgvdXNlci5yZWciCnJ1bl90ZXN0ICJFIOWvueeFpzog5Y6f5qC3ICog5p2h55uuICsgZW52IG1zY29yZWU9biIgIiRFTlZfQkFTRSIKCmVjaG8KZWNobyAiPT09IOaXpeW/lyA9PT0iCmxzIC10ICIkd29yayIvbTQtKi5sb2cgMj4vZGV2L251bGwgfCBoZWFkIC02IHwgc2VkICdzL14vICAvJwo=
+#!/usr/bin/env bash
+# origin-fix-matrix4.sh —— 第四轮(最终): VC++ 必须走 builtin
+#
+# 用法:
+#   bash ~/.local/bin/origin-fix-matrix4.sh
+#
+# ★ 前三轮的完整结论 ★
+#   1) wine 的 ntdll **不含** api-ms-win-crt-* 的 API set 映射
+#      -> 微软真品 vcruntime140.dll / msvcp140.dll 等永远加载失败
+#   2) user.reg 里那批 `"*vcruntime140"="native,builtin"` 条目
+#      **确实在生效**(wine 的 override 名匹配不吃前导 *, 但这些条目仍把
+#      VC++ 指向了 native) -> 微软真品 -> 失败 -> 级联 -> Origin 反复重试
+#      -> 堆 850 MiB/秒 -> OOM
+#   3) wine builtin 的同名 DLL 依赖链干净:
+#      vcruntime140.dll -> kernel32.dll, ntdll.dll, ucrtbase.dll
+#      ucrtbase.dll    -> kernel32.dll, ntdll.dll
+#      **完全不碰 api-ms-win-crt-***
+#   4) 第三轮的健康检查(只设 env "mscoree=n,mshtml=b", 不改 user.reg)
+#      Origin64.exe **启动了**, 但只加载了 3 个模块(OFFTW.dll、libfftw3-3.dll),
+#      10141 个 import_dll 错误 —— 因为 user.reg 的 `*` 条目还在强制 native
+#   5) 上一轮写的显式条目是 "native,builtin" —— native 优先, 等于没改!
+#      **必须写 "builtin"**
+#
+# ★ 本轮指标 ★
+#   关键健康指标 = **Origin 自己加载的模块数**(正常应几百个;
+#   健康检查只加载了 3 个)。再加 import_dll 错误数 + 存活时长。
+set -uo pipefail
+
+prefix="${ORIGIN_PREFIX:-$HOME/.local/share/neutron/prefixes/origin2025b}"
+runtime_ver="${NEUTRON_WINE_VERSION:-11.10-240}"
+source "$(dirname "$(readlink -f "$0")")/../_neutron_env.sh"
+neutron_root="$NEUTRON_ROOT"
+winebin="$neutron_root/xdg/data/neutron/runtimes/neutron-wine-$runtime_ver/bin"
+lib32="$neutron_root/lib32root/usr/lib32"
+exe_dir="$prefix/drive_c/Program Files/OriginLab/Origin2025b"
+work="$HOME/.local/state/neutron-origin"
+mkdir -p "$work"
+
+stamp=$(date +%m%d-%H%M%S)
+BACKUP="$work/user.reg.bak-$stamp"
+cp "$prefix/user.reg" "$BACKUP" || exit 1
+echo "已备份 user.reg -> $BACKUP"
+restore() { cp "$BACKUP" "$prefix/user.reg"; echo "已还原 user.reg"; }
+trap 'echo; echo "=== 还原 ==="; restore' EXIT
+
+# ---- user.reg 的 DllOverrides 操作 ----
+# 模式1: 把所有 "*xxx"="native,builtin" 条目删除
+strip_star_entries() {
+    python3 - "$prefix/user.reg" <<'PYEOF'
+import re, sys
+p = sys.argv[1]
+t = open(p, encoding='utf-8', errors='replace').read()
+t2 = re.sub(r'"\*[A-Za-z0-9_]+"="[^"]*"\n', '', t)
+open(p, 'w', encoding='utf-8', errors='replace').write(t2)
+print("      (已删除 %d 条 * 前缀条目)" % (t.count('"*"') and len(re.findall(r'"\*[A-Za-z0-9_]+"="[^"]*"\n', t))))
+PYEOF
+}
+# 模式2: 写入显式条目 (mode: builtin / native,builtin)
+write_explicit() {
+    local mode="$1"
+    python3 - "$prefix/user.reg" "$mode" <<'PYEOF'
+import re, sys
+p, mode = sys.argv[1], sys.argv[2]
+t = open(p, encoding='utf-8', errors='replace').read()
+names = ["vcruntime140","vcruntime140_1","vcruntime140_threads",
+         "msvcp140","msvcp140_1","msvcp140_2","msvcp140_atomic_wait",
+         "msvcp140_codecvt_ids","concrt140","ucrtbase"]
+extra = "\n".join('"%s"="%s"' % (k, mode) for k in names)
+m = re.search(r'\[Software\\\\Wine\\\\DllOverrides\]', t)
+if m:
+    i = t.index('"', m.end())
+    t = t[:i] + extra + "\n" + t[i:]
+else:
+    t += '\n[Software\\\\Wine\\\\DllOverrides]\n' + extra + '\n'
+open(p, 'w', encoding='utf-8', errors='replace').write(t)
+PYEOF
+}
+
+run_test() {
+    local label="$1" overrides="$2"
+    local log="$work/m4-$(date +%H%M%S)-$$.log"
+    export WINEPREFIX="$prefix" WINEARCH=win64 DISPLAY="${DISPLAY:-:0}"
+    export WINESERVER="$winebin/wineserver" PATH="$winebin:$PATH"
+    export LD_LIBRARY_PATH="$lib32${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+    export WINEDEBUG="+loaddll"
+    export WINEDLLOVERRIDES="$overrides"
+    if [[ "${XDG_SESSION_TYPE:-}" == "wayland" || -n "${WAYLAND_DISPLAY:-}" ]]; then
+        unset DISPLAY; export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+    else
+        export DISPLAY="${DISPLAY:-:0}"
+    fi
+    cd "$exe_dir" || return 1
+    if [[ -x "$HOME/.local/bin/wine-nobus" ]]; then
+        ("$HOME/.local/bin/wine-nobus" "$winebin/wine" Origin64.exe > "$log" 2>&1 &)
+    else
+        ("$winebin/wine" Origin64.exe > "$log" 2>&1 &)
+    fi
+    local alive="否" waited=0
+    for i in $(seq 1 25); do
+        pgrep -f "Origin64\.exe" >/dev/null 2>&1 || break
+        waited=$i; sleep 1
+    done
+    [[ $waited -ge 20 ]] && alive="是(${waited}s)"
+    pkill -f "Origin64\.exe" 2>/dev/null
+    sleep 1
+
+    local opid errs mods
+    opid=$(grep -a -m1 "Origin64.exe" "$log" 2>/dev/null | cut -d: -f1)
+    if [[ -n "$opid" ]]; then
+        errs=$(grep -a "^$opid:" "$log" 2>/dev/null | grep -a -c "import_dll" || echo 0)
+        mods=$(grep -a "^$opid:" "$log" 2>/dev/null | grep -a -c "Loaded L" || echo 0)
+    else
+        errs="未启动"; mods=0
+    fi
+    printf "  %-40s 错误: %-8s 模块: %-6s 存活: %s\n" "$label" "$errs" "$mods" "$alive"
+    echo "        日志: $log"
+    if [[ -n "$opid" && "$errs" != "0" && "$errs" != "未启动" ]]; then
+        grep -a "^$opid:" "$log" | grep -a -o -E 'Library [^ ]+ \(which is needed by' | sed 's/Library //; s/ (which is needed by//' | sort | uniq -c | sort -rn | head -4 | sed 's/^/          /'
+    fi
+}
+
+ENV_BASE="mscoree=n,mshtml=b"
+ENV_NATIVE="mscoree=n,mshtml=b,vcruntime140=n,vcruntime140_1=n,msvcp140=n,msvcp140_1=n,concrt140=n,ucrtbase=n"
+
+echo
+echo "=== 第四轮矩阵 (VC++ 走 builtin) ==="
+
+# A: 删掉 * 条目, 不加任何 VC++ 条目 (让 wine 用默认 builtin)
+cp "$BACKUP" "$prefix/user.reg"; strip_star_entries
+run_test "A 删 * 条目 + env 只有 mscoree=n" "$ENV_BASE"
+
+# B: 删掉 * 条目 + 显式 "builtin" 条目
+cp "$BACKUP" "$prefix/user.reg"; strip_star_entries; write_explicit "builtin"
+run_test "B 删 * + 显式 builtin 条目" "$ENV_BASE"
+
+# C: 保留 * 条目 + 显式 "builtin" 条目 (显式覆盖)
+cp "$BACKUP" "$prefix/user.reg"; write_explicit "builtin"
+run_test "C 保留 * + 显式 builtin 条目" "$ENV_BASE"
+
+# D: 删掉 * 条目 + 显式 "builtin" + env 里也显式 =b
+cp "$BACKUP" "$prefix/user.reg"; strip_star_entries; write_explicit "builtin"
+run_test "D 删 * + 显式 builtin + env=b" \
+  "mscoree=n,mshtml=b,vcruntime140=b,vcruntime140_1=b,vcruntime140_threads=b,msvcp140=b,msvcp140_1=b,msvcp140_2=b,msvcp140_atomic_wait=b,msvcp140_codecvt_ids=b,concrt140=b,ucrtbase=b"
+
+# E: 对照 —— 保留 * 条目(native,builtin), env 只有 mscoree=n
+cp "$BACKUP" "$prefix/user.reg"
+run_test "E 对照: 原样 * 条目 + env mscoree=n" "$ENV_BASE"
+
+echo
+echo "=== 日志 ==="
+ls -t "$work"/m4-*.log 2>/dev/null | head -6 | sed 's/^/  /'
